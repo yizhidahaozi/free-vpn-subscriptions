@@ -1,40 +1,13 @@
 {
-  "total_fetched": 40871,
-  "total_alive": 40871,
-  "total_verified": 40871,
-  "total_selected": 2000,
-  "by_source": {},
-  "by_protocol": {
-    "hysteria2": 59,
-    "shadowsocks": 259,
-    "trojan": 4,
-    "tuic": 5,
-    "vless": 747,
-    "vmess": 926
-  },
-  "by_country": {
-    "AU": 27,
-    "BG": 1,
-    "CA": 64,
-    "CH": 2,
-    "DE": 1,
-    "FR": 2,
-    "GB": 1,
-    "HK": 65,
-    "IT": 1,
-    "JP": 151,
-    "KR": 33,
-    "MX": 10,
-    "MY": 4,
-    "SG": 362,
-    "TH": 4,
-    "TW": 9,
-    "US": 1263
-  },
-  "median_latency_ms": 463,
-  "min_latency_ms": 20,
-  "generated_at_unix": 1798294706,
-  "schema_version": 2,
-  "data_source": "database",
-  "statistics_scope": "exportable_snapshot"
+  "updated_at": "2026-12-26T16:12:50.572309+00:00",
+  "status": "success",
+  "candidate_count": 4956,
+  "tcp_reachable_count": 1738,
+  "sources_succeeded": 3,
+  "protocol_counts": {
+    "vmess": 948,
+    "vless": 97,
+    "trojan": 254,
+    "ss": 439
+  }
 }
