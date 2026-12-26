@@ -5,70 +5,35 @@ mode: rule
 log-level: warning
 proxies:
 - type: ss
-  server: 15.204.106.176
+  server: 185.230.230.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2188|2.1MB/s|M003-260806 [f29f2837d798]
+  name: 🇺🇸US-185.230.230.18-0164
   udp: true
 - type: ss
-  server: 15.204.107.31
+  server: 67.220.95.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2092|2.9MB/s|M003-260806 [6d3a6471c8d4]
+  name: 🇺🇸US_2191|1.3MB/s|A004-260618 [8aa70b02a772]
   udp: true
 - type: ss
-  server: 23.157.40.85
+  server: 172.111.38.55
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1438|2.8MB/s|A004-260618 [05f584c31567]
+  name: 🇺🇸US_1261|1.2MB/s|A004-260618 [6b2b11f9eb96]
   udp: true
 - type: ss
-  server: 169.197.142.136
+  server: 38.86.135.35
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2189|1.9MB/s|M003-260806 [96ed5e8af48f]
-  udp: true
-- type: ss
-  server: 185.242.5.122
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_611|2.9MB/s|A004-260618 [5434014509e9]
-  udp: true
-- type: ss
-  server: 45.43.206.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2047|5.4MB/s|A004-260618 [dd75d08ac00a]
-  udp: true
-- type: ss
-  server: 79.110.53.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_671|3.3MB/s|A004-260618 [68f686d71e86]
-  udp: true
-- type: ss
-  server: 176.126.194.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_609|3.1MB/s|A004-260618 [2150874ec40e]
-  udp: true
-- type: ss
-  server: 188.208.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_48|1.9MB/s|A001-260618 [01c388dabf42]
+  name: 🇺🇸US_1801|931KB/s|B007-260618 [8899efc52f1d]
   udp: true
 - type: vless
-  server: 172.252.128.25
+  server: 185.230.230.16
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -79,529 +44,58 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1521|1.1MB/s|F003-260618 [d04c447d25f1]
+  name: 🇺🇸US_562|1.1MB/s|A004-260618 [174b52a4c880]
   udp: true
 - type: vless
-  server: 169.197.142.218
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1774|2.1MB/s|A004-260618 [d4125b63dbf2]
-  udp: true
-- type: vless
-  server: 108.181.14.35
+  server: 140.174.186.5
   port: 443
   tls: true
-  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
+  uuid: 80183e62-bbbf-44bc-bf61-b668f0e4bbb4
   servername: www.cloudflare.com
   fingerprint: chrome
   reality:
     enabled: true
-    public_key: grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg
-    short_id: f31e089fd01a4285
-  name: ❓未知丨yoyapai.com
+    public_key: q02Pca5OGdTkcpCAKds1EjHX49pnnDABufY5vbdRJ2U
+    short_id: f26d7bf37d722479
+  name: 🇺🇸US_2318|1.1MB/s|B007-260618 [66a01686e092]
   udp: true
 - type: ss
-  server: 173.232.182.99
+  server: 67.220.95.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2019|2.1MB/s|A004-260618 [c500154dec4c]
-  udp: true
-- type: vless
-  server: 23.157.40.70
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1798|2.8MB/s|B007-260618 [071aeef47b40]
-  udp: true
-- type: vless
-  server: 172.252.128.34
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1244|1.1MB/s|M003-260806 [7fcdaecf5574]
-  udp: true
-- type: vmess
-  server: 38.244.32.211
-  port: 57447
-  uuid: fbb697c2-6466-4b1d-bb7b-a4a77315ed13
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws_path: /
-  ws_host: ''
-  name: 🇺🇸US_1935|1.8MB/s|R002-260618 [1534d8df9312]
+  name: 🇺🇸US_2475|1.1MB/s|M003-260806 [57dc19f13fa9]
   udp: true
 - type: ss
-  server: 216.106.178.169
+  server: 38.99.82.48
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_184|1.4MB/s|B007-260618 [53e2d5f30aae]
-  udp: true
-- type: ss
-  server: 38.114.121.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_542|1.3MB/s|A004-260618 [945c6679f4aa]
-  udp: true
-- type: ss
-  server: 216.152.155.210
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_417|1.4MB/s|F003-260618 [f9c0be1e79cd]
-  udp: true
-- type: ss
-  server: 38.64.138.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_87|1.3MB/s|M003-260806 [62495a93cc65]
-  udp: true
-- type: ss
-  server: 216.106.178.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_498|1.3MB/s|A004-260618 [3785d3078e54]
-  udp: true
-- type: ss
-  server: 38.128.66.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_908|971KB/s|A004-260618 [bae8d603efb0]
-  udp: true
-- type: ss
-  server: 38.64.138.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_573|1.4MB/s|B007-260618 [970b5e11b39f]
-  udp: true
-- type: ss
-  server: 38.114.121.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_431|1.3MB/s|F003-260618 [3fbe1c4f4200]
-  udp: true
-- type: ss
-  server: 162.251.60.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_595|1.4MB/s|M003-260806 [d477b60f6636]
-  udp: true
-- type: ss
-  server: 68.67.199.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2058|1.4MB/s|A004-260618 [6e399f24ae2e]
-  udp: true
-- type: ss
-  server: 158.173.6.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US-158.173.6.209-0194
-  udp: true
-- type: ss
-  server: 38.114.121.53
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_523|1.3MB/s|A004-260618 [785f8f9b083e]
-  udp: true
-- type: ss
-  server: 216.122.186.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2099|1.6MB/s|M003-260806 [3ddc895c8ea5]
-  udp: true
-- type: ss
-  server: 68.67.199.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_799|1.6MB/s|F003-260618 [c4b23f99c311]
-  udp: true
-- type: ss
-  server: 68.67.199.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1701|1.5MB/s|A004-260618 [c633f8c170e2]
-  udp: true
-- type: ss
-  server: 216.106.178.219
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_971|1.2MB/s|A004-260618 [86e65a035cfa]
-  udp: true
-- type: ss
-  server: 68.67.199.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_862|1.4MB/s|A004-260618 [38059d6933f7]
-  udp: true
-- type: ss
-  server: 68.67.199.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2083|1.5MB/s|A004-260618 [a8cd6c0d8079]
-  udp: true
-- type: ss
-  server: 95.173.217.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_543|1.9MB/s|A004-260618 [2fa66006f691]
-  udp: true
-- type: vless
-  server: 173.232.182.61
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_944|1.2MB/s|A004-260618 [e5391dec2ab0]
-  udp: true
-- type: ss
-  server: 139.64.164.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_713|1.4MB/s|A004-260618 [78b0374af631]
-  udp: true
-- type: ss
-  server: 139.64.164.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_307|1.5MB/s|A004-260618 [948fc30b0999]
-  udp: true
-- type: ss
-  server: 38.86.135.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_714|1.2MB/s|A004-260618 [c599b52f6bf6]
-  udp: true
-- type: ss
-  server: 95.173.217.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1982|1.5MB/s|A004-260618 [995c1220fdf2]
-  udp: true
-- type: vless
-  server: 45.86.48.7
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1134|2.3MB/s|A004-260618 [e1a8cb0ddb59]
-  udp: true
-- type: vless
-  server: 173.232.182.88
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_788|2.0MB/s|F003-260618 [f0c680f699de]
-  udp: true
-- type: vless
-  server: 173.232.182.133
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1007|1.8MB/s|M003-260806 [a881602fbba9]
-  udp: true
-- type: ss
-  server: 38.64.138.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_933|916KB/s|A004-260618 [01fcce569035]
-  udp: true
-- type: ss
-  server: 178.93.212.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.108-0157
-  udp: true
-- type: ss
-  server: 139.64.164.123
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_802|1.3MB/s|F003-260618 [3dc35d4f43c3]
-  udp: true
-- type: ss
-  server: 172.111.38.61
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: ❓Other_1|1.1MB/s|A004-260618 [074a2550005c]
-  udp: true
-- type: ss
-  server: 76.9.109.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US-76.9.109.18-0188
-  udp: true
-- type: ss
-  server: 140.150.199.26
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1638|1.0MB/s|A004-260618 [534faaa6ff48]
-  udp: true
-- type: ss
-  server: 178.93.212.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.153-0187
-  udp: true
-- type: vless
-  server: 173.232.182.79
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  network: raw
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_937|1.8MB/s|A004-260618 [5c1c45337e49]
-  udp: true
-- type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  name: 🇨🇦CA_19|1.1MB/s|B007-260618 [424c8b46bad9]
-  udp: true
-- type: ss
-  server: 38.83.114.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_381|1.3MB/s|A004-260618 [35a1aaca945c]
-  udp: true
-- type: ss
-  server: 38.91.101.25
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1526|1.1MB/s|A004-260618 [67df1e09b228]
-  udp: true
-- type: ss
-  server: 23.154.136.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_445|1.2MB/s|F003-260618 [11507ec34119]
-  udp: true
-- type: ss
-  server: 148.72.132.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_794|1.5MB/s|F003-260618 [1ce1549efe38]
-  udp: true
-- type: ss
-  server: 178.93.212.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA_219|1.2MB/s|M003-260806 [470da85ca81b]
-  udp: true
-- type: ss
-  server: 178.93.212.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.27-0182
-  udp: true
-- type: ss
-  server: 66.163.123.120
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_450|1.2MB/s|F003-260618 [803a180cca2b]
-  udp: true
-- type: vless
-  server: 50.3.39.34
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_936|2.5MB/s|A004-260618 [cf5ec169bb9d]
-  udp: true
-- type: ss
-  server: 207.210.125.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1788|1.2MB/s|A004-260618 [e332f1903e30]
-  udp: true
-- type: ss
-  server: 92.113.194.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_44|1.8MB/s|C001-260618 [ac65d69b4e28]
-  udp: true
-- type: ss
-  server: 38.91.100.192
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2474|1.1MB/s|M003-260806 [f2a84a82fe79]
-  udp: true
-- type: ss
-  server: 38.91.101.220
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1248|560KB/s|M003-260806 [1b9755b3a2d6]
-  udp: true
-- type: ss
-  server: 140.150.199.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_727|1.3MB/s|A004-260618 [324518586210]
-  udp: true
-- type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.189-0189
-  udp: true
-- type: ss
-  server: 38.86.135.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_735|879KB/s|A004-260618 [dbc88ef0c871]
-  udp: true
-- type: ss
-  server: 66.163.123.48
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1213|1.1MB/s|A004-260618 [8d55a315cdac]
-  udp: true
-- type: ss
-  server: 193.151.163.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_454|1.2MB/s|F003-260618 [10c09ebf2b50]
-  udp: true
-- type: vless
-  server: 69.10.173.62
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1462|2.3MB/s|A004-260618 [c60367447165]
+  name: 🇺🇸US_544|1.1MB/s|A004-260618 [94dd46c7b2e2]
   udp: true
 - type: ss
   server: 216.106.183.96
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1083|1.1MB/s|A001-260618 [bed7d31f3a41]
+  name: 🇺🇸US_526|1.1MB/s|A001-260618 [bed7d31f3a41]
   udp: true
 - type: ss
-  server: 216.106.183.189
+  server: 169.197.141.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1062|1.1MB/s|M003-260806 [382c21908b90]
+  name: 🇺🇸US_1047|1.2MB/s|A004-260618 [255febd490d5]
+  udp: true
+- type: ss
+  server: 169.197.141.182
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1805|1.2MB/s|A004-260618 [b1e7da18f32b]
   udp: true
 - type: vless
-  server: 38.64.138.138
+  server: 38.107.226.141
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -612,52 +106,10 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1527|937KB/s|A004-260618 [276be16916cb]
-  udp: true
-- type: ss
-  server: 193.151.161.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1152|1.2MB/s|A004-260618 [72cd223b01ed]
+  name: 🇺🇸US_2146|685KB/s|A004-260618 [1005a7a235f5]
   udp: true
 - type: vless
-  server: 34.31.250.243
-  port: 49202
-  tls: true
-  uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
-  flow: xtls-rprx-vision
-  servername: apple.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
-    short_id: 404101ae
-  name: 🇺🇸US_1814|1.0MB/s|M003-260806 [786ea664c511]
-  udp: true
-- type: ss
-  server: 66.163.123.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_845|1.1MB/s|A004-260618 [08d0747bbcf6]
-  udp: true
-- type: ss
-  server: 66.163.123.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_717|1.1MB/s|A004-260618 [a5263cff07c6]
-  udp: true
-- type: ss
-  server: 169.197.140.159
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1568|1.2MB/s|A004-260618 [949997a56364]
-  udp: true
-- type: vless
-  server: 38.64.138.51
+  server: 176.116.33.7
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -668,31 +120,73 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1775|894KB/s|A004-260618 [ff802d096557]
+  name: 🇺🇸US_1121|1.0MB/s|A004-260618 [65dbf7297925]
   udp: true
 - type: ss
-  server: 173.232.186.18
+  server: 67.220.85.115
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_878|1.1MB/s|A004-260618 [97ad26dad10f]
+  name: 🇺🇸US_796|1.1MB/s|A004-260618 [7a4fa7531dd9]
   udp: true
 - type: ss
-  server: 38.91.107.6
+  server: 31.56.102.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1845|848KB/s|F003-260618 [0fe84f3e0bbf]
+  name: 🇺🇸US_867|1.1MB/s|F003-260618 [f7195f77cdf1]
   udp: true
 - type: ss
-  server: 40.160.86.43
-  port: 8388
+  server: 45.129.133.209
+  port: 19999
   cipher: aes-256-gcm
-  password: itzvpn@321
-  name: 🇺🇸US_26|1.3MB/s|B006-260618 [eceaa8872de0]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2332|1.4MB/s|M003-260806 [dbae4bee0d05]
+  udp: true
+- type: ss
+  server: 152.233.5.163
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1544|1.3MB/s|A004-260618 [c9bd972ea6ba]
+  udp: true
+- type: ss
+  server: 162.251.60.125
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_429|1.2MB/s|F003-260618 [7e77e74769d0]
+  udp: true
+- type: ss
+  server: 38.128.66.176
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1788|989KB/s|A004-260618 [1423215b8a89]
+  udp: true
+- type: ss
+  server: 79.127.248.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1152|1.1MB/s|A004-260618 [d9c7608d0317]
+  udp: true
+- type: ss
+  server: 38.128.66.70
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1787|1.0MB/s|A004-260618 [482445dffa70]
+  udp: true
+- type: ss
+  server: 173.232.182.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2064|2.0MB/s|A004-260618 [cc0ef0963624]
   udp: true
 - type: vless
-  server: 162.251.60.26
+  server: 142.202.48.79
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -703,109 +197,31 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1891|1.1MB/s|A004-260618 [05d1a0b3c2d5]
-  udp: true
-- type: vless
-  server: 5.161.29.23
-  port: 443
-  tls: true
-  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
-  flow: xtls-rprx-vision
-  network: raw
-  servername: www.python.org
-  fingerprint: firefox
-  reality:
-    enabled: true
-    public_key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
-    short_id: f79125b987dc2e81
-  name: 🇺🇸US_292|1.1MB/s|A004-260618 [54a891c2e518]
+  name: 🇺🇸US_2333|678KB/s|M003-260806 [591823ca9837]
   udp: true
 - type: ss
-  server: 67.220.74.31
+  server: 68.67.199.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US-67.220.74.31-0603
+  name: 🇺🇸US_2036|1.4MB/s|A004-260618 [9d7ca50eb9d6]
   udp: true
 - type: ss
-  server: 109.104.152.217
+  server: 38.121.43.231
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2090|1.1MB/s|M003-260806 [cb909024a077]
+  name: 🇺🇸US-38.121.43.231-0218
   udp: true
 - type: ss
-  server: 23.175.145.172
+  server: 68.67.199.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2218|896KB/s|M003-260806 [06e5a631f1c1]
+  name: 🇺🇸US_2546|1.6MB/s|M003-260806 [6f1954a46298]
   udp: true
 - type: vless
-  server: 66.163.122.94
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_960|1017KB/s|A004-260618 [f834a54a71a7]
-  udp: true
-- type: vless
-  server: 38.86.135.90
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1896|1014KB/s|A004-260618 [c44ee0a776a9]
-  udp: true
-- type: ss
-  server: 40.27.216.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US-40.27.216.63-0183
-  udp: true
-- type: vless
-  server: 38.86.135.125
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1250|879KB/s|M003-260806 [36ed6fd0ff95]
-  udp: true
-- type: vless
-  server: 38.107.226.111
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1981|869KB/s|A004-260618 [1cba9b2bf004]
-  udp: true
-- type: vless
-  server: 178.93.212.205
+  server: 38.91.101.4
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -816,10 +232,45 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇨🇦CA_226|1.1MB/s|M003-260806 [8bea3485d2af]
+  name: 🇺🇸US_2106|986KB/s|M003-260806 [ab7eb169dc60]
   udp: true
 - type: vless
-  server: 68.67.199.88
+  server: 169.197.141.126
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_2140|711KB/s|M003-260806 [c797a5e63c42]
+  udp: true
+- type: ss
+  server: 167.88.62.206
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1171|1.3MB/s|A004-260618 [817945c39d3c]
+  udp: true
+- type: ss
+  server: 38.22.17.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_351|1.4MB/s|A004-260618 [93a4b33b58bf]
+  udp: true
+- type: ss
+  server: 207.210.125.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US-207.210.125.36-0162
+  udp: true
+- type: vless
+  server: 216.152.155.199
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -830,10 +281,10 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_962|1.2MB/s|A004-260618 [10435ad01a18]
+  name: 🇺🇸US_1727|1.2MB/s|A004-260618 [535344454c44]
   udp: true
 - type: vless
-  server: 68.67.199.196
+  server: 67.220.73.115
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -844,10 +295,10 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_774|1.2MB/s|F003-260618 [2eba4e5f1e16]
+  name: 🇺🇸US_953|1.2MB/s|A004-260618 [45f58f0af339]
   udp: true
 - type: vless
-  server: 216.122.186.52
+  server: 38.128.66.32
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -858,31 +309,10 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1547|955KB/s|M003-260806 [b906c7170d34]
+  name: 🇺🇸US_7|1.2MB/s|A004-260618 [9902fbc3a321]
   udp: true
 - type: vless
-  server: 67.220.95.54
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_2128|1.1MB/s|M003-260806 [d35b41d8d430]
-  udp: true
-- type: ss
-  server: 192.99.151.230
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  name: 🇨🇦CA_3|1013KB/s|B004-260618 [aaccc4d64938]
-  udp: true
-- type: vless
-  server: 68.67.199.115
+  server: 38.128.66.160
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -893,769 +323,7 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_761|1.2MB/s|F003-260618 [186d4e2d6a3d]
-  udp: true
-- type: vless
-  server: 151.242.20.16
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  network: raw
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇲🇽MX_37|873KB/s|M003-260806 [fb2b4e353265]
-  udp: true
-- type: ss
-  server: 178.83.96.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_730|1.4MB/s|A004-260618 [70dde804fca3]
-  udp: true
-- type: ss
-  server: 67.220.74.249
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_453|1.1MB/s|F003-260618 [8cd84e1d0563]
-  udp: true
-- type: vless
-  server: 192.154.254.18
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1962|1005KB/s|M003-260806 [f40c3f6c56d3]
-  udp: true
-- type: vless
-  server: www.musinsa.com
-  port: 443
-  tls: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  servername: xx.jimobenpao.com
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /
-  ws_host: xx.jimobenpao.com
-  name: 🇺🇸US_2299|1.5MB/s|A004-260618 [7a437151d2f1]
-  udp: true
-- type: vless
-  server: 40.27.216.7
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1548|1.2MB/s|M003-260806 [72c9cbb2fef3]
-  udp: true
-- type: vless
-  server: 162.251.60.117
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_2498|979KB/s|M003-260806 [71d9c0e79184]
-  udp: true
-- type: vless
-  server: 169.197.141.214
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1272|825KB/s|A004-260618 [fea66e914864]
-  udp: true
-- type: vless
-  server: 169.197.141.189
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_2389|919KB/s|M003-260806 [b82d314517ae]
-  udp: true
-- type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  name: 🇯🇵JP_104|701KB/s|A004-260618 [d995dfcf19b7]
-  udp: true
-- type: vless
-  server: 38.125.120.177
-  port: 443
-  tls: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-  fingerprint: safari
-  reality:
-    enabled: true
-    public_key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short_id: 472c65f5eb2cec18
-  name: 🇺🇸US_74|613KB/s|A004-260618 [15d89ec5c46b]
-  udp: true
-- type: ss
-  server: 38.99.82.34
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
-  name: 🇺🇸US_13|1.0MB/s|S004-260618 [ad2611d604f7]
-  udp: true
-- type: vless
-  server: 169.197.141.210
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1510|781KB/s|B007-260618 [5e71ee29e143]
-  udp: true
-- type: ss
-  server: 16.8.9.3
-  port: 8443
-  cipher: aes-256-gcm
-  password: m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg
-  name: 🇺🇸US_2051|886KB/s|B007-260618 [5ed8b71ceb3a]
-  udp: true
-- type: ss
-  server: 82.47.148.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇯🇵JP_89|818KB/s|A004-260618 [3d08395b341c]
-  udp: true
-- type: vless
-  server: 100.55.118.73
-  port: 443
-  tls: true
-  uuid: 2785c8cb-a8c9-4233-a59f-ce43cf9b3a91
-  network: ws
-  servername: aws17-c3e7.ir-learn.com
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /Cpanel/Api/Logs/key=t2pbubf3irftgbja1x7eh2o9i52nh6mi8z19uoz5p4jo5423x8550yywrdf3yove
-  ws_host: ''
-  name: 🇺🇸US_2476|740KB/s|M003-260806 [e8b7f9236e5b]
-  udp: true
-- type: ss
-  server: 151.242.31.180
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇩🇪DE-151.242.31.180-0285
-  udp: true
-- type: ss
-  server: 151.242.31.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇩🇪DE_87|552KB/s|C001-260618 [38b603007fbf]
-  udp: true
-- type: ss
-  server: 178.92.58.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷FR_27|591KB/s|M003-260806 [5cacb73ff939]
-  udp: true
-- type: ss
-  server: 149.7.16.202
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_46|590KB/s|M003-260806 [68a97c35a1e6]
-  udp: true
-- type: ss
-  server: 82.152.192.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇧🇪BE_7|574KB/s|F003-260618 [aafdc12a5435]
-  udp: true
-- type: vless
-  server: 103.137.215.121
-  port: 443
-  tls: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short_id: 9de0781494911ff3
-  name: 🇯🇵JP_88|611KB/s|A004-260618 [cb6b99a08dbe]
-  udp: true
-- type: ss
-  server: 151.242.31.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇩🇪DE-151.242.31.45-0224
-  udp: true
-- type: ss
-  server: 109.201.152.181
-  port: 443
-  cipher: aes-128-cfb
-  password: shadowsocks
-  name: 🇳🇱NL-109.201.152.181-8989
-  udp: true
-- type: ss
-  server: 87.82.61.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_67|621KB/s|B007-260618 [2ae57ce893ad]
-  udp: true
-- type: ss
-  server: 151.242.31.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇩🇪DE-151.242.31.144-0241
-  udp: true
-- type: vless
-  server: 185.116.172.7
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1278|1.3MB/s|A004-260618 [0c0e034f5b72]
-  udp: true
-- type: ss
-  server: 188.191.111.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇦UA-188.191.111.49-0291
-  udp: true
-- type: ss
-  server: 82.152.192.60
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇧🇪BE_21|578KB/s|B007-260618 [7d66cba13897]
-  udp: true
-- type: ss
-  server: 87.82.61.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_30|620KB/s|M003-260806 [1611c37a30ca]
-  udp: true
-- type: ss
-  server: 172.99.190.137
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_102|612KB/s|M003-260806 [36837d96a9dc]
-  udp: true
-- type: ss
-  server: 38.114.120.242
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_23|601KB/s|F003-260618 [b32a8218c920]
-  udp: true
-- type: ss
-  server: 82.153.62.154
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB-82.153.62.154-0260
-  udp: true
-- type: ss
-  server: 207.210.103.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇱CL_1|524KB/s|F003-260618 [49fe698af49a]
-  udp: true
-- type: ss
-  server: 89.222.112.210
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇳🇱NL_78|562KB/s|F003-260618 [f461ae5ff704]
-  udp: true
-- type: ss
-  server: 149.50.214.4
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭CH_7|529KB/s|F003-260618 [3d67a882744f]
-  udp: true
-- type: ss
-  server: 149.50.214.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭CH_14|523KB/s|F003-260618 [8acd50e85346]
-  udp: true
-- type: ss
-  server: 82.153.62.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB-82.153.62.72-0275
-  udp: true
-- type: ss
-  server: 178.94.213.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭CH-178.94.213.18-0302
-  udp: true
-- type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷FR-167.17.64.175-0537
-  udp: true
-- type: ss
-  server: 38.114.120.41
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_139|613KB/s|M003-260806 [7f84330c8687]
-  udp: true
-- type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇺AU_1|521KB/s|F003-260618 [eb67166687a0]
-  udp: true
-- type: ss
-  server: 5.188.181.201
-  port: 9054
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-  name: 🇪🇸ES-5.188.181.201-5926
-  udp: true
-- type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬SG-149.88.107.74-0599
-  udp: true
-- type: ss
-  server: 38.114.120.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_29|605KB/s|M003-260806 [5ee8a781af8d]
-  udp: true
-- type: ss
-  server: 158.173.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬SG-158.173.142.9-0597
-  udp: true
-- type: ss
-  server: 178.83.209.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭CH_19|514KB/s|B007-260618 [0634798d0960]
-  udp: true
-- type: ss
-  server: 82.38.31.200
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  name: 🇳🇱NL_85|547KB/s|A004-260618 [981c4a626570]
-  udp: true
-- type: ss
-  server: 5.188.181.201
-  port: 9003
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-  name: 🇪🇸ES-5.188.181.201-5944
-  udp: true
-- type: ss
-  server: 186.190.215.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭CH-186.190.215.177-0502
-  udp: true
-- type: ss
-  server: 178.83.209.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭CH_24|521KB/s|M003-260806 [9ee933f46a5b]
-  udp: true
-- type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪SE-45.159.13.9-0595
-  udp: true
-- type: ss
-  server: 138.199.55.226
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪SE_8|512KB/s|B007-260618 [2677e61a0f18]
-  udp: true
-- type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇮🇹IT-202.50.253.27-0315
-  udp: true
-- type: ss
-  server: 93.177.115.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸ES-93.177.115.54-0284
-  udp: true
-- type: ss
-  server: 95.177.87.58
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇹AT_3|517KB/s|M003-260806 [dd1de2d78118]
-  udp: true
-- type: vless
-  server: 142.214.215.218
-  port: 8443
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: adfstat.yandex.ru
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1508|595KB/s|M003-260806 [f8197646da6e]
-  udp: true
-- type: ss
-  server: 151.247.88.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇪AE-151.247.88.18-6027
-  udp: true
-- type: ss
-  server: 93.177.115.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸ES-93.177.115.81-0524
-  udp: true
-- type: ss
-  server: 93.177.115.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸ES-93.177.115.27-5940
-  udp: true
-- type: vless
-  server: 38.114.120.5
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇬🇧GB_148|555KB/s|M003-260806 [1a15df46b983]
-  udp: true
-- type: vless
-  server: 147.90.31.7
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇳🇱NL_67|513KB/s|B007-260618 [1b2214de69f3]
-  udp: true
-- type: vless
-  server: 38.109.228.77
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇫🇷FR_84|514KB/s|M003-260806 [27b9ad28d403]
-  udp: true
-- type: vless
-  server: 82.23.165.16
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: firefox
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇳🇱NL_99|537KB/s|B004-260618 [e8c8e32c343b]
-  udp: true
-- type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  name: 🇬🇧GB-141.98.101.181-5996
-  udp: true
-- type: vless
-  server: 2.59.183.167
-  port: 443
-  tls: true
-  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
-  servername: www.samsung.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
-    short_id: a1b2c3d4
-  name: 🇳🇱NL_122|513KB/s|B007-260618 [83205e7496e8]
-  udp: true
-- type: ss
-  server: 167.17.64.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷FR-167.17.64.87-0528
-  udp: true
-- type: ss
-  server: 217.216.246.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇩🇪DE_19|530KB/s|A004-260618 [68880354e2d6]
-  udp: true
-- type: vless
-  server: icook.hk
-  port: 443
-  tls: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  servername: xx.jimobenpao.com
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /
-  ws_host: xx.jimobenpao.com
-  name: US美国(mibei77.com 米贝节点分享)
-  udp: true
-- type: vless
-  server: 196.196.148.85
-  port: 443
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: 5d0319t.nl7.h1clayd.click
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short_id: 361d0dd59c70516f
-  name: 🇸🇬SG新加坡丨yoyapai.com
-  udp: true
-- type: vless
-  server: 182.255.94.9
-  port: 443
-  tls: true
-  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
-  flow: xtls-rprx-vision
-  network: raw
-  servername: gateway.icloud.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
-    short_id: 19d8c94b5d362b3c
-  name: 🇺🇸US_2226|700KB/s|M003-260806 [4325238e5ded]
-  udp: true
-- type: vless
-  server: 108.181.14.35
-  port: 443
-  tls: true
-  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
-  network: raw
-  servername: www.cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg
-    short_id: f31e089fd01a4285
-  name: 🇺🇸US_2505|4.7MB/s|A004-260618 [177fd5036d36]
-  udp: true
-- type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇮🇹IT-202.50.253.45-0321
-  udp: true
-- type: vless
-  server: 157.22.192.234
-  port: 443
-  tls: true
-  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
-  flow: xtls-rprx-vision
-  servername: www.lamoda.ru
-  fingerprint: firefox
-  reality:
-    enabled: true
-    public_key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
-    short_id: 14b06766e0c1d3b2
-  name: DE德国(mibei77.com 米贝节点分享)
-  udp: true
-- type: vless
-  server: 138.16.160.132
-  port: 443
-  tls: true
-  uuid: Fluffy_VPN-IrUwcGXw
-  flow: xtls-rprx-vision
-  servername: ya.ru
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
-  name: RU俄罗斯(mibei77.com 米贝节点分享)
-  udp: true
-- type: vless
-  server: 142.202.51.30
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇬🇧GB_135|533KB/s|M003-260806 [d5d9c1f95ff5]
-  udp: true
-- type: ss
-  server: 216.106.182.85
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_751|1.1MB/s|C001-260618 [f115d532438f]
-  udp: true
-- type: vless
-  server: 172.67.161.104
-  port: 443
-  tls: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  servername: xx.jimobenpao.com
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /
-  ws_host: xx.jimobenpao.com
-  name: 🇺🇸US_2549|1.5MB/s|M003-260806 [943e73b952d0]
-  udp: true
-- type: vless
-  server: 66.163.125.120
-  port: 8443
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: adfstat.yandex.ru
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1581|634KB/s|M003-260806 [de3136338219]
-  udp: true
-- type: ss
-  server: 38.86.135.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1810|1.2MB/s|M003-260806 [bdd873646619]
-  udp: true
-- type: vless
-  server: www.upwork.com
-  port: 443
-  tls: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  network: ws
-  servername: xx.jimobenpao.com
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /
-  ws_host: xx.jimobenpao.com
-  name: 🇺🇸US_2496|1.1MB/s|M003-260806 [4661a6509520]
+  name: 🇺🇸US_1815|1.3MB/s|B007-260618 [a1b2736b2d0a]
   udp: true
 - type: vless
   server: 209.200.246.148
@@ -1669,10 +337,609 @@ proxies:
     enabled: true
     public_key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
     short_id: f98843107912e782
-  name: 🇨🇦CA_24|559KB/s|A004-260618 [49118008966a]
+  name: ❓Other_4|681KB/s|A004-260618 [49118008966a]
   udp: true
 - type: vless
-  server: 104.21.89.251
+  server: 195.211.98.43
+  port: 443
+  tls: true
+  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
+    short_id: 9c56fddf237e8eaf
+  name: 🇺🇸US_1942|923KB/s|B007-260618 [2e5853f538d8]
+  udp: true
+- type: ss
+  server: 173.249.164.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_590|1.8MB/s|B007-260618 [d7c84252bc3f]
+  udp: true
+- type: ss
+  server: 192.155.102.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2193|1.3MB/s|A004-260618 [13a9ffc5b1c8]
+  udp: true
+- type: vless
+  server: 40.27.216.34
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_594|1.2MB/s|A004-260618 [994f066d1f49]
+  udp: true
+- type: ss
+  server: 199.189.85.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_479|1.5MB/s|F003-260618 [055524d8ddb0]
+  udp: true
+- type: vless
+  server: 173.232.182.43
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  network: raw
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1447|1.3MB/s|A004-260618 [df7803be5806]
+  udp: true
+- type: vless
+  server: 169.197.141.218
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_620|930KB/s|B007-260618 [58e8ec0a3538]
+  udp: true
+- type: vless
+  server: 68.67.199.196
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  network: raw
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1234|965KB/s|A004-260618 [633575a02eed]
+  udp: true
+- type: ss
+  server: 185.242.5.122
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_661|2.7MB/s|A004-260618 [5434014509e9]
+  udp: true
+- type: vless
+  server: 68.67.199.232
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1467|1.2MB/s|A004-260618 [6f1ce35e2ba2]
+  udp: true
+- type: vless
+  server: 18.227.189.119
+  port: 443
+  tls: true
+  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
+  network: ws
+  servername: aws52-f20e.ir-learn.com
+  alpn:
+  - http/1.1
+  fingerprint: chrome
+  ws_path: /Cpanel/Api/Logs/key=ia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q
+  ws_host: ''
+  name: 🇺🇸US_2378|764KB/s|M003-260806 [51c2c9ef75da]
+  udp: true
+- type: vless
+  server: 68.67.199.133
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  network: raw
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1051|1.3MB/s|A004-260618 [fb62a03f6148]
+  udp: true
+- type: ss
+  server: 45.43.206.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1365|5.8MB/s|A004-260618 [02166ce894b6]
+  udp: true
+- type: ss
+  server: 95.173.217.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1763|1.1MB/s|A004-260618 [2fa66006f691]
+  udp: true
+- type: ss
+  server: 45.43.206.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2034|3.1MB/s|A004-260618 [75d6ba2a54ca]
+  udp: true
+- type: ss
+  server: 139.64.165.125
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_731|1.3MB/s|A004-260618 [2fcea330288f]
+  udp: true
+- type: vless
+  server: 198.46.187.31
+  port: 52001
+  tls: true
+  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
+    short_id: ef48b69e71f89afb
+  name: 🇺🇸US_217|844KB/s|A004-260618 [ca93f89b2a65]
+  udp: true
+- type: ss
+  server: 109.104.152.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2045|1.5MB/s|A004-260618 [962ec66fc2ad]
+  udp: true
+- type: ss
+  server: 76.9.109.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US-76.9.109.63-0179
+  udp: true
+- type: vless
+  server: 45.144.112.55
+  port: 443
+  tls: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short_id: c39cc7310a
+  name: 🇺🇸US_9|843KB/s|A004-260618 [02d17e3be979]
+  udp: true
+- type: ss
+  server: 15.204.106.165
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_273|2.3MB/s|A001-260618 [6fbd84349018]
+  udp: true
+- type: ss
+  server: 167.88.61.44
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1366|2.5MB/s|A004-260618 [4900d424aeb8]
+  udp: true
+- type: ss
+  server: 45.86.49.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1010|3.6MB/s|A004-260618 [fbfcfe98c4b4]
+  udp: true
+- type: vless
+  server: 151.242.20.16
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇲🇽MX_30|1.1MB/s|M003-260806 [c1608e8ef270]
+  udp: true
+- type: ss
+  server: 172.99.190.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB-172.99.190.64-0544
+  udp: true
+- type: vless
+  server: 176.126.194.16
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_601|1.2MB/s|A004-260618 [b62fde240e59]
+  udp: true
+- type: vless
+  server: 162.251.60.38
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_2187|890KB/s|M003-260806 [412eb1f3ff26]
+  udp: true
+- type: ss
+  server: 38.114.120.191
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB-38.114.120.191-0545
+  udp: true
+- type: vless
+  server: 173.232.201.34
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  network: raw
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1446|1.2MB/s|A004-260618 [000f7eb7869d]
+  udp: true
+- type: ss
+  server: 82.153.62.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB-82.153.62.172-0240
+  udp: true
+- type: ss
+  server: 151.242.31.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇩🇪DE-151.242.31.18-0231
+  udp: true
+- type: ss
+  server: 38.114.120.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB_108|603KB/s|M003-260806 [d6daffea0be7]
+  udp: true
+- type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  name: 🇬🇧GB-141.98.101.182-6004
+  udp: true
+- type: ss
+  server: 172.99.190.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB_121|594KB/s|M003-260806 [1a2e1ab08b97]
+  udp: true
+- type: ss
+  server: 82.153.233.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB-82.153.233.81-0292
+  udp: true
+- type: vless
+  server: 176.126.194.7
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_258|1.5MB/s|A001-260618 [ad80c71f5975]
+  udp: true
+- type: ss
+  server: 193.29.139.168
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  name: 🇳🇱NL-193.29.139.168-6060
+  udp: true
+- type: ss
+  server: 82.38.31.35
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  name: 🇬🇧GB-82.38.31.35-6007
+  udp: true
+- type: ss
+  server: 5.188.181.201
+  port: 9027
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+  name: 🇪🇸ES-5.188.181.201-5929
+  udp: true
+- type: ss
+  server: 82.38.31.211
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: 🇳🇱NL_31|539KB/s|B006-260618 [dad9ed5e91b3]
+  udp: true
+- type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇹IT-202.50.253.54-0337
+  udp: true
+- type: vless
+  server: 167.88.61.28
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1704|1.5MB/s|A004-260618 [b40d2cb71950]
+  udp: true
+- type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇹IT-202.50.253.36-6069
+  udp: true
+- type: ss
+  server: 64.204.147.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇩🇪DE-64.204.147.108-0236
+  udp: true
+- type: ss
+  server: 217.216.242.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇩🇪DE_12|547KB/s|F003-260618 [cbb6aa82fa9e]
+  udp: true
+- type: ss
+  server: 80.174.120.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸ES_6|541KB/s|F003-260618 [2ffd0172d4e8]
+  udp: true
+- type: ss
+  server: 62.93.179.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸ES_5|538KB/s|F003-260618 [77f5e167fb27]
+  udp: true
+- type: ss
+  server: 38.91.100.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2131|825KB/s|A004-260618 [0574ebed2431]
+  udp: true
+- type: ss
+  server: 31.77.117.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇹AT_2|526KB/s|B007-260618 [b692d7eee1f3]
+  udp: true
+- type: ss
+  server: 93.177.115.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸ES-93.177.115.72-0297
+  udp: true
+- type: vless
+  server: 38.114.120.97
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇬🇧GB_76|551KB/s|M003-260806 [64cd3943b636]
+  udp: true
+- type: vless
+  server: 172.99.190.221
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇬🇧GB_155|548KB/s|M003-260806 [2ee6e81c26a3]
+  udp: true
+- type: ss
+  server: 82.38.31.217
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: 🇬🇧GB-82.38.31.217-0300
+  udp: true
+- type: ss
+  server: 82.47.13.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇵🇪PE_1|578KB/s|M003-260806 [785e43dcfb2e]
+  udp: true
+- type: ss
+  server: 8.216.9.41
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  name: 🇯🇵JP_103|771KB/s|M003-260806 [18fcdfc7a861]
+  udp: true
+- type: ss
+  server: 163.8.44.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇯🇵JP-163.8.44.18-5904
+  udp: true
+- type: ss
+  server: 82.47.148.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇯🇵JP_79|837KB/s|A004-260618 [3d08395b341c]
+  udp: true
+- type: vless
+  server: aws36-dec3.ir-learn.com
+  port: 443
+  tls: true
+  uuid: 9015c509-fcfe-46b9-b417-cebac4a0273b
+  network: ws
+  servername: aws36-dec3.ir-learn.com
+  alpn:
+  - http/1.1
+  fingerprint: chrome
+  ws_path: /Cpanel/Api/Logs/key=ai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud
+  ws_host: ''
+  name: 🇺🇸US_2054|1.5MB/s|B007-260618 [eba04469c608]
+  udp: true
+- type: ss
+  server: 54.247.204.119
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: HD5Ymi7yE8XPpG1WXEEyZyy/jLCQeVdwpNfCWbKN7rU=
+  name: 🇩🇪DE_125|523KB/s|M003-260806 [f21c69eff8e0]
+  udp: true
+- type: vless
+  server: 103.137.215.121
+  port: 443
+  tls: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short_id: 9de0781494911ff3
+  name: 🇯🇵JP_89|653KB/s|A004-260618 [cb6b99a08dbe]
+  udp: true
+- type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇺AU-158.173.18.209-0482
+  udp: true
+- type: vless
+  server: 136.176.200.7
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇯🇵JP_75|584KB/s|A004-260618 [8f0d404b07f5]
+  udp: true
+- type: ss
+  server: 23.251.121.242
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  name: 🇺🇸US_138|3.5MB/s|M003-260806 [7e6b5ba8541a]
+  udp: true
+- type: ss
+  server: 82.38.31.191
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: 🇬🇧GB-82.38.31.191-0305
+  udp: true
+- type: vless
+  server: cfip.1323123.xyz
   port: 443
   tls: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -1683,64 +950,77 @@ proxies:
   fingerprint: chrome
   ws_path: /
   ws_host: xx.jimobenpao.com
-  name: 🇺🇸US_2346|1.7MB/s|A004-260618 [4f53a989de3f]
+  name: 🇺🇸US_2490|1.2MB/s|M003-260806 [fb49ca9bb993]
+  udp: true
+- type: ss
+  server: 8.209.115.219
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  name: 🇩🇪DE_122|564KB/s|M003-260806 [190851f15e3a]
   udp: true
 - type: vless
-  server: cf.meiqiu816.top
-  port: 2083
+  server: 153.56.231.178
+  port: 443
   tls: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  servername: 6d0d3ct.se5.h1clayd.shop
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short_id: 5d790b096b251cd7
+  name: DE德国(mibei77.com 米贝节点分享)
+  udp: true
+- type: vless
+  server: 178.93.212.7
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇨🇦CA_219|767KB/s|A004-260618 [132e9e647a23]
+  udp: true
+- type: vless
+  server: 104.18.93.7
+  port: 443
+  tls: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   network: ws
-  servername: cf.meiqiu816.top
+  servername: xx.jimobenpao.com
+  alpn:
+  - http/1.1
   fingerprint: chrome
-  ws_path: /cfws
-  ws_host: cf.meiqiu816.top
-  name: 🇺🇸US_1821|549KB/s|A004-260618 [2f5532efc1f2]
+  ws_path: /
+  ws_host: xx.jimobenpao.com
+  name: 🇺🇸US_2300|564KB/s|A004-260618 [3e8d12eae4c7]
+  udp: true
+- type: ss
+  server: 38.109.228.244
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷FR_26|576KB/s|M003-260806 [c5b7f96af28d]
   udp: true
 - type: vless
-  server: 169.197.141.101
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_978|736KB/s|A004-260618 [1d50c323ba41]
-  udp: true
-- type: vless
-  server: 169.197.141.219
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: ❓Other_11|793KB/s|M003-260806 [c1d971dbacd8]
-  udp: true
-- type: vless
-  server: 195.123.213.218
+  server: 91.196.163.185
   port: 443
   tls: true
-  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  network: ws
+  servername: uk1.connectsuite.org
   fingerprint: firefox
-  reality:
-    enabled: true
-    public_key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
-    short_id: 3893b2c91ed5b2e3
-  name: 拉脱维亚(mibei77.com 米贝节点分享)
+  ws_path: /cdn-cgi/ws
+  ws_host: uk1.connectsuite.org
+  name: 乌克兰(mibei77.com 米贝节点分享)
   udp: true
 - type: vless
-  server: 38.91.100.42
+  server: 216.106.176.180
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -1751,261 +1031,136 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_2215|824KB/s|M003-260806 [5dfa85a25233]
+  name: 🇺🇸US_984|854KB/s|A004-260618 [e34f6c727318]
   udp: true
-- type: vless
-  server: 6eceedt.tr2.safetunn.shop
+- type: ss
+  server: 3.252.157.78
   port: 443
-  tls: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  servername: 6eceedt.tr2.safetunn.shop
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short_id: 35743ad235e9b7aa
-  name: 芬兰+V2CROSS.COM
+  cipher: 2022-blake3-chacha20-poly1305
+  password: o7Z8r8ua39/O48+eORhSg63RNTiwPwwT3//0I35got0=
+  name: 🇩🇪DE_128|513KB/s|M003-260806 [ccd3973278c8]
   udp: true
 - type: ss
-  server: 8.216.19.169
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  name: 🇯🇵JP_108|757KB/s|M003-260806 [ba6178419992]
-  udp: true
-- type: ss
-  server: 67.220.74.193
+  server: 38.91.101.25
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_576|1.2MB/s|B007-260618 [b96d8ff053c5]
-  udp: true
-- type: vless
-  server: 45.43.206.25
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: ❓Other_2|1.7MB/s|A004-260618 [366cc848546c]
-  udp: true
-- type: ss
-  server: 38.114.120.78
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_51|612KB/s|M003-260806 [e24375bcbb40]
-  udp: true
-- type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  name: 🇫🇮FI-213.176.92.148-0527
+  name: 🇺🇸US_932|662KB/s|A004-260618 [67df1e09b228]
   udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
-  - 🇺🇸US_2188|2.1MB/s|M003-260806 [f29f2837d798]
-  - 🇺🇸US_2092|2.9MB/s|M003-260806 [6d3a6471c8d4]
-  - 🇺🇸US_1438|2.8MB/s|A004-260618 [05f584c31567]
-  - 🇺🇸US_2189|1.9MB/s|M003-260806 [96ed5e8af48f]
-  - 🇺🇸US_611|2.9MB/s|A004-260618 [5434014509e9]
-  - 🇺🇸US_2047|5.4MB/s|A004-260618 [dd75d08ac00a]
-  - 🇺🇸US_671|3.3MB/s|A004-260618 [68f686d71e86]
-  - 🇺🇸US_609|3.1MB/s|A004-260618 [2150874ec40e]
-  - 🇺🇸US_48|1.9MB/s|A001-260618 [01c388dabf42]
-  - 🇺🇸US_1521|1.1MB/s|F003-260618 [d04c447d25f1]
-  - 🇺🇸US_1774|2.1MB/s|A004-260618 [d4125b63dbf2]
-  - ❓未知丨yoyapai.com
-  - 🇺🇸US_2019|2.1MB/s|A004-260618 [c500154dec4c]
-  - 🇺🇸US_1798|2.8MB/s|B007-260618 [071aeef47b40]
-  - 🇺🇸US_1244|1.1MB/s|M003-260806 [7fcdaecf5574]
-  - 🇺🇸US_1935|1.8MB/s|R002-260618 [1534d8df9312]
-  - 🇺🇸US_184|1.4MB/s|B007-260618 [53e2d5f30aae]
-  - 🇺🇸US_542|1.3MB/s|A004-260618 [945c6679f4aa]
-  - 🇺🇸US_417|1.4MB/s|F003-260618 [f9c0be1e79cd]
-  - 🇺🇸US_87|1.3MB/s|M003-260806 [62495a93cc65]
-  - 🇺🇸US_498|1.3MB/s|A004-260618 [3785d3078e54]
-  - 🇺🇸US_908|971KB/s|A004-260618 [bae8d603efb0]
-  - 🇺🇸US_573|1.4MB/s|B007-260618 [970b5e11b39f]
-  - 🇺🇸US_431|1.3MB/s|F003-260618 [3fbe1c4f4200]
-  - 🇺🇸US_595|1.4MB/s|M003-260806 [d477b60f6636]
-  - 🇺🇸US_2058|1.4MB/s|A004-260618 [6e399f24ae2e]
-  - 🇺🇸US-158.173.6.209-0194
-  - 🇺🇸US_523|1.3MB/s|A004-260618 [785f8f9b083e]
-  - 🇺🇸US_2099|1.6MB/s|M003-260806 [3ddc895c8ea5]
-  - 🇺🇸US_799|1.6MB/s|F003-260618 [c4b23f99c311]
-  - 🇺🇸US_1701|1.5MB/s|A004-260618 [c633f8c170e2]
-  - 🇺🇸US_971|1.2MB/s|A004-260618 [86e65a035cfa]
-  - 🇺🇸US_862|1.4MB/s|A004-260618 [38059d6933f7]
-  - 🇺🇸US_2083|1.5MB/s|A004-260618 [a8cd6c0d8079]
-  - 🇺🇸US_543|1.9MB/s|A004-260618 [2fa66006f691]
-  - 🇺🇸US_944|1.2MB/s|A004-260618 [e5391dec2ab0]
-  - 🇺🇸US_713|1.4MB/s|A004-260618 [78b0374af631]
-  - 🇺🇸US_307|1.5MB/s|A004-260618 [948fc30b0999]
-  - 🇺🇸US_714|1.2MB/s|A004-260618 [c599b52f6bf6]
-  - 🇺🇸US_1982|1.5MB/s|A004-260618 [995c1220fdf2]
-  - 🇺🇸US_1134|2.3MB/s|A004-260618 [e1a8cb0ddb59]
-  - 🇺🇸US_788|2.0MB/s|F003-260618 [f0c680f699de]
-  - 🇺🇸US_1007|1.8MB/s|M003-260806 [a881602fbba9]
-  - 🇺🇸US_933|916KB/s|A004-260618 [01fcce569035]
-  - 🇨🇦CA-178.93.212.108-0157
-  - 🇺🇸US_802|1.3MB/s|F003-260618 [3dc35d4f43c3]
-  - ❓Other_1|1.1MB/s|A004-260618 [074a2550005c]
-  - 🇺🇸US-76.9.109.18-0188
-  - 🇺🇸US_1638|1.0MB/s|A004-260618 [534faaa6ff48]
-  - 🇨🇦CA-178.93.212.153-0187
-  - 🇺🇸US_937|1.8MB/s|A004-260618 [5c1c45337e49]
-  - 🇨🇦CA_19|1.1MB/s|B007-260618 [424c8b46bad9]
-  - 🇺🇸US_381|1.3MB/s|A004-260618 [35a1aaca945c]
-  - 🇺🇸US_1526|1.1MB/s|A004-260618 [67df1e09b228]
-  - 🇺🇸US_445|1.2MB/s|F003-260618 [11507ec34119]
-  - 🇺🇸US_794|1.5MB/s|F003-260618 [1ce1549efe38]
-  - 🇨🇦CA_219|1.2MB/s|M003-260806 [470da85ca81b]
-  - 🇨🇦CA-178.93.212.27-0182
-  - 🇺🇸US_450|1.2MB/s|F003-260618 [803a180cca2b]
-  - 🇺🇸US_936|2.5MB/s|A004-260618 [cf5ec169bb9d]
-  - 🇺🇸US_1788|1.2MB/s|A004-260618 [e332f1903e30]
-  - 🇺🇸US_44|1.8MB/s|C001-260618 [ac65d69b4e28]
-  - 🇺🇸US_2474|1.1MB/s|M003-260806 [f2a84a82fe79]
-  - 🇺🇸US_1248|560KB/s|M003-260806 [1b9755b3a2d6]
-  - 🇺🇸US_727|1.3MB/s|A004-260618 [324518586210]
-  - 🇨🇦CA-178.93.212.189-0189
-  - 🇺🇸US_735|879KB/s|A004-260618 [dbc88ef0c871]
-  - 🇺🇸US_1213|1.1MB/s|A004-260618 [8d55a315cdac]
-  - 🇺🇸US_454|1.2MB/s|F003-260618 [10c09ebf2b50]
-  - 🇺🇸US_1462|2.3MB/s|A004-260618 [c60367447165]
-  - 🇺🇸US_1083|1.1MB/s|A001-260618 [bed7d31f3a41]
-  - 🇺🇸US_1062|1.1MB/s|M003-260806 [382c21908b90]
-  - 🇺🇸US_1527|937KB/s|A004-260618 [276be16916cb]
-  - 🇺🇸US_1152|1.2MB/s|A004-260618 [72cd223b01ed]
-  - 🇺🇸US_1814|1.0MB/s|M003-260806 [786ea664c511]
-  - 🇺🇸US_845|1.1MB/s|A004-260618 [08d0747bbcf6]
-  - 🇺🇸US_717|1.1MB/s|A004-260618 [a5263cff07c6]
-  - 🇺🇸US_1568|1.2MB/s|A004-260618 [949997a56364]
-  - 🇺🇸US_1775|894KB/s|A004-260618 [ff802d096557]
-  - 🇺🇸US_878|1.1MB/s|A004-260618 [97ad26dad10f]
-  - 🇺🇸US_1845|848KB/s|F003-260618 [0fe84f3e0bbf]
-  - 🇺🇸US_26|1.3MB/s|B006-260618 [eceaa8872de0]
-  - 🇺🇸US_1891|1.1MB/s|A004-260618 [05d1a0b3c2d5]
-  - 🇺🇸US_292|1.1MB/s|A004-260618 [54a891c2e518]
-  - 🇺🇸US-67.220.74.31-0603
-  - 🇺🇸US_2090|1.1MB/s|M003-260806 [cb909024a077]
-  - 🇺🇸US_2218|896KB/s|M003-260806 [06e5a631f1c1]
-  - 🇺🇸US_960|1017KB/s|A004-260618 [f834a54a71a7]
-  - 🇺🇸US_1896|1014KB/s|A004-260618 [c44ee0a776a9]
-  - 🇺🇸US-40.27.216.63-0183
-  - 🇺🇸US_1250|879KB/s|M003-260806 [36ed6fd0ff95]
-  - 🇺🇸US_1981|869KB/s|A004-260618 [1cba9b2bf004]
-  - 🇨🇦CA_226|1.1MB/s|M003-260806 [8bea3485d2af]
-  - 🇺🇸US_962|1.2MB/s|A004-260618 [10435ad01a18]
-  - 🇺🇸US_774|1.2MB/s|F003-260618 [2eba4e5f1e16]
-  - 🇺🇸US_1547|955KB/s|M003-260806 [b906c7170d34]
-  - 🇺🇸US_2128|1.1MB/s|M003-260806 [d35b41d8d430]
-  - 🇨🇦CA_3|1013KB/s|B004-260618 [aaccc4d64938]
-  - 🇺🇸US_761|1.2MB/s|F003-260618 [186d4e2d6a3d]
-  - 🇲🇽MX_37|873KB/s|M003-260806 [fb2b4e353265]
-  - 🇺🇸US_730|1.4MB/s|A004-260618 [70dde804fca3]
-  - 🇺🇸US_453|1.1MB/s|F003-260618 [8cd84e1d0563]
-  - 🇺🇸US_1962|1005KB/s|M003-260806 [f40c3f6c56d3]
-  - 🇺🇸US_2299|1.5MB/s|A004-260618 [7a437151d2f1]
-  - 🇺🇸US_1548|1.2MB/s|M003-260806 [72c9cbb2fef3]
-  - 🇺🇸US_2498|979KB/s|M003-260806 [71d9c0e79184]
-  - 🇺🇸US_1272|825KB/s|A004-260618 [fea66e914864]
-  - 🇺🇸US_2389|919KB/s|M003-260806 [b82d314517ae]
-  - 🇯🇵JP_104|701KB/s|A004-260618 [d995dfcf19b7]
-  - 🇺🇸US_74|613KB/s|A004-260618 [15d89ec5c46b]
-  - 🇺🇸US_13|1.0MB/s|S004-260618 [ad2611d604f7]
-  - 🇺🇸US_1510|781KB/s|B007-260618 [5e71ee29e143]
-  - 🇺🇸US_2051|886KB/s|B007-260618 [5ed8b71ceb3a]
-  - 🇯🇵JP_89|818KB/s|A004-260618 [3d08395b341c]
-  - 🇺🇸US_2476|740KB/s|M003-260806 [e8b7f9236e5b]
-  - 🇩🇪DE-151.242.31.180-0285
-  - 🇩🇪DE_87|552KB/s|C001-260618 [38b603007fbf]
-  - 🇫🇷FR_27|591KB/s|M003-260806 [5cacb73ff939]
-  - 🇬🇧GB_46|590KB/s|M003-260806 [68a97c35a1e6]
-  - 🇧🇪BE_7|574KB/s|F003-260618 [aafdc12a5435]
-  - 🇯🇵JP_88|611KB/s|A004-260618 [cb6b99a08dbe]
-  - 🇩🇪DE-151.242.31.45-0224
-  - 🇳🇱NL-109.201.152.181-8989
-  - 🇬🇧GB_67|621KB/s|B007-260618 [2ae57ce893ad]
-  - 🇩🇪DE-151.242.31.144-0241
-  - 🇺🇸US_1278|1.3MB/s|A004-260618 [0c0e034f5b72]
-  - 🇺🇦UA-188.191.111.49-0291
-  - 🇧🇪BE_21|578KB/s|B007-260618 [7d66cba13897]
-  - 🇬🇧GB_30|620KB/s|M003-260806 [1611c37a30ca]
-  - 🇬🇧GB_102|612KB/s|M003-260806 [36837d96a9dc]
-  - 🇬🇧GB_23|601KB/s|F003-260618 [b32a8218c920]
-  - 🇬🇧GB-82.153.62.154-0260
-  - 🇨🇱CL_1|524KB/s|F003-260618 [49fe698af49a]
-  - 🇳🇱NL_78|562KB/s|F003-260618 [f461ae5ff704]
-  - 🇨🇭CH_7|529KB/s|F003-260618 [3d67a882744f]
-  - 🇨🇭CH_14|523KB/s|F003-260618 [8acd50e85346]
-  - 🇬🇧GB-82.153.62.72-0275
-  - 🇨🇭CH-178.94.213.18-0302
-  - 🇫🇷FR-167.17.64.175-0537
-  - 🇬🇧GB_139|613KB/s|M003-260806 [7f84330c8687]
-  - 🇦🇺AU_1|521KB/s|F003-260618 [eb67166687a0]
-  - 🇪🇸ES-5.188.181.201-5926
-  - 🇸🇬SG-149.88.107.74-0599
-  - 🇬🇧GB_29|605KB/s|M003-260806 [5ee8a781af8d]
-  - 🇸🇬SG-158.173.142.9-0597
-  - 🇨🇭CH_19|514KB/s|B007-260618 [0634798d0960]
-  - 🇳🇱NL_85|547KB/s|A004-260618 [981c4a626570]
-  - 🇪🇸ES-5.188.181.201-5944
-  - 🇨🇭CH-186.190.215.177-0502
-  - 🇨🇭CH_24|521KB/s|M003-260806 [9ee933f46a5b]
-  - 🇸🇪SE-45.159.13.9-0595
-  - 🇸🇪SE_8|512KB/s|B007-260618 [2677e61a0f18]
-  - 🇮🇹IT-202.50.253.27-0315
-  - 🇪🇸ES-93.177.115.54-0284
-  - 🇦🇹AT_3|517KB/s|M003-260806 [dd1de2d78118]
-  - 🇺🇸US_1508|595KB/s|M003-260806 [f8197646da6e]
-  - 🇦🇪AE-151.247.88.18-6027
-  - 🇪🇸ES-93.177.115.81-0524
-  - 🇪🇸ES-93.177.115.27-5940
-  - 🇬🇧GB_148|555KB/s|M003-260806 [1a15df46b983]
-  - 🇳🇱NL_67|513KB/s|B007-260618 [1b2214de69f3]
-  - 🇫🇷FR_84|514KB/s|M003-260806 [27b9ad28d403]
-  - 🇳🇱NL_99|537KB/s|B004-260618 [e8c8e32c343b]
-  - 🇬🇧GB-141.98.101.181-5996
-  - 🇳🇱NL_122|513KB/s|B007-260618 [83205e7496e8]
-  - 🇫🇷FR-167.17.64.87-0528
-  - 🇩🇪DE_19|530KB/s|A004-260618 [68880354e2d6]
-  - US美国(mibei77.com 米贝节点分享)
-  - 🇸🇬SG新加坡丨yoyapai.com
-  - 🇺🇸US_2226|700KB/s|M003-260806 [4325238e5ded]
-  - 🇺🇸US_2505|4.7MB/s|A004-260618 [177fd5036d36]
-  - 🇮🇹IT-202.50.253.45-0321
+  - 🇺🇸US-185.230.230.18-0164
+  - 🇺🇸US_2191|1.3MB/s|A004-260618 [8aa70b02a772]
+  - 🇺🇸US_1261|1.2MB/s|A004-260618 [6b2b11f9eb96]
+  - 🇺🇸US_1801|931KB/s|B007-260618 [8899efc52f1d]
+  - 🇺🇸US_562|1.1MB/s|A004-260618 [174b52a4c880]
+  - 🇺🇸US_2318|1.1MB/s|B007-260618 [66a01686e092]
+  - 🇺🇸US_2475|1.1MB/s|M003-260806 [57dc19f13fa9]
+  - 🇺🇸US_544|1.1MB/s|A004-260618 [94dd46c7b2e2]
+  - 🇺🇸US_526|1.1MB/s|A001-260618 [bed7d31f3a41]
+  - 🇺🇸US_1047|1.2MB/s|A004-260618 [255febd490d5]
+  - 🇺🇸US_1805|1.2MB/s|A004-260618 [b1e7da18f32b]
+  - 🇺🇸US_2146|685KB/s|A004-260618 [1005a7a235f5]
+  - 🇺🇸US_1121|1.0MB/s|A004-260618 [65dbf7297925]
+  - 🇺🇸US_796|1.1MB/s|A004-260618 [7a4fa7531dd9]
+  - 🇺🇸US_867|1.1MB/s|F003-260618 [f7195f77cdf1]
+  - 🇺🇸US_2332|1.4MB/s|M003-260806 [dbae4bee0d05]
+  - 🇺🇸US_1544|1.3MB/s|A004-260618 [c9bd972ea6ba]
+  - 🇺🇸US_429|1.2MB/s|F003-260618 [7e77e74769d0]
+  - 🇺🇸US_1788|989KB/s|A004-260618 [1423215b8a89]
+  - 🇺🇸US_1152|1.1MB/s|A004-260618 [d9c7608d0317]
+  - 🇺🇸US_1787|1.0MB/s|A004-260618 [482445dffa70]
+  - 🇺🇸US_2064|2.0MB/s|A004-260618 [cc0ef0963624]
+  - 🇺🇸US_2333|678KB/s|M003-260806 [591823ca9837]
+  - 🇺🇸US_2036|1.4MB/s|A004-260618 [9d7ca50eb9d6]
+  - 🇺🇸US-38.121.43.231-0218
+  - 🇺🇸US_2546|1.6MB/s|M003-260806 [6f1954a46298]
+  - 🇺🇸US_2106|986KB/s|M003-260806 [ab7eb169dc60]
+  - 🇺🇸US_2140|711KB/s|M003-260806 [c797a5e63c42]
+  - 🇺🇸US_1171|1.3MB/s|A004-260618 [817945c39d3c]
+  - 🇺🇸US_351|1.4MB/s|A004-260618 [93a4b33b58bf]
+  - 🇺🇸US-207.210.125.36-0162
+  - 🇺🇸US_1727|1.2MB/s|A004-260618 [535344454c44]
+  - 🇺🇸US_953|1.2MB/s|A004-260618 [45f58f0af339]
+  - 🇺🇸US_7|1.2MB/s|A004-260618 [9902fbc3a321]
+  - 🇺🇸US_1815|1.3MB/s|B007-260618 [a1b2736b2d0a]
+  - ❓Other_4|681KB/s|A004-260618 [49118008966a]
+  - 🇺🇸US_1942|923KB/s|B007-260618 [2e5853f538d8]
+  - 🇺🇸US_590|1.8MB/s|B007-260618 [d7c84252bc3f]
+  - 🇺🇸US_2193|1.3MB/s|A004-260618 [13a9ffc5b1c8]
+  - 🇺🇸US_594|1.2MB/s|A004-260618 [994f066d1f49]
+  - 🇺🇸US_479|1.5MB/s|F003-260618 [055524d8ddb0]
+  - 🇺🇸US_1447|1.3MB/s|A004-260618 [df7803be5806]
+  - 🇺🇸US_620|930KB/s|B007-260618 [58e8ec0a3538]
+  - 🇺🇸US_1234|965KB/s|A004-260618 [633575a02eed]
+  - 🇺🇸US_661|2.7MB/s|A004-260618 [5434014509e9]
+  - 🇺🇸US_1467|1.2MB/s|A004-260618 [6f1ce35e2ba2]
+  - 🇺🇸US_2378|764KB/s|M003-260806 [51c2c9ef75da]
+  - 🇺🇸US_1051|1.3MB/s|A004-260618 [fb62a03f6148]
+  - 🇺🇸US_1365|5.8MB/s|A004-260618 [02166ce894b6]
+  - 🇺🇸US_1763|1.1MB/s|A004-260618 [2fa66006f691]
+  - 🇺🇸US_2034|3.1MB/s|A004-260618 [75d6ba2a54ca]
+  - 🇺🇸US_731|1.3MB/s|A004-260618 [2fcea330288f]
+  - 🇺🇸US_217|844KB/s|A004-260618 [ca93f89b2a65]
+  - 🇺🇸US_2045|1.5MB/s|A004-260618 [962ec66fc2ad]
+  - 🇺🇸US-76.9.109.63-0179
+  - 🇺🇸US_9|843KB/s|A004-260618 [02d17e3be979]
+  - 🇺🇸US_273|2.3MB/s|A001-260618 [6fbd84349018]
+  - 🇺🇸US_1366|2.5MB/s|A004-260618 [4900d424aeb8]
+  - 🇺🇸US_1010|3.6MB/s|A004-260618 [fbfcfe98c4b4]
+  - 🇲🇽MX_30|1.1MB/s|M003-260806 [c1608e8ef270]
+  - 🇬🇧GB-172.99.190.64-0544
+  - 🇺🇸US_601|1.2MB/s|A004-260618 [b62fde240e59]
+  - 🇺🇸US_2187|890KB/s|M003-260806 [412eb1f3ff26]
+  - 🇬🇧GB-38.114.120.191-0545
+  - 🇺🇸US_1446|1.2MB/s|A004-260618 [000f7eb7869d]
+  - 🇬🇧GB-82.153.62.172-0240
+  - 🇩🇪DE-151.242.31.18-0231
+  - 🇬🇧GB_108|603KB/s|M003-260806 [d6daffea0be7]
+  - 🇬🇧GB-141.98.101.182-6004
+  - 🇬🇧GB_121|594KB/s|M003-260806 [1a2e1ab08b97]
+  - 🇬🇧GB-82.153.233.81-0292
+  - 🇺🇸US_258|1.5MB/s|A001-260618 [ad80c71f5975]
+  - 🇳🇱NL-193.29.139.168-6060
+  - 🇬🇧GB-82.38.31.35-6007
+  - 🇪🇸ES-5.188.181.201-5929
+  - 🇳🇱NL_31|539KB/s|B006-260618 [dad9ed5e91b3]
+  - 🇮🇹IT-202.50.253.54-0337
+  - 🇺🇸US_1704|1.5MB/s|A004-260618 [b40d2cb71950]
+  - 🇮🇹IT-202.50.253.36-6069
+  - 🇩🇪DE-64.204.147.108-0236
+  - 🇩🇪DE_12|547KB/s|F003-260618 [cbb6aa82fa9e]
+  - 🇪🇸ES_6|541KB/s|F003-260618 [2ffd0172d4e8]
+  - 🇪🇸ES_5|538KB/s|F003-260618 [77f5e167fb27]
+  - 🇺🇸US_2131|825KB/s|A004-260618 [0574ebed2431]
+  - 🇦🇹AT_2|526KB/s|B007-260618 [b692d7eee1f3]
+  - 🇪🇸ES-93.177.115.72-0297
+  - 🇬🇧GB_76|551KB/s|M003-260806 [64cd3943b636]
+  - 🇬🇧GB_155|548KB/s|M003-260806 [2ee6e81c26a3]
+  - 🇬🇧GB-82.38.31.217-0300
+  - 🇵🇪PE_1|578KB/s|M003-260806 [785e43dcfb2e]
+  - 🇯🇵JP_103|771KB/s|M003-260806 [18fcdfc7a861]
+  - 🇯🇵JP-163.8.44.18-5904
+  - 🇯🇵JP_79|837KB/s|A004-260618 [3d08395b341c]
+  - 🇺🇸US_2054|1.5MB/s|B007-260618 [eba04469c608]
+  - 🇩🇪DE_125|523KB/s|M003-260806 [f21c69eff8e0]
+  - 🇯🇵JP_89|653KB/s|A004-260618 [cb6b99a08dbe]
+  - 🇦🇺AU-158.173.18.209-0482
+  - 🇯🇵JP_75|584KB/s|A004-260618 [8f0d404b07f5]
+  - 🇺🇸US_138|3.5MB/s|M003-260806 [7e6b5ba8541a]
+  - 🇬🇧GB-82.38.31.191-0305
+  - 🇺🇸US_2490|1.2MB/s|M003-260806 [fb49ca9bb993]
+  - 🇩🇪DE_122|564KB/s|M003-260806 [190851f15e3a]
   - DE德国(mibei77.com 米贝节点分享)
-  - RU俄罗斯(mibei77.com 米贝节点分享)
-  - 🇬🇧GB_135|533KB/s|M003-260806 [d5d9c1f95ff5]
-  - 🇺🇸US_751|1.1MB/s|C001-260618 [f115d532438f]
-  - 🇺🇸US_2549|1.5MB/s|M003-260806 [943e73b952d0]
-  - 🇺🇸US_1581|634KB/s|M003-260806 [de3136338219]
-  - 🇺🇸US_1810|1.2MB/s|M003-260806 [bdd873646619]
-  - 🇺🇸US_2496|1.1MB/s|M003-260806 [4661a6509520]
-  - 🇨🇦CA_24|559KB/s|A004-260618 [49118008966a]
-  - 🇺🇸US_2346|1.7MB/s|A004-260618 [4f53a989de3f]
-  - 🇺🇸US_1821|549KB/s|A004-260618 [2f5532efc1f2]
-  - 🇺🇸US_978|736KB/s|A004-260618 [1d50c323ba41]
-  - ❓Other_11|793KB/s|M003-260806 [c1d971dbacd8]
-  - 拉脱维亚(mibei77.com 米贝节点分享)
-  - 🇺🇸US_2215|824KB/s|M003-260806 [5dfa85a25233]
-  - 芬兰+V2CROSS.COM
-  - 🇯🇵JP_108|757KB/s|M003-260806 [ba6178419992]
-  - 🇺🇸US_576|1.2MB/s|B007-260618 [b96d8ff053c5]
-  - ❓Other_2|1.7MB/s|A004-260618 [366cc848546c]
-  - 🇬🇧GB_51|612KB/s|M003-260806 [e24375bcbb40]
-  - 🇫🇮FI-213.176.92.148-0527
+  - 🇨🇦CA_219|767KB/s|A004-260618 [132e9e647a23]
+  - 🇺🇸US_2300|564KB/s|A004-260618 [3e8d12eae4c7]
+  - 🇫🇷FR_26|576KB/s|M003-260806 [c5b7f96af28d]
+  - 乌克兰(mibei77.com 米贝节点分享)
+  - 🇺🇸US_984|854KB/s|A004-260618 [e34f6c727318]
+  - 🇩🇪DE_128|513KB/s|M003-260806 [ccd3973278c8]
+  - 🇺🇸US_932|662KB/s|A004-260618 [67df1e09b228]
   - DIRECT
 rules:
 - MATCH,🚀 节点选择
