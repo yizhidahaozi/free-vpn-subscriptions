@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T16:28:04.902342+00:00",
+  "checked_at": "2026-12-26T16:31:51.915472+00:00",
   "sources_configured": 3,
   "sources_succeeded": 3,
   "source_details": [
@@ -23,15 +23,15 @@
     }
   ],
   "fetched_uri_count": 4956,
-  "unique_tcp_reachable_count": 1734,
+  "unique_tcp_reachable_count": 1742,
   "proxy_tested_count": 400,
-  "proxy_usable_count": 14,
+  "proxy_usable_count": 147,
   "proxy_test_limit_per_run": 400,
   "protocol_counts": {
-    "vmess": 3,
-    "vless": 11,
+    "vmess": 0,
+    "vless": 7,
     "trojan": 0,
-    "ss": 0
+    "ss": 140
   },
   "note": "Proxy-usable means a sing-box outbound passed an HTTPS request through a local SOCKS5 inbound. Tests cover a rotating slice; this is not a speed, privacy, or anonymity audit."
 }
