@@ -5,72 +5,191 @@ mode: rule
 log-level: warning
 proxies:
 - type: vless
-  server: 95.174.68.188
-  port: 14430
+  server: 152.53.33.156
+  port: 443
   tls: false
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  servername: 95.174.68.188
-  ws_path: /vless
-  ws_host: 95.174.68.188
-  name: 🇦🇪[www.v2nodes.com] vless-AE-1...
-  udp: true
-- type: vless
-  server: 57.129.131.200
-  port: 4443
-  tls: false
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  name: 🇬🇧[www.v2nodes.com] vless-GB-1...
-  udp: true
-- type: vless
-  server: 152.69.226.63
-  port: 25555
-  tls: false
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  uuid: 9056b54b-fee1-4c05-a7a2-bacfb296eb7a
   network: ws
   ws_path: /
-  ws_host: ''
-  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  ws_host: 152.53.33.156
+  name: '🇩🇪 德国 | DEU #4'
   udp: true
 - type: vless
-  server: 138.124.86.230
-  port: 48115
-  tls: true
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  network: grpc
-  servername: 138-124-86-230.sslip.io
-  fingerprint: firefox
-  grpc_service_name: 138-124-86-230-sslip-io
-  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
-  udp: true
-- type: vless
-  server: aisplay.ais.co.th
-  port: 80
+  server: 158.178.233.216
+  port: 443
   tls: false
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
   network: ws
-  servername: aisplay.ais.co.th
-  ws_path: /put
-  ws_host: ds6fb3q8fg3nh.cloudfront.net
-  name: 🇹🇭[www.v2nodes.com] vless-TH-1...
+  ws_path: /
+  ws_host: 158.178.233.216
+  name: '🇸🇬 新加坡 | SGP #2'
   udp: true
 - type: vless
-  server: 150.95.109.109
-  port: 2086
+  server: 192.9.228.125
+  port: 8443
   tls: false
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  name: 🇻🇳[www.v2nodes.com] vless-VN-1...
+  uuid: a71a3430-f22e-4317-b0c8-6dadf2b2c9e4
+  network: ws
+  ws_path: /
+  ws_host: 192.9.228.125
+  name: '🇺🇸 美国 | USA #1'
+  udp: true
+- type: vless
+  server: 209.141.46.247
+  port: 8443
+  tls: false
+  uuid: 9b5d497d-06fd-4a0a-b4de-650d1a21e384
+  network: ws
+  ws_path: /
+  ws_host: 209.141.46.247
+  name: '🇺🇸 美国 | USA #3'
+  udp: true
+- type: vless
+  server: 45.61.188.158
+  port: 8443
+  tls: false
+  uuid: 609a5fff-733e-4ceb-b8c5-fb5b6da89382
+  network: ws
+  ws_path: /
+  ws_host: 45.61.188.158
+  name: '🇺🇸 美国 | USA #8'
+  udp: true
+- type: vless
+  server: 196.196.148.227
+  port: 443
+  tls: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  servername: 6d0d3ct.se5.h1clayd.shop
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short_id: 5d790b096b251cd7
+  name: 爱沙尼亚+V2CROSS.COM
+  udp: true
+- type: vless
+  server: 164.5.225.111
+  port: 443
+  tls: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  servername: 6eceedt.tr2.safetunn.shop
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short_id: 35743ad235e9b7aa
+  name: 芬兰+V2CROSS.COM
+  udp: true
+- type: vless
+  server: 151.244.213.7
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 伊朗+V2CROSS.COM
+  udp: true
+- type: vless
+  server: 138.16.160.132
+  port: 443
+  tls: true
+  uuid: Fluffy_VPN-IrUwcGXw
+  flow: xtls-rprx-vision
+  servername: ya.ru
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
+  name: 美国+罗德岛州普罗维登斯市布朗大学
+  udp: true
+- type: vless
+  server: 87.82.61.52
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 英国+V2CROSS.COM
+  udp: true
+- type: vless
+  server: 151.244.213.52
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 伊朗+V2CROSS.COM
+  udp: true
+- type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws_path: /vless
+  ws_host: ''
+  name: 🇯🇵JP-168.110.63.247-6243
+  udp: true
+- type: vmess
+  server: 54.37.131.126
+  port: 80
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws_path: /
+  ws_host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+  name: 🇫🇷FR-54.37.131.126-1325
+  udp: true
+- type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws_path: /cctv13.m3u8
+  ws_host: kr02.a0a.xyz
+  name: 🇰🇷KR-132.145.80.230-1322
   udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - 🇬🇧[www.v2nodes.com] vless-GB-1...
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇹🇭[www.v2nodes.com] vless-TH-1...
-  - 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - '🇩🇪 德国 | DEU #4'
+  - '🇸🇬 新加坡 | SGP #2'
+  - '🇺🇸 美国 | USA #1'
+  - '🇺🇸 美国 | USA #3'
+  - '🇺🇸 美国 | USA #8'
+  - 爱沙尼亚+V2CROSS.COM
+  - 芬兰+V2CROSS.COM
+  - 伊朗+V2CROSS.COM
+  - 美国+罗德岛州普罗维登斯市布朗大学
+  - 英国+V2CROSS.COM
+  - 伊朗+V2CROSS.COM
+  - 🇯🇵JP-168.110.63.247-6243
+  - 🇫🇷FR-54.37.131.126-1325
+  - 🇰🇷KR-132.145.80.230-1322
   - DIRECT
 rules:
 - MATCH,🚀 节点选择
