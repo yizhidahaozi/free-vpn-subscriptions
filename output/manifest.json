@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T17:04:24.412222+00:00",
+  "checked_at": "2026-12-26T17:08:10.077909+00:00",
   "sources_configured": 3,
   "sources_succeeded": 3,
   "source_details": [
@@ -23,13 +23,13 @@
     }
   ],
   "fetched_uri_count": 4956,
-  "unique_tcp_reachable_count": 1885,
+  "unique_tcp_reachable_count": 1886,
   "proxy_tested_count": 400,
-  "proxy_usable_count": 87,
+  "proxy_usable_count": 89,
   "proxy_test_limit_per_run": 400,
   "protocol_counts": {
-    "vmess": 2,
-    "vless": 3,
+    "vmess": 1,
+    "vless": 6,
     "trojan": 0,
     "ss": 82
   },

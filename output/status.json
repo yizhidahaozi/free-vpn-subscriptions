@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-26T17:04:24.412222+00:00",
+  "updated_at": "2026-12-26T17:08:10.077909+00:00",
   "status": "success",
   "candidate_count": 4956,
-  "tcp_reachable_count": 1885,
+  "tcp_reachable_count": 1886,
   "proxy_tested_count": 400,
-  "proxy_usable_count": 87,
+  "proxy_usable_count": 89,
   "sources_succeeded": 3,
   "protocol_counts": {
-    "vmess": 2,
-    "vless": 3,
+    "vmess": 1,
+    "vless": 6,
     "trojan": 0,
     "ss": 82
   }
