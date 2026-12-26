@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T17:43:26.989472+00:00",
+  "checked_at": "2026-12-26T17:46:37.315231+00:00",
   "sources_configured": 6,
   "sources_succeeded": 4,
   "source_details": [
@@ -40,539 +40,557 @@
     }
   ],
   "fetched_uri_count": 4902,
-  "unique_tcp_reachable_count": 1875,
+  "unique_tcp_reachable_count": 1873,
   "proxy_tested_count": 400,
-  "proxy_usable_count": 87,
+  "proxy_usable_count": 90,
   "proxy_test_limit_per_run": 400,
   "protocol_counts": {
-    "vmess": 2,
-    "vless": 7,
+    "vmess": 1,
+    "vless": 10,
     "trojan": 0,
-    "ss": 78
+    "ss": 79
   },
   "latency_measurement": "curl HTTPS elapsed time in milliseconds, first successful endpoint; indicative only",
   "node_metrics": [
     {
-      "name": "🇺🇸US-193.151.163.18-0168",
+      "name": "🇺🇸US-173.244.56.9-6156",
       "protocol": "ss",
-      "server": "193.151.163.18",
-      "latency_ms": 48.1
-    },
-    {
-      "name": "🇺🇸US-198.98.53.130-6158",
-      "protocol": "ss",
-      "server": "198.98.53.130",
-      "latency_ms": 82.2
-    },
-    {
-      "name": "🇺🇸US-40.27.216.36-0310",
-      "protocol": "ss",
-      "server": "40.27.216.36",
-      "latency_ms": 93.1
-    },
-    {
-      "name": "🇺🇸US-40.27.216.63-0183",
-      "protocol": "ss",
-      "server": "40.27.216.63",
-      "latency_ms": 98.6
-    },
-    {
-      "name": "🇺🇸US-193.151.160.9-0186",
-      "protocol": "ss",
-      "server": "193.151.160.9",
-      "latency_ms": 99.2
-    },
-    {
-      "name": "🇺🇸US-68.67.199.225-0150",
-      "protocol": "ss",
-      "server": "68.67.199.225",
-      "latency_ms": 103.8
-    },
-    {
-      "name": "🇺🇸US-172.111.36.151-0220",
-      "protocol": "ss",
-      "server": "172.111.36.151",
-      "latency_ms": 107.9
-    },
-    {
-      "name": "🇺🇸US-68.67.199.171-0155",
-      "protocol": "ss",
-      "server": "68.67.199.171",
-      "latency_ms": 108.8
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.117-0148",
-      "protocol": "ss",
-      "server": "178.93.212.117",
-      "latency_ms": 110.6
-    },
-    {
-      "name": "🇺🇸US-23.108.41.71-0149",
-      "protocol": "ss",
-      "server": "23.108.41.71",
-      "latency_ms": 111.1
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.126-0167",
-      "protocol": "ss",
-      "server": "178.93.212.126",
-      "latency_ms": 111.3
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.36-0199",
-      "protocol": "ss",
-      "server": "178.93.212.36",
-      "latency_ms": 119.5
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.63-0207",
-      "protocol": "ss",
-      "server": "178.93.212.63",
-      "latency_ms": 120.7
-    },
-    {
-      "name": "🇺🇸US-158.173.6.209-0194",
-      "protocol": "ss",
-      "server": "158.173.6.209",
-      "latency_ms": 176.1
-    },
-    {
-      "name": "🇺🇸US-84.20.18.99-0201",
-      "protocol": "ss",
-      "server": "84.20.18.99",
-      "latency_ms": 183.2
-    },
-    {
-      "name": "🇨🇦CA-178.93.212.81-0214",
-      "protocol": "ss",
-      "server": "178.93.212.81",
-      "latency_ms": 186.2
-    },
-    {
-      "name": "🇺🇸US-158.173.6.9-0198",
-      "protocol": "ss",
-      "server": "158.173.6.9",
-      "latency_ms": 189.3
+      "server": "173.244.56.9",
+      "latency_ms": 50.6
     },
     {
       "name": "🇺🇸US-173.244.56.6-6155",
       "protocol": "ss",
       "server": "173.244.56.6",
-      "latency_ms": 201.4
+      "latency_ms": 52.7
     },
     {
-      "name": "🇺🇸US-173.244.56.9-6156",
+      "name": "🇺🇸US-84.20.18.99-0201",
       "protocol": "ss",
-      "server": "173.244.56.9",
-      "latency_ms": 204.0
+      "server": "84.20.18.99",
+      "latency_ms": 120.3
     },
     {
-      "name": "🇺🇸US-185.122.130.18-5952",
+      "name": "🇺🇸US-158.173.6.209-0194",
       "protocol": "ss",
-      "server": "185.122.130.18",
-      "latency_ms": 225.7
+      "server": "158.173.6.209",
+      "latency_ms": 120.4
     },
     {
-      "name": "🇺🇸US-176.116.34.18-0210",
+      "name": "🇺🇸US-167.88.63.15-0221",
       "protocol": "ss",
-      "server": "176.116.34.18",
-      "latency_ms": 238.8
-    },
-    {
-      "name": "🇪🇸ES-5.188.181.201-5943",
-      "protocol": "ss",
-      "server": "5.188.181.201",
-      "latency_ms": 268.2
-    },
-    {
-      "name": "🇳🇱NL-109.201.152.181-8989",
-      "protocol": "ss",
-      "server": "109.201.152.181",
-      "latency_ms": 281.3
-    },
-    {
-      "name": "🇩🇪DE-64.204.147.27-6152",
-      "protocol": "ss",
-      "server": "64.204.147.27",
-      "latency_ms": 282.3
-    },
-    {
-      "name": "🇬🇧GB-38.114.120.221-0550",
-      "protocol": "ss",
-      "server": "38.114.120.221",
-      "latency_ms": 288.4
-    },
-    {
-      "name": "🇩🇪DE-64.204.147.45-6168",
-      "protocol": "ss",
-      "server": "64.204.147.45",
-      "latency_ms": 290.6
-    },
-    {
-      "name": "🇬🇧GB-172.99.190.13-0540",
-      "protocol": "ss",
-      "server": "172.99.190.13",
-      "latency_ms": 291.1
-    },
-    {
-      "name": "🇩🇪DE-151.242.31.144-0241",
-      "protocol": "ss",
-      "server": "151.242.31.144",
-      "latency_ms": 291.6
-    },
-    {
-      "name": "🇬🇧GB-141.98.101.181-5996",
-      "protocol": "ss",
-      "server": "141.98.101.181",
-      "latency_ms": 292.2
-    },
-    {
-      "name": "🇬🇧GB-82.153.62.163-0261",
-      "protocol": "ss",
-      "server": "82.153.62.163",
-      "latency_ms": 292.7
-    },
-    {
-      "name": "🇩🇪DE-64.204.147.198-0235",
-      "protocol": "ss",
-      "server": "64.204.147.198",
-      "latency_ms": 295.7
-    },
-    {
-      "name": "🇮🇸IS-158.173.199.9-0256",
-      "protocol": "ss",
-      "server": "158.173.199.9",
-      "latency_ms": 295.8
-    },
-    {
-      "name": "🇬🇧GB-82.153.62.190-0233",
-      "protocol": "ss",
-      "server": "82.153.62.190",
-      "latency_ms": 296.0
-    },
-    {
-      "name": "🇬🇧GB-82.153.62.18-0243",
-      "protocol": "ss",
-      "server": "82.153.62.18",
-      "latency_ms": 299.0
-    },
-    {
-      "name": "🇳🇱NL-217.217.212.36-0258",
-      "protocol": "ss",
-      "server": "217.217.212.36",
-      "latency_ms": 301.1
-    },
-    {
-      "name": "🇫🇷FR-38.109.228.210-0532",
-      "protocol": "ss",
-      "server": "38.109.228.210",
-      "latency_ms": 305.2
-    },
-    {
-      "name": "🇩🇪DE-64.204.147.243-6162",
-      "protocol": "ss",
-      "server": "64.204.147.243",
-      "latency_ms": 305.9
-    },
-    {
-      "name": "🇩🇪DE-151.242.31.198-6031",
-      "protocol": "ss",
-      "server": "151.242.31.198",
-      "latency_ms": 307.4
-    },
-    {
-      "name": "🇩🇪DE-64.204.147.153-0234",
-      "protocol": "ss",
-      "server": "64.204.147.153",
-      "latency_ms": 307.7
-    },
-    {
-      "name": "🇬🇧GB-82.38.31.181-0324",
-      "protocol": "ss",
-      "server": "82.38.31.181",
-      "latency_ms": 308.6
-    },
-    {
-      "name": "🇩🇪DE-64.204.147.225-0245",
-      "protocol": "ss",
-      "server": "64.204.147.225",
-      "latency_ms": 310.6
-    },
-    {
-      "name": "🇫🇷FR-23.162.152.22-0533",
-      "protocol": "ss",
-      "server": "23.162.152.22",
-      "latency_ms": 310.6
-    },
-    {
-      "name": "🇬🇧GB-82.153.233.36-0290",
-      "protocol": "ss",
-      "server": "82.153.233.36",
-      "latency_ms": 314.5
-    },
-    {
-      "name": "🇬🇧GB-178.83.185.156-0585",
-      "protocol": "ss",
-      "server": "178.83.185.156",
-      "latency_ms": 315.8
-    },
-    {
-      "name": "🇬🇧GB-82.153.233.54-0282",
-      "protocol": "ss",
-      "server": "82.153.233.54",
-      "latency_ms": 317.4
-    },
-    {
-      "name": "🇬🇧GB-82.38.31.202-0299",
-      "protocol": "ss",
-      "server": "82.38.31.202",
-      "latency_ms": 323.0
-    },
-    {
-      "name": "🇳🇱NL-193.29.139.147-0341",
-      "protocol": "ss",
-      "server": "193.29.139.147",
-      "latency_ms": 324.0
-    },
-    {
-      "name": "🇨🇭CH-186.190.215.177-0502",
-      "protocol": "ss",
-      "server": "186.190.215.177",
-      "latency_ms": 325.0
-    },
-    {
-      "name": "🇮🇹IT-202.50.253.18-0316",
-      "protocol": "ss",
-      "server": "202.50.253.18",
-      "latency_ms": 331.5
-    },
-    {
-      "name": "🇬🇧GB-82.38.31.46-0576",
-      "protocol": "ss",
-      "server": "82.38.31.46",
-      "latency_ms": 332.0
-    },
-    {
-      "name": "🇩🇪DE-64.204.147.9-0287",
-      "protocol": "ss",
-      "server": "64.204.147.9",
-      "latency_ms": 335.3
-    },
-    {
-      "name": "🇩🇪DE-64.204.147.126-6154",
-      "protocol": "ss",
-      "server": "64.204.147.126",
-      "latency_ms": 335.5
-    },
-    {
-      "name": "🇮🇹IT-202.50.253.144-6067",
-      "protocol": "ss",
-      "server": "202.50.253.144",
-      "latency_ms": 337.9
-    },
-    {
-      "name": "🇮🇹IT-202.50.253.18-0322",
-      "protocol": "ss",
-      "server": "202.50.253.18",
-      "latency_ms": 341.1
-    },
-    {
-      "name": "🇮🇹IT-202.50.253.27-0327",
-      "protocol": "ss",
-      "server": "202.50.253.27",
-      "latency_ms": 348.1
-    },
-    {
-      "name": "🇺🇦UA-185.164.175.81-0566",
-      "protocol": "ss",
-      "server": "185.164.175.81",
-      "latency_ms": 352.1
-    },
-    {
-      "name": "🇬🇧GB-82.110.60.9-0340",
-      "protocol": "ss",
-      "server": "82.110.60.9",
-      "latency_ms": 352.2
-    },
-    {
-      "name": "🇮🇹IT-202.50.253.45-0318",
-      "protocol": "ss",
-      "server": "202.50.253.45",
-      "latency_ms": 353.4
-    },
-    {
-      "name": "🇨🇭CH-79.127.184.75-0508",
-      "protocol": "ss",
-      "server": "79.127.184.75",
-      "latency_ms": 355.7
-    },
-    {
-      "name": "🇦🇪AE-151.247.88.9-0592",
-      "protocol": "ss",
-      "server": "151.247.88.9",
-      "latency_ms": 363.8
-    },
-    {
-      "name": "🇸🇪SE-45.159.13.9-0595",
-      "protocol": "ss",
-      "server": "45.159.13.9",
-      "latency_ms": 364.9
-    },
-    {
-      "name": "🇪🇸ES-93.177.115.90-5942",
-      "protocol": "ss",
-      "server": "93.177.115.90",
-      "latency_ms": 365.7
-    },
-    {
-      "name": "🇬🇧GB-82.38.31.184-0334",
-      "protocol": "ss",
-      "server": "82.38.31.184",
-      "latency_ms": 366.8
-    },
-    {
-      "name": "🇪🇸ES-93.177.115.81-0524",
-      "protocol": "ss",
-      "server": "93.177.115.81",
-      "latency_ms": 372.4
-    },
-    {
-      "name": "🇪🇸ES-93.177.115.27-5940",
-      "protocol": "ss",
-      "server": "93.177.115.27",
-      "latency_ms": 379.3
-    },
-    {
-      "name": "🇪🇸ES-93.177.115.54-0284",
-      "protocol": "ss",
-      "server": "93.177.115.54",
-      "latency_ms": 380.7
-    },
-    {
-      "name": "🇧🇷 巴西 | BRA #4",
-      "protocol": "ss",
-      "server": "151.244.213.9",
-      "latency_ms": 444.1
-    },
-    {
-      "name": "🇳🇱NL-108.181.124.226-0232",
-      "protocol": "ss",
-      "server": "108.181.124.226",
-      "latency_ms": 457.2
-    },
-    {
-      "name": "🇹🇼TW-136.176.200.18-6125",
-      "protocol": "ss",
-      "server": "136.176.200.18",
-      "latency_ms": 461.7
-    },
-    {
-      "name": "🇮🇹IT-91.201.65.122-6049",
-      "protocol": "ss",
-      "server": "91.201.65.122",
-      "latency_ms": 468.4
-    },
-    {
-      "name": "巴西(mibei77.com 米贝节点分享)",
-      "protocol": "vless",
-      "server": "151.244.213.43",
-      "latency_ms": 570.7
-    },
-    {
-      "name": "NL荷兰(mibei77.com 米贝节点分享)",
-      "protocol": "vless",
-      "server": "151.244.213.7",
-      "latency_ms": 582.3
-    },
-    {
-      "name": "BR巴西(mibei77.com 米贝节点分享)",
-      "protocol": "vless",
-      "server": "151.244.213.61",
-      "latency_ms": 584.0
-    },
-    {
-      "name": "🇦🇺AU-158.173.18.9-0481",
-      "protocol": "ss",
-      "server": "158.173.18.9",
-      "latency_ms": 656.3
-    },
-    {
-      "name": "🇭🇰HK-151.247.44.9-0552",
-      "protocol": "ss",
-      "server": "151.247.44.9",
-      "latency_ms": 656.6
-    },
-    {
-      "name": "🇦🇺AU-158.173.18.209-0482",
-      "protocol": "ss",
-      "server": "158.173.18.209",
-      "latency_ms": 662.6
-    },
-    {
-      "name": "🇸🇬 新加坡2|@ripaojiedian",
-      "protocol": "ss",
-      "server": "91.124.168.9",
-      "latency_ms": 663.1
-    },
-    {
-      "name": "🇸🇬SG-149.88.107.74-0599",
-      "protocol": "ss",
-      "server": "149.88.107.74",
-      "latency_ms": 667.7
-    },
-    {
-      "name": "🇲🇾MY-152.233.3.33-0572",
-      "protocol": "ss",
-      "server": "152.233.3.33",
-      "latency_ms": 726.8
-    },
-    {
-      "name": "US美国(mibei77.com 米贝节点分享)",
-      "protocol": "vless",
-      "server": "112.121.184.194",
-      "latency_ms": 1158.8
-    },
-    {
-      "name": "🇩🇪DE_1|1.1MB/s",
-      "protocol": "ss",
-      "server": "185.184.128.1",
-      "latency_ms": 1313.9
+      "server": "167.88.63.15",
+      "latency_ms": 175.6
     },
     {
       "name": "US美国(mibei77.com 米贝节点分享)",
       "protocol": "vless",
       "server": "www.fiverr.com",
-      "latency_ms": 1328.2
+      "latency_ms": 176.7
     },
     {
-      "name": "🇫🇮FI-213.176.92.148-0527",
+      "name": "🇲🇽MX-151.242.20.9-0276",
       "protocol": "ss",
-      "server": "213.176.92.148",
-      "latency_ms": 2327.2
+      "server": "151.242.20.9",
+      "latency_ms": 179.0
+    },
+    {
+      "name": "🇺🇸US-62.169.132.209-0171",
+      "protocol": "ss",
+      "server": "62.169.132.209",
+      "latency_ms": 182.0
+    },
+    {
+      "name": "🇺🇦UA-178.93.231.9-0193",
+      "protocol": "ss",
+      "server": "178.93.231.9",
+      "latency_ms": 184.8
+    },
+    {
+      "name": "🇺🇸US-76.9.109.54-0185",
+      "protocol": "ss",
+      "server": "76.9.109.54",
+      "latency_ms": 190.9
+    },
+    {
+      "name": "🇲🇽MX-151.242.20.18-0203",
+      "protocol": "ss",
+      "server": "151.242.20.18",
+      "latency_ms": 192.0
+    },
+    {
+      "name": "🇺🇸US-76.9.109.27-0180",
+      "protocol": "ss",
+      "server": "76.9.109.27",
+      "latency_ms": 192.6
+    },
+    {
+      "name": "🇺🇸US-193.151.163.18-0168",
+      "protocol": "ss",
+      "server": "193.151.163.18",
+      "latency_ms": 194.0
+    },
+    {
+      "name": "🇺🇸US-76.9.109.36-0211",
+      "protocol": "ss",
+      "server": "76.9.109.36",
+      "latency_ms": 195.8
+    },
+    {
+      "name": "🇺🇸US-40.27.216.27-6136",
+      "protocol": "ss",
+      "server": "40.27.216.27",
+      "latency_ms": 200.4
+    },
+    {
+      "name": "🇺🇸US-40.27.216.36-0310",
+      "protocol": "ss",
+      "server": "40.27.216.36",
+      "latency_ms": 212.1
+    },
+    {
+      "name": "🇺🇸US-67.220.74.31-0603",
+      "protocol": "ss",
+      "server": "67.220.74.31",
+      "latency_ms": 214.8
+    },
+    {
+      "name": "🇨🇦CA-178.93.212.117-0148",
+      "protocol": "ss",
+      "server": "178.93.212.117",
+      "latency_ms": 217.7
+    },
+    {
+      "name": "🇺🇸US-207.210.125.36-0162",
+      "protocol": "ss",
+      "server": "207.210.125.36",
+      "latency_ms": 222.1
+    },
+    {
+      "name": "🇺🇸US-176.116.32.18-0205",
+      "protocol": "ss",
+      "server": "176.116.32.18",
+      "latency_ms": 226.3
+    },
+    {
+      "name": "🇺🇸US-193.151.160.9-0186",
+      "protocol": "ss",
+      "server": "193.151.160.9",
+      "latency_ms": 241.3
+    },
+    {
+      "name": "🇹🇼TW-136.176.200.18-6125",
+      "protocol": "ss",
+      "server": "136.176.200.18",
+      "latency_ms": 337.8
+    },
+    {
+      "name": "🇳🇱NL-188.221.171.18-0257",
+      "protocol": "ss",
+      "server": "188.221.171.18",
+      "latency_ms": 414.8
+    },
+    {
+      "name": "🇪🇸ES-5.188.181.201-5924",
+      "protocol": "ss",
+      "server": "5.188.181.201",
+      "latency_ms": 417.8
+    },
+    {
+      "name": "🇲🇩MD-158.173.196.73-0569",
+      "protocol": "ss",
+      "server": "158.173.196.73",
+      "latency_ms": 419.2
+    },
+    {
+      "name": "🇬🇧GB-38.114.120.221-0550",
+      "protocol": "ss",
+      "server": "38.114.120.221",
+      "latency_ms": 419.5
+    },
+    {
+      "name": "🇫🇷FR-178.92.58.36-0225",
+      "protocol": "ss",
+      "server": "178.92.58.36",
+      "latency_ms": 423.0
+    },
+    {
+      "name": "🇪🇸ES-5.188.181.201-8318",
+      "protocol": "ss",
+      "server": "5.188.181.201",
+      "latency_ms": 425.8
+    },
+    {
+      "name": "🇩🇪DE-151.242.31.72-6022",
+      "protocol": "ss",
+      "server": "151.242.31.72",
+      "latency_ms": 428.7
+    },
+    {
+      "name": "🇩🇪DE-64.204.147.180-0250",
+      "protocol": "ss",
+      "server": "64.204.147.180",
+      "latency_ms": 431.0
+    },
+    {
+      "name": "🇩🇪DE-151.242.31.153-0263",
+      "protocol": "ss",
+      "server": "151.242.31.153",
+      "latency_ms": 432.5
+    },
+    {
+      "name": "🇬🇧GB-82.153.62.108-0252",
+      "protocol": "ss",
+      "server": "82.153.62.108",
+      "latency_ms": 433.4
+    },
+    {
+      "name": "🇪🇸ES-5.188.181.201-5932",
+      "protocol": "ss",
+      "server": "5.188.181.201",
+      "latency_ms": 433.6
+    },
+    {
+      "name": "🇩🇪DE-151.242.31.27-6020",
+      "protocol": "ss",
+      "server": "151.242.31.27",
+      "latency_ms": 435.4
+    },
+    {
+      "name": "🇩🇪DE-64.204.147.225-0245",
+      "protocol": "ss",
+      "server": "64.204.147.225",
+      "latency_ms": 435.6
+    },
+    {
+      "name": "🇩🇪DE-64.204.147.153-0234",
+      "protocol": "ss",
+      "server": "64.204.147.153",
+      "latency_ms": 436.1
+    },
+    {
+      "name": "🇪🇸ES-5.188.181.201-5943",
+      "protocol": "ss",
+      "server": "5.188.181.201",
+      "latency_ms": 437.2
+    },
+    {
+      "name": "🇺🇦UA-188.191.111.19-0242",
+      "protocol": "ss",
+      "server": "188.191.111.19",
+      "latency_ms": 437.2
+    },
+    {
+      "name": "🇬🇧GB-141.98.101.178-6003",
+      "protocol": "ss",
+      "server": "141.98.101.178",
+      "latency_ms": 438.2
+    },
+    {
+      "name": "🇩🇪DE-64.204.147.198-0235",
+      "protocol": "ss",
+      "server": "64.204.147.198",
+      "latency_ms": 439.3
+    },
+    {
+      "name": "🇩🇪DE-151.242.31.144-0241",
+      "protocol": "ss",
+      "server": "151.242.31.144",
+      "latency_ms": 439.4
+    },
+    {
+      "name": "🇩🇪DE-151.242.31.198-6031",
+      "protocol": "ss",
+      "server": "151.242.31.198",
+      "latency_ms": 441.1
+    },
+    {
+      "name": "🇬🇧GB-82.38.31.181-0324",
+      "protocol": "ss",
+      "server": "82.38.31.181",
+      "latency_ms": 441.4
+    },
+    {
+      "name": "🇩🇪DE-158.173.140.9-0266",
+      "protocol": "ss",
+      "server": "158.173.140.9",
+      "latency_ms": 441.7
+    },
+    {
+      "name": "🇨🇭CH-178.94.213.18-0302",
+      "protocol": "ss",
+      "server": "178.94.213.18",
+      "latency_ms": 446.3
+    },
+    {
+      "name": "🇬🇧GB-82.38.31.46-0576",
+      "protocol": "ss",
+      "server": "82.38.31.46",
+      "latency_ms": 448.2
+    },
+    {
+      "name": "🇬🇧GB-82.153.233.36-0290",
+      "protocol": "ss",
+      "server": "82.153.233.36",
+      "latency_ms": 450.1
+    },
+    {
+      "name": "🇫🇷FR-172.99.189.142-0536",
+      "protocol": "ss",
+      "server": "172.99.189.142",
+      "latency_ms": 450.6
+    },
+    {
+      "name": "🇫🇷FR-23.162.152.22-0533",
+      "protocol": "ss",
+      "server": "23.162.152.22",
+      "latency_ms": 451.3
+    },
+    {
+      "name": "🇩🇪DE-64.204.147.27-6152",
+      "protocol": "ss",
+      "server": "64.204.147.27",
+      "latency_ms": 451.3
+    },
+    {
+      "name": "🇫🇷FR-167.17.64.27-0535",
+      "protocol": "ss",
+      "server": "167.17.64.27",
+      "latency_ms": 452.7
+    },
+    {
+      "name": "🇬🇧GB-178.83.185.156-0585",
+      "protocol": "ss",
+      "server": "178.83.185.156",
+      "latency_ms": 464.6
+    },
+    {
+      "name": "🇨🇭CH-23.166.88.63-0505",
+      "protocol": "ss",
+      "server": "23.166.88.63",
+      "latency_ms": 466.1
+    },
+    {
+      "name": "🇬🇧GB-82.153.233.63-0295",
+      "protocol": "ss",
+      "server": "82.153.233.63",
+      "latency_ms": 466.2
+    },
+    {
+      "name": "🇨🇭CH-186.190.215.60-0501",
+      "protocol": "ss",
+      "server": "186.190.215.60",
+      "latency_ms": 471.4
+    },
+    {
+      "name": "🇫🇷FR-38.109.228.162-0530",
+      "protocol": "ss",
+      "server": "38.109.228.162",
+      "latency_ms": 471.7
+    },
+    {
+      "name": "🇮🇹IT-202.50.253.18-0316",
+      "protocol": "ss",
+      "server": "202.50.253.18",
+      "latency_ms": 474.3
+    },
+    {
+      "name": "🇮🇹IT-202.50.253.45-0318",
+      "protocol": "ss",
+      "server": "202.50.253.45",
+      "latency_ms": 474.8
+    },
+    {
+      "name": "🇮🇹IT-202.50.253.36-6069",
+      "protocol": "ss",
+      "server": "202.50.253.36",
+      "latency_ms": 476.1
+    },
+    {
+      "name": "🇬🇧GB-82.38.31.205-0307",
+      "protocol": "ss",
+      "server": "82.38.31.205",
+      "latency_ms": 476.1
+    },
+    {
+      "name": "🇮🇹IT-202.50.253.45-0321",
+      "protocol": "ss",
+      "server": "202.50.253.45",
+      "latency_ms": 477.3
+    },
+    {
+      "name": "🇮🇹IT-202.50.253.144-6067",
+      "protocol": "ss",
+      "server": "202.50.253.144",
+      "latency_ms": 482.9
+    },
+    {
+      "name": "🇦🇪AE-151.247.88.54-6045",
+      "protocol": "ss",
+      "server": "151.247.88.54",
+      "latency_ms": 482.9
+    },
+    {
+      "name": "🇮🇹IT-202.50.253.27-0327",
+      "protocol": "ss",
+      "server": "202.50.253.27",
+      "latency_ms": 485.0
+    },
+    {
+      "name": "🇺🇦UA-185.164.175.81-0566",
+      "protocol": "ss",
+      "server": "185.164.175.81",
+      "latency_ms": 490.9
+    },
+    {
+      "name": "🇦🇪AE-151.247.88.27-0594",
+      "protocol": "ss",
+      "server": "151.247.88.27",
+      "latency_ms": 495.6
+    },
+    {
+      "name": "🇪🇸ES-93.177.115.54-0284",
+      "protocol": "ss",
+      "server": "93.177.115.54",
+      "latency_ms": 512.9
+    },
+    {
+      "name": "🇪🇸ES-93.177.115.18-0288",
+      "protocol": "ss",
+      "server": "93.177.115.18",
+      "latency_ms": 518.9
+    },
+    {
+      "name": "🇪🇸ES-93.177.115.27-5940",
+      "protocol": "ss",
+      "server": "93.177.115.27",
+      "latency_ms": 537.4
+    },
+    {
+      "name": "🇦🇺AU-158.173.18.9-0481",
+      "protocol": "ss",
+      "server": "158.173.18.9",
+      "latency_ms": 538.5
+    },
+    {
+      "name": "🇭🇰HK-151.247.44.9-0552",
+      "protocol": "ss",
+      "server": "151.247.44.9",
+      "latency_ms": 539.6
+    },
+    {
+      "name": "🇱🇰LK-95.134.118.18-0567",
+      "protocol": "ss",
+      "server": "95.134.118.18",
+      "latency_ms": 540.3
+    },
+    {
+      "name": "🇦🇺AU-158.173.18.209-0482",
+      "protocol": "ss",
+      "server": "158.173.18.209",
+      "latency_ms": 547.2
+    },
+    {
+      "name": "🇵🇹PT-185.231.233.146-0591",
+      "protocol": "ss",
+      "server": "185.231.233.146",
+      "latency_ms": 549.5
+    },
+    {
+      "name": "🇸🇬SG-158.173.142.209-5918",
+      "protocol": "ss",
+      "server": "158.173.142.209",
+      "latency_ms": 559.9
+    },
+    {
+      "name": "🇮🇹IT-91.201.65.122-6050",
+      "protocol": "ss",
+      "server": "91.201.65.122",
+      "latency_ms": 649.0
+    },
+    {
+      "name": "巴西(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "151.244.213.43",
+      "latency_ms": 722.0
+    },
+    {
+      "name": "BR巴西(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "151.244.213.61",
+      "latency_ms": 724.6
+    },
+    {
+      "name": "伊朗+V2CROSS.COM",
+      "protocol": "vless",
+      "server": "151.244.213.52",
+      "latency_ms": 728.4
+    },
+    {
+      "name": "NL荷兰(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "151.244.213.7",
+      "latency_ms": 738.9
+    },
+    {
+      "name": "🇫🇷FR-38.109.228.210-0532",
+      "protocol": "ss",
+      "server": "38.109.228.210",
+      "latency_ms": 1235.5
     },
     {
       "name": "US美国(mibei77.com 米贝节点分享)",
       "protocol": "vless",
-      "server": "199.19.77.70",
-      "latency_ms": 3008.6
+      "server": "104.18.99.69",
+      "latency_ms": 1280.3
     },
     {
-      "name": "🇰🇷KR-132.145.80.230-1322",
-      "protocol": "vmess",
-      "server": "132.145.80.230",
-      "latency_ms": 3795.4
+      "name": "🇬🇧GB-82.38.31.206-5967",
+      "protocol": "ss",
+      "server": "82.38.31.206",
+      "latency_ms": 1773.8
     },
     {
-      "name": "DE德国(mibei77.com 米贝节点分享)",
+      "name": "🇦🇺 澳大利亚 | AUS #1",
       "protocol": "vless",
-      "server": "153.56.231.178",
-      "latency_ms": 3979.3
+      "server": "203.57.51.177",
+      "latency_ms": 1784.6
     },
     {
       "name": "🏁RELAY-104.16.0.1-1348",
       "protocol": "vmess",
       "server": "104.16.0.1",
-      "latency_ms": 5062.3
+      "latency_ms": 3502.7
+    },
+    {
+      "name": "🇮🇹IT-91.201.65.122-6053",
+      "protocol": "ss",
+      "server": "91.201.65.122",
+      "latency_ms": 3757.4
+    },
+    {
+      "name": "🇺🇸 美国 | USA #1",
+      "protocol": "ss",
+      "server": "38.86.135.39",
+      "latency_ms": 3949.8
+    },
+    {
+      "name": "DE德国(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "153.56.231.178",
+      "latency_ms": 4003.3
+    },
+    {
+      "name": "US美国(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "199.19.77.70",
+      "latency_ms": 4939.2
+    },
+    {
+      "name": "乌克兰(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "91.196.163.185",
+      "latency_ms": 5284.2
     }
   ],
   "note": "Proxy-usable means a sing-box outbound passed an HTTPS request through a local SOCKS5 inbound. Latency is a single successful HTTPS request, not a sustained speed test. Tests cover a rotating slice; this is not a privacy or anonymity audit."
