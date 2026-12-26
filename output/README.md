@@ -17,6 +17,7 @@
 | [all-verified/](./all-verified/) | Every currently verified node, in shards | 全部当前已验证节点，分片 |
 | [protocol/](./protocol/) | Split by protocol (vless, trojan, vmess, …) | 按协议分类 |
 | [country/](./country/) | Split by exit country | 按出口国家分类 |
+| [by-country/v2ray/](./by-country/v2ray/) | v2rayNG-compatible Base64 subscriptions split by GeoIP exit country | 按出口国家拆分的 v2rayNG Base64 订阅 |
 | [by-country/](./by-country/) | Legacy single-file per-country subscriptions | 旧版按国家单文件订阅 |
 | [network/](./network/) | Split by network type (isp, cloud, hosting) | 按网络类型分类 |
 | [manifest.json](./manifest.json) | Index of every file with node counts | 全部文件索引与节点数 |
