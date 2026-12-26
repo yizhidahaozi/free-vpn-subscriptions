@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T16:12:50.572309+00:00",
+  "checked_at": "2026-12-26T16:18:18.449578+00:00",
   "sources_configured": 3,
   "sources_succeeded": 3,
   "source_details": [
@@ -25,9 +25,9 @@
   "fetched_uri_count": 4956,
   "unique_tcp_reachable_count": 1738,
   "protocol_counts": {
-    "vmess": 948,
-    "vless": 97,
-    "trojan": 254,
+    "vmess": 949,
+    "vless": 95,
+    "trojan": 255,
     "ss": 439
   },
   "note": "TCP reachability only; not an end-to-end proxy, speed, privacy, or anonymity test."

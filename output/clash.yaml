@@ -2030,14 +2030,6 @@ proxies:
   servername: rockdash113.argonaft2.online
   name: '🇮🇹 意大利 | ITA #2'
   udp: true
-- type: vless
-  server: 144.31.174.188
-  port: 17443
-  tls: true
-  uuid: cbc642b4-1b87-4eab-aa3b-79ac296483ff
-  servername: www.samsung.com
-  name: '🇱🇻 拉脱维亚 | LVA #1'
-  udp: true
 - type: vmess
   server: 151.242.20.26
   port: 1270
@@ -2120,14 +2112,6 @@ proxies:
   uuid: 9b5d497d-06fd-4a0a-b4de-650d1a21e384
   network: ws
   name: '🇺🇸 美国 | USA #3'
-  udp: true
-- type: vless
-  server: 9.247.54.226
-  port: 443
-  tls: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  servername: 35295cx.us8.h1clayd.click
-  name: '🇺🇸 美国 | USA #4'
   udp: true
 - type: ss
   server: 66.163.114.246
@@ -4623,6 +4607,16 @@ proxies:
   tls: false
   network: ws
   name: 🇭🇰HK-103.24.95.119-0921
+  udp: true
+- type: vmess
+  server: yh2.dtku41.xyz
+  port: 8080
+  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  name: 🇭🇰HK-103.24.95.119-0922
   udp: true
 - type: vmess
   server: 104.21.8.157
@@ -8993,6 +8987,16 @@ proxies:
   name: 🏁RELAY-104.21.75.120-1840
   udp: true
 - type: vmess
+  server: cacerts.digicert.com
+  port: 2096
+  uuid: ec1af151-9562-4fb2-919f-5506647aa5dc
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  name: 🇺🇸US-23.11.33.159-1841
+  udp: true
+- type: vmess
   server: us3.31vpn.com
   port: 443
   uuid: 2ef64dc8-ca3c-45b8-ad5f-20871452143b
@@ -10669,6 +10673,13 @@ proxies:
   name: 🏁RELAY-23.227.38.38-3740
   udp: true
 - type: trojan
+  server: 138.124.183.216
+  port: 443
+  tls: true
+  password: xxoo
+  name: 🇪🇪EE-138.124.183.216-3741
+  udp: true
+- type: trojan
   server: 138.2.115.240
   port: 443
   tls: true
@@ -11757,16 +11768,6 @@ proxies:
   tls: true
   network: ws
   name: 🏁RELAY-162.159.135.42-0006
-  udp: true
-- type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  name: 🇮🇳IN-152.67.8.205-6221
   udp: true
 - type: vmess
   server: 172.64.229.21
@@ -15619,7 +15620,6 @@ proxy-groups:
   - '🇫🇷 法国 | FRA #1'
   - 🇮🇹 意大利 | ITA
   - '🇮🇹 意大利 | ITA #2'
-  - '🇱🇻 拉脱维亚 | LVA #1'
   - 🇲🇽 墨西哥 | MEX
   - '🇵🇱 波兰 | POL #1'
   - '🇵🇱 波兰 | POL #2'
@@ -15630,7 +15630,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #1'
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #3'
-  - '🇺🇸 美国 | USA #4'
   - '🇺🇸 美国 | USA #5'
   - '🇺🇸 美国 | USA #6'
   - 🇺🇸 美国 | USA 7
@@ -15955,6 +15954,7 @@ proxy-groups:
   - 🏁RELAY-104.26.5.57-0918
   - 🏁RELAY-172.67.116.48-0920
   - 🇭🇰HK-103.24.95.119-0921
+  - 🇭🇰HK-103.24.95.119-0922
   - 🏁RELAY-104.21.8.157-0923
   - 🏁RELAY-172.67.130.140-0924
   - 🏁RELAY-104.21.234.52-0926
@@ -16417,6 +16417,7 @@ proxy-groups:
   - 🏁RELAY-104.21.91.112-1837
   - 🏁RELAY-104.21.91.112-1838
   - 🏁RELAY-104.21.75.120-1840
+  - 🇺🇸US-23.11.33.159-1841
   - 🇺🇸US-99.83.224.181-1845
   - 🇺🇸US-209.38.63.194-1846
   - 🏁RELAY-104.26.5.57-1847
@@ -16588,6 +16589,7 @@ proxy-groups:
   - 🇯🇵JP-152.175.38.196-3725
   - 🇹🇼TW-220.128.135.193-3736
   - 🏁RELAY-23.227.38.38-3740
+  - 🇪🇪EE-138.124.183.216-3741
   - 🇰🇷KR-138.2.115.240-3749
   - 🇫🇷FR-141.94.76.177-3750
   - 🇫🇷FR-51.159.2.152-3751
@@ -16720,7 +16722,6 @@ proxy-groups:
   - 🇸🇬SG-157.230.36.235-0010
   - 🏁RELAY-162.159.128.7-0008
   - 🏁RELAY-162.159.135.42-0006
-  - 🇮🇳IN-152.67.8.205-6221
   - 🏁RELAY-172.64.229.21-6245
   - 🏁RELAY-172.66.0.1-6246
   - 🏁RELAY-104.17.77.77-6247
