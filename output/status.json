@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T18:05:23.899726+00:00",
+  "updated_at": "2026-12-26T18:08:36.680265+00:00",
   "status": "success",
-  "candidate_count": 8317,
-  "tcp_reachable_count": 4629,
-  "proxy_tested_count": 229,
+  "candidate_count": 11391,
+  "tcp_reachable_count": 4630,
+  "proxy_tested_count": 230,
   "proxy_usable_count": 110,
   "sources_succeeded": 6,
   "protocol_counts": {
