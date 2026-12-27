@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T00:49:47.768998+00:00",
+  "checked_at": "2026-12-27T00:57:04.776063+00:00",
   "sources_configured": 40,
   "sources_succeeded": 39,
   "source_details": [
@@ -79,26 +79,18 @@
     },
     {
       "group": "zhaotizi_freeclash",
+      "url": "https://limilco.github.io/v2r/sub/29.txt",
+      "ok": true,
+      "bytes": 172598,
+      "uri_count": 948,
+      "ingested": true
+    },
+    {
+      "group": "zhaotizi_freeclash",
       "url": "https://limilco.github.io/v2r/sub/11.txt#V2R-11",
       "ok": true,
       "bytes": 150866,
       "uri_count": 909,
-      "ingested": true
-    },
-    {
-      "group": "zhaotizi_freeclash",
-      "url": "https://limilco.github.io/v2r/sub/23.txt",
-      "ok": true,
-      "bytes": 184045,
-      "uri_count": 978,
-      "ingested": true
-    },
-    {
-      "group": "zhaotizi_freeclash",
-      "url": "https://limilco.github.io/v2r/sub/27.txt",
-      "ok": true,
-      "bytes": 184358,
-      "uri_count": 1006,
       "ingested": true
     },
     {
@@ -111,10 +103,10 @@
     },
     {
       "group": "zhaotizi_freeclash",
-      "url": "https://limilco.github.io/v2r/sub/29.txt",
+      "url": "https://limilco.github.io/v2r/sub/23.txt",
       "ok": true,
-      "bytes": 172598,
-      "uri_count": 948,
+      "bytes": 184045,
+      "uri_count": 978,
       "ingested": true
     },
     {
@@ -123,6 +115,14 @@
       "ok": true,
       "bytes": 179686,
       "uri_count": 992,
+      "ingested": true
+    },
+    {
+      "group": "zhaotizi_freeclash",
+      "url": "https://limilco.github.io/v2r/sub/27.txt",
+      "ok": true,
+      "bytes": 184358,
+      "uri_count": 1006,
       "ingested": true
     },
     {
@@ -144,19 +144,19 @@
     },
     {
       "group": "jichangfast_public_sources",
-      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
-      "ok": true,
-      "bytes": 1029701,
-      "uri_count": 5655,
-      "ingested": true
-    },
-    {
-      "group": "jichangfast_public_sources",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
       "bytes": 795685,
       "uri_count": 0,
       "ingested": false
+    },
+    {
+      "group": "jichangfast_public_sources",
+      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity",
+      "ok": true,
+      "bytes": 38760,
+      "uri_count": 200,
+      "ingested": true
     },
     {
       "group": "jichangfast_public_sources",
@@ -168,10 +168,10 @@
     },
     {
       "group": "jichangfast_public_sources",
-      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity",
+      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
       "ok": true,
-      "bytes": 38760,
-      "uri_count": 200,
+      "bytes": 1029701,
+      "uri_count": 5655,
       "ingested": true
     },
     {
@@ -184,19 +184,19 @@
     },
     {
       "group": "jichangfast_public_sources",
-      "url": "https://github.com/anaer/Sub",
+      "url": "https://github.com/mahdibland/V2RayAggregator",
       "ok": true,
-      "bytes": 198887,
-      "uri_count": 0,
-      "ingested": false
+      "bytes": 576972,
+      "uri_count": 1470,
+      "ingested": true
     },
     {
       "group": "jichangfast_public_sources",
-      "url": "https://github.com/mahdibland/V2RayAggregator",
+      "url": "https://github.com/anaer/Sub",
       "ok": true,
-      "bytes": 576956,
-      "uri_count": 1470,
-      "ingested": true
+      "bytes": 198905,
+      "uri_count": 0,
+      "ingested": false
     },
     {
       "group": "jiedianleida_site",
@@ -209,18 +209,10 @@
     },
     {
       "group": "jiedianleida_site",
-      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/HEAD/list.txt",
+      "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/HEAD/list.txt",
       "ok": true,
-      "bytes": 96900,
-      "uri_count": 465,
-      "ingested": true
-    },
-    {
-      "group": "jiedianleida_site",
-      "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/HEAD/sub",
-      "ok": true,
-      "bytes": 9008,
-      "uri_count": 34,
+      "bytes": 91536,
+      "uri_count": 441,
       "ingested": true
     },
     {
@@ -233,6 +225,14 @@
     },
     {
       "group": "jiedianleida_site",
+      "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/HEAD/sub",
+      "ok": true,
+      "bytes": 9008,
+      "uri_count": 34,
+      "ingested": true
+    },
+    {
+      "group": "jiedianleida_site",
       "url": "https://raw.githubusercontent.com/mfuu/v2ray/HEAD/sub",
       "ok": true,
       "bytes": 67960,
@@ -241,18 +241,18 @@
     },
     {
       "group": "jiedianleida_site",
-      "url": "https://raw.githubusercontent.com/aiboboxx/v2rayfree/HEAD/sub",
+      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/HEAD/list.txt",
       "ok": true,
-      "bytes": 18348,
-      "uri_count": 86,
+      "bytes": 96900,
+      "uri_count": 465,
       "ingested": true
     },
     {
       "group": "jiedianleida_site",
-      "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/HEAD/list.txt",
+      "url": "https://raw.githubusercontent.com/aiboboxx/v2rayfree/HEAD/sub",
       "ok": true,
-      "bytes": 91536,
-      "uri_count": 441,
+      "bytes": 18348,
+      "uri_count": 86,
       "ingested": true
     },
     {
@@ -326,28 +326,28 @@
     }
   ],
   "fetched_uri_count": 31207,
-  "unique_tcp_reachable_count": 9241,
+  "unique_tcp_reachable_count": 9272,
   "proxy_tested_count": 400,
-  "proxy_usable_count": 127,
+  "proxy_usable_count": 130,
   "proxy_test_limit_per_run": 400,
   "proxy_test_rotation": "stable_uri_sha256_batches",
   "proxy_test_batch_index": 22,
   "proxy_test_batch_count": 31,
-  "jp_priority_candidate_count": 132,
+  "jp_priority_candidate_count": 123,
   "jp_priority_tested_count": 100,
   "jp_priority_test_limit": 100,
-  "jp_repeat_tested_count": 43,
-  "jp_repeat_usable_count": 43,
-  "dns_hostname_candidate_count": 829,
+  "jp_repeat_tested_count": 49,
+  "jp_repeat_usable_count": 48,
+  "dns_hostname_candidate_count": 840,
   "dns_hostname_tested_count": 500,
   "dns_hostname_batch_index": 1,
   "dns_hostname_batch_count": 2,
   "dns_hostname_batch_limit": 500,
   "protocol_counts": {
-    "vmess": 3,
+    "vmess": 7,
     "vless": 49,
     "trojan": 0,
-    "ss": 75
+    "ss": 74
   },
   "latency_measurement": "curl HTTPS elapsed time in milliseconds; Japanese nodes require two successful independent checks and report the median; indicative only",
   "geoip_source": {
@@ -359,16 +359,16 @@
     "accuracy_note": "Country-level IP geolocation is approximate; VPN exit IP location may differ from provider labels."
   },
   "country_counts": {
-    "US": 58,
+    "US": 54,
     "CA": 7,
-    "GB": 4,
-    "JP": 41,
-    "NL": 5,
+    "GB": 5,
     "FR": 4,
+    "NL": 4,
+    "JP": 48,
     "CH": 1,
     "SE": 1,
+    "DE": 1,
     "BR": 1,
-    "IT": 1,
     "RU": 1,
     "HK": 2,
     "IL": 1
@@ -377,32 +377,24 @@
     "BR": 1,
     "CA": 7,
     "CH": 1,
+    "DE": 1,
     "FR": 4,
-    "GB": 4,
+    "GB": 5,
     "HK": 2,
     "IL": 1,
-    "IT": 1,
-    "JP": 41,
-    "NL": 5,
+    "JP": 48,
+    "NL": 4,
     "RU": 1,
     "SE": 1,
-    "US": 58
+    "US": 54
   },
-  "country_classified_count": 127,
+  "country_classified_count": 130,
   "node_metrics": [
     {
-      "name": "🇺🇸US_1724|2.2MB/s|A004-260618 [58e8d47dc8c4]",
+      "name": "🇺🇸US_2154|1.3MB/s|A004-260618 [8b53ed0fa3dd]",
       "protocol": "ss",
-      "server": "173.232.182.108",
-      "latency_ms": 38.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_2214|895KB/s|A004-260618 [e5391dec2ab0]",
-      "protocol": "vless",
-      "server": "173.232.182.61",
-      "latency_ms": 52.1,
+      "server": "38.64.138.190",
+      "latency_ms": 63.2,
       "country_code": "US",
       "country_name": "United States"
     },
@@ -410,183 +402,23 @@
       "name": "🇺🇸US_1299|1.1MB/s|M003-260806 [db2b164e733b]",
       "protocol": "vless",
       "server": "173.232.182.124",
-      "latency_ms": 74.7,
+      "latency_ms": 76.2,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇺🇸US_1018|1.7MB/s|A004-260618 [dc689eca8e9c]",
+      "name": "🇺🇸US_1724|2.2MB/s|A004-260618 [58e8d47dc8c4]",
       "protocol": "ss",
-      "server": "79.127.183.110",
-      "latency_ms": 90.6,
+      "server": "173.232.182.108",
+      "latency_ms": 76.8,
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1986|1.6MB/s|A004-260618 [031f0d313e1d]",
-      "protocol": "ss",
-      "server": "68.67.199.153",
-      "latency_ms": 100.4,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1184|2.7MB/s|A004-260618 [6727b723b35c]",
-      "protocol": "ss",
-      "server": "82.102.31.114",
-      "latency_ms": 100.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_859|1.6MB/s|F003-260618 [c4b23f99c311]",
-      "protocol": "ss",
-      "server": "68.67.199.90",
-      "latency_ms": 104.4,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1719|1.5MB/s|A004-260618 [c633f8c170e2]",
-      "protocol": "ss",
-      "server": "68.67.199.99",
-      "latency_ms": 105.6,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_822|1.6MB/s|F003-260618 [bb307c6eed33]",
-      "protocol": "vless",
-      "server": "173.249.164.43",
-      "latency_ms": 113.5,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_346|1.5MB/s|A004-260618 [fd8fc4e5c431]",
-      "protocol": "ss",
-      "server": "172.111.36.189",
-      "latency_ms": 119.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "PL波兰(mibei77.com 米贝节点分享)",
-      "protocol": "vless",
-      "server": "172.66.44.124",
-      "latency_ms": 120.8,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1176|1.2MB/s|A004-260618 [44baf93c0ef0]",
-      "protocol": "ss",
-      "server": "38.107.226.194",
-      "latency_ms": 123.4,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇫🇷FR_2226|445KB/s 01",
-      "protocol": "vless",
-      "server": "8.35.211.114",
-      "latency_ms": 123.6,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1265|1.2MB/s|A004-260618 [1a4f4e31e8da]",
-      "protocol": "ss",
-      "server": "169.197.140.219",
-      "latency_ms": 124.1,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_561|2.5MB/s|A004-260618 [dbef5d10efc9]",
-      "protocol": "ss",
-      "server": "45.43.206.162",
-      "latency_ms": 126.0,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_856|1.1MB/s|F003-260618 [356e295f71a9]",
-      "protocol": "ss",
-      "server": "172.111.38.48",
-      "latency_ms": 127.5,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇫🇷FR_1856|1.9MB/s|A004-260618 01",
-      "protocol": "vless",
-      "server": "8.35.211.188",
-      "latency_ms": 127.5,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1852|2.7MB/s|A004-260618 [a9b12222bb51]",
-      "protocol": "ss",
-      "server": "45.43.206.171",
-      "latency_ms": 128.6,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇫🇷FR_1621|417KB/s|C002-260622 01",
-      "protocol": "vless",
-      "server": "188.114.97.6",
-      "latency_ms": 136.0,
-      "country_code": "CA",
-      "country_name": "Canada"
-    },
-    {
-      "name": "🇺🇸US_728|1.4MB/s|A004-260618 [fc585c2c47cd]",
-      "protocol": "ss",
-      "server": "38.83.113.52",
-      "latency_ms": 138.4,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇫🇷FR_1379|2.6MB/s|B007-260618 01",
-      "protocol": "vless",
-      "server": "188.114.97.3",
-      "latency_ms": 141.8,
-      "country_code": "CA",
-      "country_name": "Canada"
     },
     {
       "name": "🇺🇸US_1779|891KB/s|A004-260618 [324518586210]",
       "protocol": "ss",
       "server": "140.150.199.42",
-      "latency_ms": 146.3,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_558|2.8MB/s|A004-260618 [ced4f853a0ad]",
-      "protocol": "ss",
-      "server": "167.88.61.58",
-      "latency_ms": 150.2,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸",
-      "protocol": "ss",
-      "server": "38.64.138.103",
-      "latency_ms": 151.3,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1652|1.1MB/s|A004-260618 [2f5474f12bb4]",
-      "protocol": "ss",
-      "server": "142.202.48.120",
-      "latency_ms": 151.6,
+      "latency_ms": 82.5,
       "country_code": "US",
       "country_name": "United States"
     },
@@ -594,31 +426,7 @@
       "name": "🇺🇸US_1642|1.5MB/s|A004-260618 [edcd9b4ac8ec]",
       "protocol": "ss",
       "server": "148.72.132.154",
-      "latency_ms": 152.5,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1103|974KB/s|A004-260618 [ee374636269e]",
-      "protocol": "ss",
-      "server": "169.197.141.174",
-      "latency_ms": 153.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_425|3.6MB/s|F003-260618 [9ddc1ff4f2e1]",
-      "protocol": "ss",
-      "server": "176.116.34.9",
-      "latency_ms": 154.0,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1156|988KB/s|A004-260618 [32f52b413284]",
-      "protocol": "vless",
-      "server": "216.122.186.43",
-      "latency_ms": 163.4,
+      "latency_ms": 92.5,
       "country_code": "US",
       "country_name": "United States"
     },
@@ -626,687 +434,79 @@
       "name": "🇺🇸US_260|1.5MB/s|A001-260618 [13a377d2bb92]",
       "protocol": "ss",
       "server": "162.211.120.107",
-      "latency_ms": 163.8,
+      "latency_ms": 93.0,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇺🇸US_1105|1.1MB/s|A004-260618 [08e402884cd4]",
-      "protocol": "vless",
-      "server": "68.67.199.115",
-      "latency_ms": 164.5,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_2235|1.1MB/s|A004-260618 [676c375b2888]",
+      "name": "🇺🇸",
       "protocol": "ss",
-      "server": "173.208.189.234",
-      "latency_ms": 166.3,
+      "server": "38.64.138.103",
+      "latency_ms": 98.1,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇺🇸US_564|2.7MB/s|A004-260618 [1e9de03af195]",
+      "name": "🇺🇸US_859|1.6MB/s|F003-260618 [c4b23f99c311]",
       "protocol": "ss",
-      "server": "169.197.142.83",
-      "latency_ms": 168.2,
+      "server": "68.67.199.90",
+      "latency_ms": 100.2,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇺🇸US_1793|10.5MB/s|A004-260618 [025f65c0ae6e]",
-      "protocol": "vless",
-      "server": "45.43.206.34",
-      "latency_ms": 170.4,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625... #3",
+      "name": "🇺🇸US_1719|1.5MB/s|A004-260618 [c633f8c170e2]",
       "protocol": "ss",
-      "server": "178.93.212.117",
-      "latency_ms": 172.3,
-      "country_code": "CA",
-      "country_name": "Canada"
+      "server": "68.67.199.99",
+      "latency_ms": 100.9,
+      "country_code": "US",
+      "country_name": "United States"
     },
     {
       "name": "🇨🇦CA-178.93.212.207-5122",
       "protocol": "ss",
       "server": "178.93.212.207",
-      "latency_ms": 174.3,
+      "latency_ms": 102.4,
       "country_code": "CA",
       "country_name": "Canada"
     },
     {
-      "name": "🇺🇸US_303|1.7MB/s|A004-260618 [ee95e68c98be]",
-      "protocol": "ss",
-      "server": "139.64.165.22",
-      "latency_ms": 175.2,
+      "name": "🇺🇸US_2214|895KB/s|A004-260618 [e5391dec2ab0]",
+      "protocol": "vless",
+      "server": "173.232.182.61",
+      "latency_ms": 105.8,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇺🇸US_2035|2.4MB/s|A004-260618 [991ddcbea494]",
+      "name": "🇺🇸US_728|1.4MB/s|A004-260618 [fc585c2c47cd]",
       "protocol": "ss",
-      "server": "173.232.201.9",
-      "latency_ms": 175.4,
+      "server": "38.83.113.52",
+      "latency_ms": 106.5,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇺🇸US_2122|1.1MB/s|A004-260618 [1759c1d0f015]",
-      "protocol": "vless",
-      "server": "67.220.95.205",
-      "latency_ms": 176.4,
+      "name": "🇺🇸US_1018|1.7MB/s|A004-260618 [dc689eca8e9c]",
+      "protocol": "ss",
+      "server": "79.127.183.110",
+      "latency_ms": 107.2,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇫🇷FR_941|325KB/s|M003-260806 01",
-      "protocol": "vless",
-      "server": "icook.hk",
-      "latency_ms": 176.7,
+      "name": "🇺🇸US_1986|1.6MB/s|A004-260618 [031f0d313e1d]",
+      "protocol": "ss",
+      "server": "68.67.199.153",
+      "latency_ms": 109.3,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇺🇸US_2157|1.1MB/s|M003-260806 [26baa5fd4164]",
+      "name": "🇺🇸US_1652|1.1MB/s|A004-260618 [2f5474f12bb4]",
       "protocol": "ss",
-      "server": "68.233.32.23",
-      "latency_ms": 191.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_2103|823KB/s|M003-260806 [98c2854208ef]",
-      "protocol": "vless",
-      "server": "38.107.226.45",
-      "latency_ms": 194.2,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_270|936KB/s|A001-260618 [ca30c448b8d6]",
-      "protocol": "ss",
-      "server": "38.91.107.244",
-      "latency_ms": 195.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US-40.27.216.54-5164",
-      "protocol": "ss",
-      "server": "40.27.216.54",
-      "latency_ms": 202.3,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_2162|823KB/s|A004-260618 [08cd2d6bdecd]",
-      "protocol": "vless",
-      "server": "38.91.106.13",
-      "latency_ms": 205.1,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_593|1.6MB/s|A004-260618 [140eb5da59ea]",
-      "protocol": "vless",
-      "server": "176.116.34.7",
-      "latency_ms": 219.9,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1030|969KB/s|A004-260618 [b17704e933a5]",
-      "protocol": "ss",
-      "server": "38.110.1.250",
-      "latency_ms": 222.9,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇨🇦CA_209|1.1MB/s|A001-260618 [c24de5e2a074]",
-      "protocol": "vless",
-      "server": "178.93.212.106",
-      "latency_ms": 223.9,
-      "country_code": "CA",
-      "country_name": "Canada"
-    },
-    {
-      "name": "🇺🇸US_2215|2.8MB/s|A004-260618 [f15fcfcafa7a]",
-      "protocol": "vless",
-      "server": "167.88.61.61",
-      "latency_ms": 227.4,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1976|744KB/s|M003-260806 [3537dea19df4]",
-      "protocol": "vless",
-      "server": "38.91.101.149",
-      "latency_ms": 235.1,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1743|690KB/s|A004-260618 [4d94338475c2]",
-      "protocol": "vless",
-      "server": "154.40.137.87",
-      "latency_ms": 239.8,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1037|1022KB/s|A004-260618 [f0a5fb99e2ae]",
-      "protocol": "vless",
-      "server": "207.210.125.34",
-      "latency_ms": 261.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_586|1.2MB/s|A004-260618 [47213b8466d1]",
-      "protocol": "vless",
-      "server": "176.116.32.16",
-      "latency_ms": 265.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_2167|752KB/s|M003-260806 [e51a004705f6]",
-      "protocol": "vless",
-      "server": "38.91.100.114",
-      "latency_ms": 282.9,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_1640|1.7MB/s|A004-260618 [b5d36359d11a]",
-      "protocol": "ss",
-      "server": "185.116.172.9",
-      "latency_ms": 292.2,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇬🇧[www.v2nodes.com] ss-GB-1616...",
-      "protocol": "ss",
-      "server": "198.244.201.129",
-      "latency_ms": 354.3,
-      "country_code": "GB",
-      "country_name": "United Kingdom"
-    },
-    {
-      "name": "🇺🇸US_602|1.8MB/s|A004-260618 [aec8976ffd52]",
-      "protocol": "vless",
-      "server": "188.208.51.16",
-      "latency_ms": 362.9,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_2347|640KB/s|A004-260618 [d4ed2d3b5992]",
-      "protocol": "vless",
-      "server": "104.18.94.107",
-      "latency_ms": 368.9,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇺🇸US_2494|1.5MB/s|M003-260806 [6505abec83f1]",
-      "protocol": "vless",
-      "server": "www.digitalocean.com",
-      "latency_ms": 371.6,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇬🇧GB_21|615KB/s|M003-260806 [a55ff9a4fca7]",
-      "protocol": "ss",
-      "server": "38.114.120.125",
-      "latency_ms": 375.8,
-      "country_code": "GB",
-      "country_name": "United Kingdom"
-    },
-    {
-      "name": "🇨🇦CA_231|653KB/s|B007-260618 [db2af68ebf6d]",
-      "protocol": "vless",
-      "server": "aws48-a255.ir-learn.com",
-      "latency_ms": 376.0,
-      "country_code": "CA",
-      "country_name": "Canada"
-    },
-    {
-      "name": "🇯🇵JP-149.88.103.207-0189",
-      "protocol": "ss",
-      "server": "149.88.103.207",
-      "latency_ms": 394.9,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #14",
-      "protocol": "ss",
-      "server": "47.74.17.125",
-      "latency_ms": 399.8,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇬🇧GB-82.38.31.217-0313",
-      "protocol": "ss",
-      "server": "82.38.31.217",
-      "latency_ms": 400.0,
-      "country_code": "NL",
-      "country_name": "The Netherlands"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #11",
-      "protocol": "ss",
-      "server": "8.216.6.19",
-      "latency_ms": 401.8,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇬🇧GB-82.38.31.206-0309",
-      "protocol": "ss",
-      "server": "82.38.31.206",
-      "latency_ms": 407.0,
-      "country_code": "NL",
-      "country_name": "The Netherlands"
-    },
-    {
-      "name": "🇳🇱NL-193.29.139.168-0216",
-      "protocol": "ss",
-      "server": "193.29.139.168",
-      "latency_ms": 409.2,
-      "country_code": "NL",
-      "country_name": "The Netherlands"
-    },
-    {
-      "name": "🏳[www.v2nodes.com] ss- #5",
-      "protocol": "ss",
-      "server": "38.109.228.110",
-      "latency_ms": 409.6,
-      "country_code": "FR",
-      "country_name": "France"
-    },
-    {
-      "name": "🇨🇭[www.v2nodes.com] ss-CH-1626... #1",
-      "protocol": "ss",
-      "server": "82.153.233.63",
-      "latency_ms": 417.2,
-      "country_code": "GB",
-      "country_name": "United Kingdom"
-    },
-    {
-      "name": "🇫🇷FR_25|573KB/s|M003-260806 [18541987d3e1]",
-      "protocol": "ss",
-      "server": "38.109.228.202",
-      "latency_ms": 418.1,
-      "country_code": "FR",
-      "country_name": "France"
-    },
-    {
-      "name": "🇨🇭CH_31|515KB/s|B007-260618 [0634798d0960]",
-      "protocol": "ss",
-      "server": "178.83.209.45",
-      "latency_ms": 421.1,
-      "country_code": "CH",
-      "country_name": "Switzerland"
-    },
-    {
-      "name": "🇸🇪[www.v2nodes.com] ss-SE-1626... #2",
-      "protocol": "ss",
-      "server": "151.247.88.27",
-      "latency_ms": 432.1,
-      "country_code": "SE",
-      "country_name": "Sweden"
-    },
-    {
-      "name": "🇳🇱NL_50|3.4MB/s|C002-260622 01",
-      "protocol": "vless",
-      "server": "51.158.206.34",
-      "latency_ms": 473.8,
-      "country_code": "NL",
-      "country_name": "The Netherlands"
-    },
-    {
-      "name": "🇳🇱NL_134|518KB/s|M003-260806 [f0204e5695b8]",
-      "protocol": "vless",
-      "server": "217.217.212.52",
-      "latency_ms": 492.0,
-      "country_code": "NL",
-      "country_name": "The Netherlands"
-    },
-    {
-      "name": "🇯🇵JP-82.47.148.27-4945",
-      "protocol": "ss",
-      "server": "82.47.148.27",
-      "latency_ms": 508.0,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP-82.47.148.18-4946",
-      "protocol": "ss",
-      "server": "82.47.148.18",
-      "latency_ms": 512.6,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP-163.8.44.18-4902",
-      "protocol": "ss",
-      "server": "163.8.44.18",
-      "latency_ms": 518.4,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP-168.110.63.247-5250",
-      "protocol": "vmess",
-      "server": "168.110.63.247",
-      "latency_ms": 531.3,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_63|727KB/s|A004-260618 [d5503dac78e2]",
-      "protocol": "vless",
-      "server": "158.101.151.157",
-      "latency_ms": 534.8,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_88|569KB/s|A004-260618 [bc68a349e8ff]",
-      "protocol": "vless",
-      "server": "116.206.93.33",
-      "latency_ms": 548.1,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "JP",
-      "protocol": "ss",
-      "server": "8.216.5.230",
-      "latency_ms": 570.1,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣",
-      "protocol": "vmess",
-      "server": "126.25.69.241",
-      "latency_ms": 598.5,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_50|717KB/s|F003-260618 [4bad88c97321]",
-      "protocol": "vless",
-      "server": "82.47.148.34",
-      "latency_ms": 600.5,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_103|771KB/s|M003-260806 [18fcdfc7a861]",
-      "protocol": "ss",
-      "server": "8.216.9.41",
-      "latency_ms": 619.6,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP日本丨yoyapai.com",
-      "protocol": "ss",
-      "server": "47.91.15.175",
-      "latency_ms": 623.0,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_92|641KB/s|A004-260618 [87b45891d789]",
-      "protocol": "vless",
-      "server": "103.137.215.121",
-      "latency_ms": 631.7,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇬🇧GB_43|182KB/s|F003-260618 01",
-      "protocol": "vless",
-      "server": "57.129.130.10",
-      "latency_ms": 633.1,
-      "country_code": "GB",
-      "country_name": "United Kingdom"
-    },
-    {
-      "name": "🇯🇵JP_89|653KB/s|A004-260618 [cb6b99a08dbe]",
-      "protocol": "vless",
-      "server": "103.137.215.121",
-      "latency_ms": 635.6,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "FR",
-      "protocol": "vless",
-      "server": "172.99.189.184",
-      "latency_ms": 636.1,
-      "country_code": "FR",
-      "country_name": "France"
-    },
-    {
-      "name": "巴西(mibei77.com 米贝节点分享)",
-      "protocol": "vless",
-      "server": "151.244.213.43",
-      "latency_ms": 660.2,
-      "country_code": "BR",
-      "country_name": "Brazil"
-    },
-    {
-      "name": "🇫🇷FR_24|571KB/s|M003-260806 [559685613591]",
-      "protocol": "ss",
-      "server": "172.99.189.35",
-      "latency_ms": 674.2,
-      "country_code": "FR",
-      "country_name": "France"
-    },
-    {
-      "name": "🇮🇹IT_41|1.8MB/s|A004-260618 01",
-      "protocol": "ss",
-      "server": "91.201.65.122",
-      "latency_ms": 676.3,
-      "country_code": "IT",
-      "country_name": "Italy"
-    },
-    {
-      "name": "🇯🇵JP_41|624KB/s|A004-260618 [0c4ba70a745b]",
-      "protocol": "vless",
-      "server": "82.47.148.25",
-      "latency_ms": 685.0,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇷🇺RU-185.184.128.1-2179",
-      "protocol": "ss",
-      "server": "185.184.128.1",
-      "latency_ms": 698.9,
-      "country_code": "RU",
-      "country_name": "Russia"
-    },
-    {
-      "name": "日本(海外账号:shop.tgaaaa.com) (2)",
-      "protocol": "vless",
-      "server": "167.179.77.74",
-      "latency_ms": 702.3,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_54|340KB/s|A004-260618 01",
-      "protocol": "vless",
-      "server": "203.137.165.164",
-      "latency_ms": 707.7,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_25|208KB/s|M002-260618 01",
-      "protocol": "vless",
-      "server": "203.137.165.164",
-      "latency_ms": 724.9,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇺🇸US_1148|1.0MB/s|A004-260618 [b14daccea527]",
-      "protocol": "ss",
-      "server": "38.91.107.65",
-      "latency_ms": 737.7,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #16",
-      "protocol": "ss",
-      "server": "8.216.14.94",
-      "latency_ms": 1019.2,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_104|701KB/s|A004-260618 [d995dfcf19b7]",
-      "protocol": "ss",
-      "server": "8.216.8.185",
-      "latency_ms": 1024.8,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #4",
-      "protocol": "ss",
-      "server": "8.216.18.167",
-      "latency_ms": 1031.5,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #12",
-      "protocol": "ss",
-      "server": "8.216.18.170",
-      "latency_ms": 1032.4,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_107|739KB/s|B006-260618 [2be711853980]",
-      "protocol": "ss",
-      "server": "47.91.18.202",
-      "latency_ms": 1281.1,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #15",
-      "protocol": "ss",
-      "server": "8.216.9.217",
-      "latency_ms": 1376.8,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇨🇦[www.v2nodes.com] ss-CA-1538...",
-      "protocol": "ss",
-      "server": "51.222.12.127",
-      "latency_ms": 1411.5,
-      "country_code": "CA",
-      "country_name": "Canada"
-    },
-    {
-      "name": "🇯🇵 日本 | JPN",
-      "protocol": "vless",
-      "server": "172.81.96.32",
-      "latency_ms": 1528.2,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇦🇹 奥地利 | AUT",
-      "protocol": "vless",
-      "server": "2ny35wm3e.szf-797q4z0thq1j-node.552213.xyz",
-      "latency_ms": 1783.5,
-      "country_code": "HK",
-      "country_name": "Hong Kong"
-    },
-    {
-      "name": "🇯🇵JP_51|606KB/s|F003-260618 [41f0f6dac14a]",
-      "protocol": "vless",
-      "server": "82.47.148.7",
-      "latency_ms": 2024.8,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇺🇸US_1443|11.4MB/s|A004-260618 [400089c54410]",
-      "protocol": "vless",
-      "server": "45.43.206.97",
-      "latency_ms": 2027.9,
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #9",
-      "protocol": "ss",
-      "server": "8.216.9.42",
-      "latency_ms": 2442.0,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇦🇿 AZ_33",
-      "protocol": "vless",
-      "server": "p7xw50tze.szf-797q4z0thq1j-node.552213.xyz",
-      "latency_ms": 2468.3,
-      "country_code": "HK",
-      "country_name": "Hong Kong"
-    },
-    {
-      "name": "🇯🇵JP_108|757KB/s|M003-260806 [ba6178419992]",
-      "protocol": "ss",
-      "server": "8.216.19.169",
-      "latency_ms": 2483.7,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_77|671KB/s|A004-260618 [54ef3aad1a81]",
-      "protocol": "vmess",
-      "server": "168.138.43.75",
-      "latency_ms": 2613.3,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #19",
-      "protocol": "ss",
-      "server": "8.209.221.90",
-      "latency_ms": 2644.1,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇺🇸US_2154|1.3MB/s|A004-260618 [8b53ed0fa3dd]",
-      "protocol": "ss",
-      "server": "38.64.138.190",
-      "latency_ms": 3008.7,
+      "server": "142.202.48.120",
+      "latency_ms": 111.7,
       "country_code": "US",
       "country_name": "United States"
     },
@@ -1314,31 +514,679 @@
       "name": "🇺🇸US_152|969KB/s|A001-260618 [d7c18220f1b9]",
       "protocol": "ss",
       "server": "38.64.138.25",
-      "latency_ms": 3338.3,
+      "latency_ms": 112.4,
       "country_code": "US",
       "country_name": "United States"
     },
     {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #20",
+      "name": "🇺🇸US_856|1.1MB/s|F003-260618 [356e295f71a9]",
       "protocol": "ss",
-      "server": "8.216.17.189",
-      "latency_ms": 3514.9,
+      "server": "172.111.38.48",
+      "latency_ms": 117.4,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇨🇦CA_209|1.1MB/s|A001-260618 [c24de5e2a074]",
+      "protocol": "vless",
+      "server": "178.93.212.106",
+      "latency_ms": 127.3,
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "name": "🇫🇷FR_1621|417KB/s|C002-260622 01",
+      "protocol": "vless",
+      "server": "188.114.97.6",
+      "latency_ms": 128.3,
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "name": "PL波兰(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "172.66.44.124",
+      "latency_ms": 128.9,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1176|1.2MB/s|A004-260618 [44baf93c0ef0]",
+      "protocol": "ss",
+      "server": "38.107.226.194",
+      "latency_ms": 130.7,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_303|1.7MB/s|A004-260618 [ee95e68c98be]",
+      "protocol": "ss",
+      "server": "139.64.165.22",
+      "latency_ms": 134.6,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1184|2.7MB/s|A004-260618 [6727b723b35c]",
+      "protocol": "ss",
+      "server": "82.102.31.114",
+      "latency_ms": 135.2,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_822|1.6MB/s|F003-260618 [bb307c6eed33]",
+      "protocol": "vless",
+      "server": "173.249.164.43",
+      "latency_ms": 136.1,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625... #3",
+      "protocol": "ss",
+      "server": "178.93.212.117",
+      "latency_ms": 137.5,
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "name": "🇫🇷FR_1856|1.9MB/s|A004-260618 01",
+      "protocol": "vless",
+      "server": "8.35.211.188",
+      "latency_ms": 144.5,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_561|2.5MB/s|A004-260618 [dbef5d10efc9]",
+      "protocol": "ss",
+      "server": "45.43.206.162",
+      "latency_ms": 145.8,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1852|2.7MB/s|A004-260618 [a9b12222bb51]",
+      "protocol": "ss",
+      "server": "45.43.206.171",
+      "latency_ms": 147.8,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1030|969KB/s|A004-260618 [b17704e933a5]",
+      "protocol": "ss",
+      "server": "38.110.1.250",
+      "latency_ms": 155.7,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_2103|823KB/s|M003-260806 [98c2854208ef]",
+      "protocol": "vless",
+      "server": "38.107.226.45",
+      "latency_ms": 161.0,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_2122|1.1MB/s|A004-260618 [1759c1d0f015]",
+      "protocol": "vless",
+      "server": "67.220.95.205",
+      "latency_ms": 161.0,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_2035|2.4MB/s|A004-260618 [991ddcbea494]",
+      "protocol": "ss",
+      "server": "173.232.201.9",
+      "latency_ms": 161.5,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US-40.27.216.54-5164",
+      "protocol": "ss",
+      "server": "40.27.216.54",
+      "latency_ms": 161.6,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_425|3.6MB/s|F003-260618 [9ddc1ff4f2e1]",
+      "protocol": "ss",
+      "server": "176.116.34.9",
+      "latency_ms": 163.8,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇫🇷FR_2226|445KB/s 01",
+      "protocol": "vless",
+      "server": "8.35.211.114",
+      "latency_ms": 164.9,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_558|2.8MB/s|A004-260618 [ced4f853a0ad]",
+      "protocol": "ss",
+      "server": "167.88.61.58",
+      "latency_ms": 165.2,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1156|988KB/s|A004-260618 [32f52b413284]",
+      "protocol": "vless",
+      "server": "216.122.186.43",
+      "latency_ms": 169.5,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1265|1.2MB/s|A004-260618 [1a4f4e31e8da]",
+      "protocol": "ss",
+      "server": "169.197.140.219",
+      "latency_ms": 170.0,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇫🇷FR_1379|2.6MB/s|B007-260618 01",
+      "protocol": "vless",
+      "server": "188.114.97.3",
+      "latency_ms": 172.2,
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "name": "🇺🇸US_564|2.7MB/s|A004-260618 [1e9de03af195]",
+      "protocol": "ss",
+      "server": "169.197.142.83",
+      "latency_ms": 172.3,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1976|744KB/s|M003-260806 [3537dea19df4]",
+      "protocol": "vless",
+      "server": "38.91.101.149",
+      "latency_ms": 175.6,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US-169.197.142.68-5185",
+      "protocol": "ss",
+      "server": "169.197.142.68",
+      "latency_ms": 177.7,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1105|1.1MB/s|A004-260618 [08e402884cd4]",
+      "protocol": "vless",
+      "server": "68.67.199.115",
+      "latency_ms": 191.0,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇫🇷FR_941|325KB/s|M003-260806 01",
+      "protocol": "vless",
+      "server": "icook.hk",
+      "latency_ms": 191.1,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1103|974KB/s|A004-260618 [ee374636269e]",
+      "protocol": "ss",
+      "server": "169.197.141.174",
+      "latency_ms": 193.6,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1443|11.4MB/s|A004-260618 [400089c54410]",
+      "protocol": "vless",
+      "server": "45.43.206.97",
+      "latency_ms": 202.1,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1148|1.0MB/s|A004-260618 [b14daccea527]",
+      "protocol": "ss",
+      "server": "38.91.107.65",
+      "latency_ms": 206.0,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_593|1.6MB/s|A004-260618 [140eb5da59ea]",
+      "protocol": "vless",
+      "server": "176.116.34.7",
+      "latency_ms": 210.8,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_586|1.2MB/s|A004-260618 [47213b8466d1]",
+      "protocol": "vless",
+      "server": "176.116.32.16",
+      "latency_ms": 212.0,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇨🇦CA_231|653KB/s|B007-260618 [db2af68ebf6d]",
+      "protocol": "vless",
+      "server": "aws48-a255.ir-learn.com",
+      "latency_ms": 216.4,
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "name": "🇺🇸US_2162|823KB/s|A004-260618 [08cd2d6bdecd]",
+      "protocol": "vless",
+      "server": "38.91.106.13",
+      "latency_ms": 228.1,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_270|936KB/s|A001-260618 [ca30c448b8d6]",
+      "protocol": "ss",
+      "server": "38.91.107.244",
+      "latency_ms": 243.7,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_1640|1.7MB/s|A004-260618 [b5d36359d11a]",
+      "protocol": "ss",
+      "server": "185.116.172.9",
+      "latency_ms": 247.9,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1538...",
+      "protocol": "ss",
+      "server": "51.222.12.127",
+      "latency_ms": 269.2,
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "name": "🇬🇧GB_4|582KB/s|M003-260806 [57b7b5aab309]",
+      "protocol": "vless",
+      "server": "57.129.131.200",
+      "latency_ms": 307.4,
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "name": "🇬🇧GB_17|628KB/s|M003-260806 [48aa66aabace]",
+      "protocol": "ss",
+      "server": "87.82.61.36",
+      "latency_ms": 328.6,
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "name": "🇬🇧[www.v2nodes.com] ss-GB-1616...",
+      "protocol": "ss",
+      "server": "198.244.201.129",
+      "latency_ms": 330.0,
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "name": "🇺🇸US_2215|2.8MB/s|A004-260618 [f15fcfcafa7a]",
+      "protocol": "vless",
+      "server": "167.88.61.61",
+      "latency_ms": 334.4,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇺🇸US_602|1.8MB/s|A004-260618 [aec8976ffd52]",
+      "protocol": "vless",
+      "server": "188.208.51.16",
+      "latency_ms": 340.2,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇫🇷FR_25|573KB/s|M003-260806 [18541987d3e1]",
+      "protocol": "ss",
+      "server": "38.109.228.202",
+      "latency_ms": 350.5,
+      "country_code": "FR",
+      "country_name": "France"
+    },
+    {
+      "name": "🇬🇧GB-82.38.31.217-0313",
+      "protocol": "ss",
+      "server": "82.38.31.217",
+      "latency_ms": 367.4,
+      "country_code": "NL",
+      "country_name": "The Netherlands"
+    },
+    {
+      "name": "🇳🇱NL-193.29.139.168-0216",
+      "protocol": "ss",
+      "server": "193.29.139.168",
+      "latency_ms": 376.1,
+      "country_code": "NL",
+      "country_name": "The Netherlands"
+    },
+    {
+      "name": "🇬🇧GB_21|615KB/s|M003-260806 [a55ff9a4fca7]",
+      "protocol": "ss",
+      "server": "38.114.120.125",
+      "latency_ms": 378.8,
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "name": "🏳[www.v2nodes.com] ss- #5",
+      "protocol": "ss",
+      "server": "38.109.228.110",
+      "latency_ms": 388.8,
+      "country_code": "FR",
+      "country_name": "France"
+    },
+    {
+      "name": "🇫🇷FR_24|571KB/s|M003-260806 [559685613591]",
+      "protocol": "ss",
+      "server": "172.99.189.35",
+      "latency_ms": 396.3,
+      "country_code": "FR",
+      "country_name": "France"
+    },
+    {
+      "name": "🇯🇵JP-149.88.103.207-0189",
+      "protocol": "ss",
+      "server": "149.88.103.207",
+      "latency_ms": 419.6,
       "country_code": "JP",
       "country_name": "Japan"
     },
     {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #6",
+      "name": "🇨🇭CH_31|515KB/s|B007-260618 [0634798d0960]",
       "protocol": "ss",
-      "server": "8.216.17.52",
-      "latency_ms": 3537.9,
+      "server": "178.83.209.45",
+      "latency_ms": 423.1,
+      "country_code": "CH",
+      "country_name": "Switzerland"
+    },
+    {
+      "name": "🇯🇵JP_108|757KB/s|M003-260806 [ba6178419992]",
+      "protocol": "ss",
+      "server": "8.216.19.169",
+      "latency_ms": 424.4,
       "country_code": "JP",
       "country_name": "Japan"
     },
     {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #5",
+      "name": "🇯🇵JP_104|701KB/s|A004-260618 [d995dfcf19b7]",
       "protocol": "ss",
-      "server": "8.216.14.14",
-      "latency_ms": 3540.5,
+      "server": "8.216.8.185",
+      "latency_ms": 426.7,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "JP",
+      "protocol": "ss",
+      "server": "8.216.5.230",
+      "latency_ms": 428.2,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇸🇪[www.v2nodes.com] ss-SE-1626... #2",
+      "protocol": "ss",
+      "server": "151.247.88.27",
+      "latency_ms": 431.0,
+      "country_code": "SE",
+      "country_name": "Sweden"
+    },
+    {
+      "name": "🇳🇱NL_50|3.4MB/s|C002-260622 01",
+      "protocol": "vless",
+      "server": "51.158.206.34",
+      "latency_ms": 438.7,
+      "country_code": "NL",
+      "country_name": "The Netherlands"
+    },
+    {
+      "name": "🇺🇸US_2494|1.5MB/s|M003-260806 [6505abec83f1]",
+      "protocol": "vless",
+      "server": "www.digitalocean.com",
+      "latency_ms": 455.6,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇯🇵JP-82.47.148.18-4946",
+      "protocol": "ss",
+      "server": "82.47.148.18",
+      "latency_ms": 461.3,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇺🇸US_2347|640KB/s|A004-260618 [d4ed2d3b5992]",
+      "protocol": "vless",
+      "server": "104.18.94.107",
+      "latency_ms": 461.7,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇯🇵JP-163.8.44.18-4902",
+      "protocol": "ss",
+      "server": "163.8.44.18",
+      "latency_ms": 462.7,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇳🇱NL_134|518KB/s|M003-260806 [f0204e5695b8]",
+      "protocol": "vless",
+      "server": "217.217.212.52",
+      "latency_ms": 467.3,
+      "country_code": "NL",
+      "country_name": "The Netherlands"
+    },
+    {
+      "name": "🇺🇸US_2157|1.1MB/s|M003-260806 [26baa5fd4164]",
+      "protocol": "ss",
+      "server": "68.233.32.23",
+      "latency_ms": 474.5,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇯🇵JP-82.47.148.27-4945",
+      "protocol": "ss",
+      "server": "82.47.148.27",
+      "latency_ms": 526.6,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP-168.110.63.247-5250",
+      "protocol": "vmess",
+      "server": "168.110.63.247",
+      "latency_ms": 556.7,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_91|761KB/s|B007-260618 [0ecea889a89c]",
+      "protocol": "vless",
+      "server": "82.41.50.104",
+      "latency_ms": 568.1,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_9|647KB/s|M003-260806 [4b92f5969834]",
+      "protocol": "vless",
+      "server": "158.101.151.157",
+      "latency_ms": 568.5,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_63|727KB/s|A004-260618 [d5503dac78e2]",
+      "protocol": "vless",
+      "server": "158.101.151.157",
+      "latency_ms": 571.1,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_16|671KB/s|A004-260618 [cd167db5591c]",
+      "protocol": "vless",
+      "server": "116.206.93.33",
+      "latency_ms": 572.1,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "FR",
+      "protocol": "vless",
+      "server": "172.99.189.184",
+      "latency_ms": 578.6,
+      "country_code": "FR",
+      "country_name": "France"
+    },
+    {
+      "name": "🇬🇧GB_43|182KB/s|F003-260618 01",
+      "protocol": "vless",
+      "server": "57.129.130.10",
+      "latency_ms": 581.7,
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "name": "🇯🇵JP_20|687KB/s|A004-260618 [128ed358a9cb]",
+      "protocol": "vmess",
+      "server": "161.33.20.255",
+      "latency_ms": 582.8,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_41|624KB/s|A004-260618 [0c4ba70a745b]",
+      "protocol": "vless",
+      "server": "82.47.148.25",
+      "latency_ms": 616.2,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_77|671KB/s|A004-260618 [54ef3aad1a81]",
+      "protocol": "vmess",
+      "server": "168.138.43.75",
+      "latency_ms": 616.9,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇩🇪DE_99|401KB/s|F003-260618 01",
+      "protocol": "vless",
+      "server": "185.125.103.62",
+      "latency_ms": 630.9,
+      "country_code": "DE",
+      "country_name": "Germany"
+    },
+    {
+      "name": "برای",
+      "protocol": "ss",
+      "server": "8.216.7.248",
+      "latency_ms": 635.4,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "巴西(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "151.244.213.43",
+      "latency_ms": 667.7,
+      "country_code": "BR",
+      "country_name": "Brazil"
+    },
+    {
+      "name": "🇷🇺RU-185.184.128.1-2179",
+      "protocol": "ss",
+      "server": "185.184.128.1",
+      "latency_ms": 668.0,
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
+    {
+      "name": "🇯🇵JP_92|641KB/s|A004-260618 [87b45891d789]",
+      "protocol": "vless",
+      "server": "103.137.215.121",
+      "latency_ms": 685.9,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_89|653KB/s|A004-260618 [cb6b99a08dbe]",
+      "protocol": "vless",
+      "server": "103.137.215.121",
+      "latency_ms": 691.3,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🔥Join+Telegram:@Farah_VPN🟣",
+      "protocol": "vmess",
+      "server": "dog-sg.kunlun01dns.com",
+      "latency_ms": 712.1,
+      "country_code": "HK",
+      "country_name": "Hong Kong"
+    },
+    {
+      "name": "🇯🇵JP_51|606KB/s|F003-260618 [41f0f6dac14a]",
+      "protocol": "vless",
+      "server": "82.47.148.7",
+      "latency_ms": 715.0,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "JP日本(mibei77.com 米贝节点分享)",
+      "protocol": "vless",
+      "server": "154.31.112.237",
+      "latency_ms": 733.1,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_25|208KB/s|M002-260618 01",
+      "protocol": "vless",
+      "server": "203.137.165.164",
+      "latency_ms": 747.2,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_54|340KB/s|A004-260618 01",
+      "protocol": "vless",
+      "server": "203.137.165.164",
+      "latency_ms": 767.6,
       "country_code": "JP",
       "country_name": "Japan"
     },
@@ -1346,47 +1194,31 @@
       "name": "NL荷兰(mibei77.com 米贝节点分享)",
       "protocol": "vless",
       "server": "c3c488t.de27.hopnode.icu",
-      "latency_ms": 3587.5,
+      "latency_ms": 843.3,
       "country_code": "IL",
       "country_name": "Israel"
     },
     {
-      "name": "NL",
+      "name": "香港 43",
       "protocol": "vless",
-      "server": "84.75.64.190",
-      "latency_ms": 3720.4,
-      "country_code": "US",
-      "country_name": "United States"
+      "server": "hk3n.wxgqlfx.vip",
+      "latency_ms": 845.2,
+      "country_code": "HK",
+      "country_name": "Hong Kong"
     },
     {
-      "name": "🇯🇵 日本 | JPN",
-      "protocol": "vless",
-      "server": "107.148.1.49",
-      "latency_ms": 4192.0,
+      "name": "🔥Join+Telegram:@Farah_VPN🟣",
+      "protocol": "vmess",
+      "server": "126.25.69.241",
+      "latency_ms": 891.1,
       "country_code": "JP",
       "country_name": "Japan"
     },
     {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #2",
+      "name": "🇯🇵JP_103|771KB/s|M003-260806 [18fcdfc7a861]",
       "protocol": "ss",
-      "server": "8.216.16.102",
-      "latency_ms": 4214.6,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵JP_83|665KB/s|M003-260806 [014ace281588]",
-      "protocol": "ss",
-      "server": "47.245.40.193",
-      "latency_ms": 4334.5,
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
-      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #17",
-      "protocol": "ss",
-      "server": "8.216.7.10",
-      "latency_ms": 4495.3,
+      "server": "8.216.9.41",
+      "latency_ms": 1022.2,
       "country_code": "JP",
       "country_name": "Japan"
     },
@@ -1394,7 +1226,199 @@
       "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #13",
       "protocol": "ss",
       "server": "8.216.6.223",
-      "latency_ms": 4506.8,
+      "latency_ms": 1229.9,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #14",
+      "protocol": "ss",
+      "server": "47.74.17.125",
+      "latency_ms": 1256.0,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #5",
+      "protocol": "ss",
+      "server": "8.216.14.14",
+      "latency_ms": 1259.9,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵 日本 | JPN",
+      "protocol": "vless",
+      "server": "172.81.96.32",
+      "latency_ms": 1373.9,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_86|678KB/s|M003-260806 [d1d4e9eca83e]",
+      "protocol": "vmess",
+      "server": "168.138.43.75",
+      "latency_ms": 1658.3,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #12",
+      "protocol": "ss",
+      "server": "8.216.18.170",
+      "latency_ms": 1827.1,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #15",
+      "protocol": "ss",
+      "server": "8.216.9.217",
+      "latency_ms": 1850.9,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #17",
+      "protocol": "ss",
+      "server": "8.216.7.10",
+      "latency_ms": 2485.9,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_98|758KB/s|M003-260806 [2dcf483e2d6a]",
+      "protocol": "ss",
+      "server": "47.91.29.60",
+      "latency_ms": 2530.7,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #20",
+      "protocol": "ss",
+      "server": "8.216.17.189",
+      "latency_ms": 2537.2,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_78|683KB/s|A004-260618 [1bd5beb5966f]",
+      "protocol": "vmess",
+      "server": "168.138.43.75",
+      "latency_ms": 2580.3,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵 日本 | JPN",
+      "protocol": "vless",
+      "server": "107.148.1.49",
+      "latency_ms": 2698.1,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_83|665KB/s|M003-260806 [014ace281588]",
+      "protocol": "ss",
+      "server": "47.245.40.193",
+      "latency_ms": 2731.7,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #19",
+      "protocol": "ss",
+      "server": "8.209.221.90",
+      "latency_ms": 2948.4,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🏳[www.v2nodes.com] ss- #7",
+      "protocol": "ss",
+      "server": "8.211.130.59",
+      "latency_ms": 3125.2,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "برای",
+      "protocol": "ss",
+      "server": "47.91.16.50",
+      "latency_ms": 3424.5,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #4",
+      "protocol": "ss",
+      "server": "8.216.18.167",
+      "latency_ms": 3534.0,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #11",
+      "protocol": "ss",
+      "server": "8.216.6.19",
+      "latency_ms": 3539.8,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇺🇸US_1793|10.5MB/s|A004-260618 [025f65c0ae6e]",
+      "protocol": "vless",
+      "server": "45.43.206.34",
+      "latency_ms": 3572.0,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #2",
+      "protocol": "ss",
+      "server": "8.216.16.102",
+      "latency_ms": 3710.2,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP日本丨yoyapai.com",
+      "protocol": "ss",
+      "server": "47.91.15.175",
+      "latency_ms": 3762.0,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #10",
+      "protocol": "ss",
+      "server": "8.216.15.30",
+      "latency_ms": 3767.4,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "🇯🇵JP_50|717KB/s|F003-260618 [4bad88c97321]",
+      "protocol": "vless",
+      "server": "82.47.148.34",
+      "latency_ms": 3874.9,
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
+    {
+      "name": "NL",
+      "protocol": "vless",
+      "server": "84.75.64.190",
+      "latency_ms": 4163.2,
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "name": "🇯🇵[www.v2nodes.com] ss-JP-1625... #7",
+      "protocol": "ss",
+      "server": "8.216.9.154",
+      "latency_ms": 4370.7,
       "country_code": "JP",
       "country_name": "Japan"
     },
@@ -1402,7 +1426,7 @@
       "name": "🇯🇵[www.v2nodes.com] ss-JP-1625...",
       "protocol": "ss",
       "server": "8.211.174.60",
-      "latency_ms": 5238.9,
+      "latency_ms": 4781.4,
       "country_code": "JP",
       "country_name": "Japan"
     }
