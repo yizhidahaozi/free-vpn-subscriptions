@@ -1,192 +1,123 @@
-# Free VPN Subscriptions
+# 🌐 免费代理订阅 · 自动采集 / 实测筛选 / 按地区订阅
 
 <div align="center">
 
-**English** · [简体中文](./README_CN.md) · [日本語](./README_JA.md) · [한국어](./README_KO.md) · [Español](./README_ES.md) · [Português](./README_PT.md) · [Русский](./README_RU.md)
+**自动更新 · 真实代理连通性测试 · v2rayNG / Clash / sing-box**
+
+[订阅发布仓库](https://github.com/yizhidahaozi/free-vpn-subscriptions) · [自动更新记录](https://github.com/yizhidahaozi/dingyue/actions) · [问题反馈](https://github.com/yizhidahaozi/free-vpn-subscriptions/issues)
 
 </div>
 
-<p align="center"><a href="https://pekpik.com/download/"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/banner-en.png?v=9737cf0456" alt="Free nodes keep dropping? Try Pekpik VPN — no signup, one tap to connect, free to download."></a></p>
+> 自动汇集公开分享的免费代理节点，去重后进行 TCP 检测，并抽样通过 sing-box 发起真实 HTTPS 代理请求。只有通过代理请求测试的节点才会进入本次订阅。**免费节点由第三方运营，随时可能失效；测试通过不代表匿名、安全或长期稳定。**
 
-<p align="center"><a href="https://pekpik.com/download/iphone/"><b>iPhone</b></a> · <a href="https://pekpik.com/download/android/"><b>Android</b></a> · <a href="https://pekpik.com/download/windows/"><b>Windows</b></a> · <a href="https://pekpik.com/download/mac/"><b>Mac</b></a></p>
+## 📊 最近一次更新状态
 
----
+<!-- AUTO-STATS-START -->
+> 正在等待下一次自动更新写入统计数据。最新数据以 [manifest.json](./output/manifest.json) 为准。
+<!-- AUTO-STATS-END -->
 
-<p align="center"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/hero.png" alt="Free VPN Subscriptions — hourly-refreshed free VPN subscriptions for Clash, sing-box, v2ray" width="780"></p>
+统计口径说明：
+- **采集 URI**：从公开来源获取并识别出的受支持节点链接数量，去重前。
+- **TCP 可达**：服务器端口能建立 TCP 连接的去重节点数；这不代表代理协议可用。
+- **实测可用**：通过 sing-box 出站 + 本地 SOCKS5 入站 + HTTPS 请求的节点数，是订阅实际收录数。
+- **地区数**：按节点出口 IP 的 GeoIP 国家/地区信息分类；GeoIP 结果可能存在误差。
+- 更新时间显示北京时间（UTC+8）；订阅每 6 小时自动检查一次，手动触发也会更新。
 
-[![GitHub stars](https://img.shields.io/github/stars/Au1rxx/free-vpn-subscriptions?style=flat&color=gold&logo=github)](https://github.com/Au1rxx/free-vpn-subscriptions/stargazers) ![curated](https://img.shields.io/badge/curated-2000-brightgreen) ![verified](https://img.shields.io/badge/verified-40871-blue) ![median--rtt](https://img.shields.io/badge/median--rtt-463ms-orange) ![updated](https://img.shields.io/badge/updated-2026--12--26_14:18_UTC-informational) [![License](https://img.shields.io/github/license/Au1rxx/free-vpn-subscriptions?color=blue)](https://github.com/Au1rxx/free-vpn-subscriptions/blob/main/LICENSE)
+## 🚀 订阅链接总表
 
-> **The easiest way to get a working free VPN — copy a subscription link, paste it into your client, connect.**  
-> No signup. No payment. Refreshed hourly from public sources — every published node has demonstrably forwarded real HTTP traffic through sing-box minutes ago.
+**复制链接 → 在客户端选择“从 URL 导入 / 添加订阅” → 粘贴 → 更新订阅。**
 
-> Free VPN subscriptions · free proxy list · free v2ray / clash / sing-box · VLESS / Reality / VMess / Trojan / Shadowsocks / Hysteria2 · hourly refreshed · HTTP-over-proxy verified · by country
+### 直连订阅（GitHub Raw）
 
-## 🚀 One-Click Subscribe
+适合 GitHub Raw 访问正常的网络。以下为完整订阅地址：
 
-Copy the URL that matches your client and paste it into the subscription import field:
-
-| Client | Format | Subscribe URL |
+| 客户端 / 格式 | 说明 | 直连订阅地址 |
 |---|---|---|
-| Clash / Clash Verge / ClashX | `clash.yaml` | `https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/clash.yaml` |
-| sing-box | `singbox.json` | `https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/singbox.json` |
-| v2rayN / v2rayNG / Shadowrocket / NekoBox | `v2ray-base64` | `https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt` |
+| **v2rayNG / v2rayN** | Base64 节点 URI；优先推荐 Android v2rayNG 使用 | [all.txt](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/all.txt) |
+| v2rayNG / v2rayN（兼容别名） | 与 all.txt 内容完全一致 | [v2ray-base64.txt](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/v2ray-base64.txt) |
+| **Clash / Mihomo / Clash Verge** | Clash YAML 配置 | [clash.yaml](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/clash.yaml) |
+| **sing-box** | sing-box JSON 配置 | [singbox.json](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/singbox.json) |
 
-> Database-classified shards (stable / all verified / protocol / country / network): [https://github.com/Au1rxx/free-vpn-subscriptions/tree/main/output](https://github.com/Au1rxx/free-vpn-subscriptions/tree/main/output)
+### 国内网络加速订阅（第三方 GitHub 代理）
 
-## ⚡ Nodes not working? Get Pekpik VPN — free, one tap
+如果 GitHub Raw 直连较慢或无法访问，可尝试以下加速地址。加速服务由第三方提供，稳定性和可用性不由本项目保证。
 
-<table><tr>
-<td width="200" valign="top"><a href="https://pekpik.com/download/"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/app-home.png?v=a5c125eabe" width="180" alt="Pekpik VPN"></a></td>
-<td valign="top">
+| 客户端 / 格式 | 加速订阅地址 |
+|---|---|
+| **v2rayNG / v2rayN** | [all.txt（国内加速）](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/all.txt) |
+| v2rayNG / v2rayN（兼容别名） | [v2ray-base64.txt（国内加速）](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/v2ray-base64.txt) |
+| **Clash / Mihomo / Clash Verge** | [clash.yaml（国内加速）](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/clash.yaml) |
+| **sing-box** | [singbox.json（国内加速）](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/singbox.json) |
 
-Free nodes come and go every hour. When you just need it to work:
+备用加速入口：[ghproxy.net](https://ghproxy.net/)（如需使用，可将上面的 Raw 完整 URL 拼接在其域名后；第三方服务可能限流或调整规则）。
 
-✅ **No signup** — open the app and tap connect  
-✅ **Servers in 100 countries and regions**  
-✅ **Auto-picks the fastest server** for you  
-✅ iPhone · Android · Windows · Mac
+### 按国家 / 地区订阅（v2rayNG Base64）
 
-<a href="https://pekpik.com/download/iphone/"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-iphone.png?v=d6585cce52" width="200" alt="iPhone Free download"></a> <a href="https://pekpik.com/download/android/"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-android.png?v=7841505314" width="200" alt="Android Free download"></a><br>
-<a href="https://pekpik.com/download/windows/"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-windows.png?v=e0ed019006" width="200" alt="Windows Free download"></a> <a href="https://pekpik.com/download/mac/"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-mac.png?v=ce6bd31e9d" width="200" alt="Mac Free download"></a>
+每个地区一个独立订阅文件，只包含该地区 GeoIP 出口节点。下表由最近一次成功运行的 manifest 自动生成：
 
-</td></tr></table>
+<!-- AUTO-COUNTRIES-START -->
+地区订阅正在等待自动生成。也可直接打开 [地区订阅目录](https://github.com/yizhidahaozi/free-vpn-subscriptions/tree/main/output/by-country/v2ray)。
+<!-- AUTO-COUNTRIES-END -->
 
-⭐ **Star this repo** if it saved you time — it is the only signal we use to decide what to keep building.
+**地区订阅说明：** 文件名使用 ISO 国家/地区代码，例如 `JP.txt`、`US.txt`。每个文件均为 Base64 编码的原始 V2Ray URI 列表，可在 v2rayNG 中作为订阅 URL 添加。
 
-## 💡 Why This Project?
+### 状态与数据文件
 
-Every "free VPN" list on GitHub is either stale, full of dead nodes, or asks you to install a sketchy binary. This repo goes further than anything else you'll find — **we don't just check that a node answers the phone, we actually push HTTP traffic through it with sing-box and confirm a 204 comes back**, minutes before publishing. You get 3 portable subscription files — drop them into Clash, sing-box, or v2rayN and go.
+| 文件 | 用途 |
+|---|---|
+| [manifest.json](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/manifest.json) | 更新时间、来源、采集量、测试量、地区分布、节点延迟等详细统计 |
+| [status.json](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/status.json) | 最近一次成功更新的简明状态和节点数量 |
+| [全部订阅文件目录](https://github.com/yizhidahaozi/free-vpn-subscriptions/tree/main/output) | 查看当前发布的全部文件 |
+| [地区订阅目录](https://github.com/yizhidahaozi/free-vpn-subscriptions/tree/main/output/by-country/v2ray) | 查看所有国家 / 地区的 v2rayNG 订阅 |
 
-<details>
-<summary><b>🔬 How we verify nodes actually work</b></summary>
+## 📱 客户端导入说明
 
-Most free-VPN lists stop at "the TCP port is open" and publish. We don't. Here is the full verification pipeline a node has to survive before it gets into the subscription.
+### Android：v2rayNG（推荐使用 all.txt）
 
-### ✅ What we verify at aggregation time (before publishing)
+1. 复制上方 **all.txt 直连地址**；如果直连无法获取，再复制“国内网络加速”地址。
+2. 打开 v2rayNG，进入侧边栏的订阅分组 / 订阅设置（不同版本名称略有差异）。
+3. 添加订阅，备注可填写“免费节点合集”，将 URL 粘贴到地址栏并保存。
+4. 返回主界面，点击更新订阅；节点列表出现后选择节点并连接。
+5. 如果总订阅节点太多，可改用 `JP.txt`、`US.txt` 等地区订阅。
 
-1. **TCP reachability** — open a TCP connection to every `server:port`. Dead hosts, bad DNS, and blocked ports are dropped. ~40 % of raw entries fall out here.
-2. **TLS handshake** — for every TLS / Reality / WS-TLS node we complete the full handshake. Expired certs, SNI mismatches, and broken Reality short-ids are dropped. ~10 % more fall out here.
-3. **sing-box config validation** — every surviving node is translated into a real sing-box outbound and run through `sing-box check`. Corrupt ciphers, bad UUIDs, and unsupported flow options are dropped before they waste a probe slot.
-4. **HTTP-over-proxy probe (this is the big one)** — we batch the fastest ~900 candidates into sing-box subprocesses, each node getting its own local SOCKS5 inbound, then push real HTTP + HTTPS GETs through it:
-   - `http://www.gstatic.com/generate_204` (expects 204)
-   - `https://www.cloudflare.com/cdn-cgi/trace` (expects 200)
+### Clash / Mihomo
 
-   The request traverses the actual proxy protocol (VLESS / VMess / Trojan / Shadowsocks / Hysteria2), so a node that passes has demonstrably functioning auth, routing, TLS inner handshake, and exit networking.
-5. **Two rounds, 45 seconds apart** — nodes that pass once but die 45 seconds later get filtered. Only nodes with ≥ 50 % success rate across all (rounds × targets) are kept.
-6. **Median real-latency sort** — survivors are ranked by their median HTTP-over-proxy round-trip (not raw TCP RTT), and the top N are published.
+将 `clash.yaml` URL 作为远程配置 / 订阅添加，然后更新配置并选择代理策略组。
 
-Typical numbers from a recent run: **17 sources → ~4,800 raw → ~2,900 TCP-alive → ~2,600 TLS-OK → ~840 config-valid → ~280 HTTP-verified → top 150 published**. Every one of the 150 has actually forwarded traffic in the last ten minutes.
+### sing-box
 
-### ❌ What we still can't verify
+将 `singbox.json` 下载为配置文件后导入 sing-box。注意：这是 sing-box 原生 JSON，不是 v2rayNG 的 Base64 订阅格式。
 
-- **Bandwidth / throughput** — we measure latency, not megabits. A 50 ms node may still be slow for video.
-- **Geolocation precision** — GeoIP tells us the exit IP country but not the city or ISP reliably.
-- **Region-specific blocks** — a node that works from our probe infra may be blocked from yours (ISP-level filtering, captive portals, etc.).
-- **Staying alive past the run** — the node passed ten minutes ago; it may have died since.
+**格式区别：** `all.txt` 和 `v2ray-base64.txt` 是 Base64 编码的 V2Ray URI 订阅；`clash.yaml` 是 Clash 配置；`singbox.json` 是 sing-box 配置。不要把不同格式当作同一种配置导入。
 
-### 🛡️ Runtime safety net — for the last bullet above
+## 🧪 节点如何筛选
 
-The `clash.yaml` we publish ships with a `url-test` proxy group that re-tests real HTTP through each node every 5 minutes on *your* device:
+1. 从多个公开订阅源获取内容，尝试解码 Base64，并只保留当前支持的 VMess、VLESS、Trojan、Shadowsocks URI。
+2. 解析节点、去重，并检测服务器 TCP 端口。
+3. 从 TCP 可达池中轮换抽样，生成 sing-box outbound 配置。
+4. 启动本地 SOCKS5 入站，通过节点请求 HTTPS 测试地址。
+5. 日本候选节点有额外的 DNS / 地区优先筛选和独立复测；最终只发布通过测试的原始 URI。
+6. 按真实 HTTPS 请求耗时排序，并按出口 GeoIP 国家 / 地区生成分组订阅。
 
-```yaml
-proxy-groups:
-  - name: AUTO
-    type: url-test
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-```
+**重要限制：** 每轮只抽样测试一部分 TCP 可达节点，不代表每个候选节点都在本轮测试过。sing-box 测试通过不等于所有客户端、网络环境都能连接；节点也可能在发布后失效。延迟是 HTTPS 请求耗时，不是带宽或下载速度测试。
 
-Your client keeps the node list sorted by *live* HTTP-over-proxy latency from your network and auto-picks the fastest working node. sing-box and v2ray have equivalent mechanisms. If a selected node dies between hourly aggregations, the client switches to the next without intervention.
+## 🔄 自动更新机制
 
-### 🧮 What this means in practice
+- GitHub Actions 每 **6 小时**自动运行一次，也支持手动触发。
+- 自动化仓库：[yizhidahaozi/dingyue](https://github.com/yizhidahaozi/dingyue)
+- 运行记录：[GitHub Actions](https://github.com/yizhidahaozi/dingyue/actions)
+- 订阅发布仓库：[yizhidahaozi/free-vpn-subscriptions](https://github.com/yizhidahaozi/free-vpn-subscriptions)
+- 如果本轮没有生成有效可用节点，脚本会阻止发布，避免空订阅覆盖上一版结果。
 
-Of the ~150 we publish each run, a typical client finds **80-120 nodes that serve HTTP cleanly from their network** at any given moment — roughly 2-3× the hit rate of lists that only do TCP probing. The url-test group rotates transparently if one drops out.
+## 🔐 安全提醒
 
-</details>
+这些节点来自互不相关的第三方，无法审计其运营者、日志策略或实际行为。HTTPS 能保护浏览器与目标网站之间的内容传输，但不能让不可信代理变得可信。
 
-## 🌍 By Country
+- 不要通过免费节点登录银行、支付、邮箱或其他重要账户。
+- 不要传输密码、个人身份信息、公司机密或其他敏感内容。
+- 不要安装节点来源要求的未知证书、应用或可执行文件。
+- 请自行评估风险，并遵守所在地法律法规。
 
-Want nodes in a specific region only? Use one of these targeted subscription URLs:
+## 📄 免责声明
 
-| Country | Nodes | Clash | sing-box | v2ray |
-|---|---|---|---|---|
-| 🇺🇸 United States (`US`) | 1263 | [clash-US.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-US.yaml) | [singbox-US.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-US.json) | [v2ray-base64-US.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt) |
-| 🇸🇬 Singapore (`SG`) | 362 | [clash-SG.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-SG.yaml) | [singbox-SG.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-SG.json) | [v2ray-base64-SG.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SG.txt) |
-| 🇯🇵 Japan (`JP`) | 151 | [clash-JP.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-JP.yaml) | [singbox-JP.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-JP.json) | [v2ray-base64-JP.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-JP.txt) |
-| 🇭🇰 Hong Kong (`HK`) | 65 | [clash-HK.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-HK.yaml) | [singbox-HK.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-HK.json) | [v2ray-base64-HK.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-HK.txt) |
-| 🇨🇦 Canada (`CA`) | 64 | [clash-CA.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-CA.yaml) | [singbox-CA.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-CA.json) | [v2ray-base64-CA.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-CA.txt) |
-| 🇰🇷 Korea (`KR`) | 33 | [clash-KR.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-KR.yaml) | [singbox-KR.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-KR.json) | [v2ray-base64-KR.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-KR.txt) |
-| 🇦🇺 Australia (`AU`) | 27 | [clash-AU.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-AU.yaml) | [singbox-AU.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-AU.json) | [v2ray-base64-AU.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AU.txt) |
-| 🇲🇽 Mexico (`MX`) | 10 | [clash-MX.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-MX.yaml) | [singbox-MX.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-MX.json) | [v2ray-base64-MX.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-MX.txt) |
-| 🇹🇼 Taiwan (`TW`) | 9 | [clash-TW.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-TW.yaml) | [singbox-TW.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-TW.json) | [v2ray-base64-TW.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt) |
-| 🇲🇾 Malaysia (`MY`) | 4 | [clash-MY.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-MY.yaml) | [singbox-MY.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-MY.json) | [v2ray-base64-MY.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-MY.txt) |
-| 🇹🇭 Thailand (`TH`) | 4 | [clash-TH.yaml](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-TH.yaml) | [singbox-TH.json](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-TH.json) | [v2ray-base64-TH.txt](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TH.txt) |
-
-## 📖 Step-by-step Guides
-
-New to VPN clients? Pick your platform and follow the tutorial:
-
-- [**Clash Verge**](https://au1rxx.github.io/free-vpn-subscriptions/guides/clash-verge.html) · Windows / macOS / Linux
-- [**v2rayNG**](https://au1rxx.github.io/free-vpn-subscriptions/guides/v2rayng.html) · Android
-- [**Shadowrocket**](https://au1rxx.github.io/free-vpn-subscriptions/guides/shadowrocket.html) · iOS / iPadOS
-- [**sing-box**](https://au1rxx.github.io/free-vpn-subscriptions/guides/sing-box.html) · Windows / macOS / Linux / iOS / Android
-
-## 🧩 Supported Clients
-
-- **Windows**: v2rayN, Clash Verge, Hiddify, NekoRay
-- **macOS**: ClashX Pro, Clash Verge, sing-box, Hiddify
-- **iOS**: Shadowrocket, Stash, Loon, sing-box, Hiddify
-- **Android**: v2rayNG, NekoBox, Clash Meta for Android, Hiddify, sing-box
-- **Linux**: mihomo (Clash.Meta), sing-box, v2ray-core
-
-## 📊 Live Stats
-
-- **Nodes selected**: 2000
-- **Alive across all sources**: 40871
-- **Fastest node RTT**: 20 ms
-- **Median RTT**: 463 ms
-- **Last updated (UTC)**: 2026-12-26 14:18 UTC
-
-**Protocol mix:** hysteria2 × 59 · shadowsocks × 259 · trojan × 4 · tuic × 5 · vless × 747 · vmess × 926
-
-## ❓ FAQ
-
-<details><summary>Is this actually free?</summary>
-
-Yes. Nodes are operated by third-party volunteers who publish their own free subscriptions. We don't run any servers ourselves — we just test, rank, and repackage what's already public.
-
-</details>
-
-<details><summary>How fresh is the data?</summary>
-
-Every hour (with a small random delay to avoid hammering upstream on the `:00` mark): pulls all sources, runs the full TCP → TLS → sing-box config check → HTTP-over-proxy probe pipeline (two rounds, 45 s apart), ranks by real HTTP latency, publishes new output files. Full pipeline takes ~10 minutes. See the `Last updated` badge above.
-
-</details>
-
-<details><summary>Can I trust these nodes?</summary>
-
-Free nodes see all your traffic. **Never use them for banking, login, or anything sensitive.** Fine for bypassing geo-blocks on public content. Use your own VPS / paid provider for real privacy.
-
-</details>
-
-<details><summary>Why do some nodes fail even though they're listed?</summary>
-
-Even after our HTTP-over-proxy probe, nodes can die between aggregations: quota exhausted, upstream revoked the key, your ISP blocks the exit IP, or the operator took it down. The published `clash.yaml` pairs every node with a `url-test` proxy group (`http://www.gstatic.com/generate_204`, 300 s interval) — your client auto-picks the fastest node that actually serves HTTP *from your network*. If one dies, pick the next. Expect 80-120 of the 150 to work at any given moment.
-
-</details>
-
-## 🤝 Contributing
-
-Know a reliable public subscription source we should add? Open an issue with the URL and format.
-
-## ⚠️ Disclaimer
-
-This repository aggregates **publicly shared** proxy configurations from third-party volunteers. We do not operate any servers, do not warrant availability or security, and are not responsible for how you use them. Intended for educational and personal connectivity use. Comply with all applicable laws in your jurisdiction.
-
-## ⭐ Star History
-
-[![Star History Chart](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/star-history.svg)](https://github.com/Au1rxx/free-vpn-subscriptions/stargazers)
-
----
-
-If this project helped you, give it a ⭐ — every star makes it easier for others to find.
+本项目只整理公开发布的代理配置并提供自动化检测工具，不运营代理服务器，不保证节点的可用性、速度、稳定性、安全性或合法性。节点测试结果仅代表检测时刻和检测环境下的表现。使用者需自行承担使用风险。
