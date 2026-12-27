@@ -38,6 +38,15 @@ https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/outpu
 
 统计口径说明：
 - **采集 URI**：从公开来源获取并识别出的受支持节点链接数量，去重前。
+- **解析配置数**（`parsed_proxy_config_count`）：成功解析为受支持代理配置的数量，尚未去重。
+- **去重配置数**（`unique_proxy_config_count`）：按规范化后的完整已解析配置字段去重；节点名称不参与身份判断。
+- **重复配置数**（`duplicate_proxy_config_count`）：解析成功的配置数减去去重后的配置数。
+- **不同服务器端点数**（`unique_server_endpoint_count`）：不同服务器地址与端口组合的数量。同一端点可以承载多种不同代理配置，不能仅凭 IP 和端口合并。
+- **多配置端点数**（`server_endpoints_with_multiple_configs_count`）：对应两个或更多不同代理配置的服务器端点数量。
+- **TCP 可达数**（`unique_tcp_reachable_count`）：去重配置中服务器端口可建立 TCP 连接的数量；不代表代理协议可用。
+- **实际代理测试数**（`proxy_tested_count`）：本轮通过 sing-box + 本地 SOCKS5 + HTTPS 请求进行实际验证的配置数量；每轮采用轮换抽样，不覆盖全部候选。
+- **实测可用数**（`proxy_usable_count`）：实际代理请求验证通过并进入发布订阅的数量。
+- 去重依据是解析器当前识别的完整配置字段（排除显示名称）；若要支持新的 URI 参数，仍需同步扩展 URI 解析及 sing-box 配置映射，不能把尚未解析的参数视为已纳入身份判断。
 - **TCP 可达**：服务器端口能建立 TCP 连接的去重节点数；这不代表代理协议可用。
 - **实测可用**：通过 sing-box 出站 + 本地 SOCKS5 入站 + HTTPS 请求的节点数，是订阅实际收录数。
 - **地区数**：按节点出口 IP 的 GeoIP 国家/地区信息分类；GeoIP 结果可能存在误差。
