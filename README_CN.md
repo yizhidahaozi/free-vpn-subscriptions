@@ -141,6 +141,35 @@
 - 订阅发布仓库：[yizhidahaozi/free-vpn-subscriptions](https://github.com/yizhidahaozi/free-vpn-subscriptions)
 - 如果本轮没有生成有效可用节点，脚本会阻止发布，避免空订阅覆盖上一版结果。
 
+## 🧰 常用客户端与官方项目
+
+以下列出常见代理客户端的项目主页或官方发布页。请优先从项目官方渠道下载，并根据设备系统选择版本；应用商店上架情况可能因国家 / 地区而不同。
+
+| 客户端 | 支持系统 | 官方地址 |
+|---|---|---|
+| **sing-box** | macOS / Linux / Android / iOS | [官方客户端文档](https://sing-box.sagernet.org/clients/) |
+| **FlClash** | macOS / Linux / Windows / Android | [GitHub 项目](https://github.com/chen08209/FlClash) |
+| **Clash Verge Rev** | Windows / macOS / Linux | [GitHub 项目](https://github.com/clash-verge-rev/clash-verge-rev) |
+| **Clash Meta for Android** | Android | [GitHub 项目](https://github.com/MetaCubeX/ClashMetaForAndroid) |
+| **ClashX Meta** | macOS | [GitHub 项目](https://github.com/MetaCubeX/ClashX.Meta) |
+| **v2rayN** | Windows | [GitHub 项目](https://github.com/2dust/v2rayN) |
+| **v2rayNG** | Android | [GitHub 项目](https://github.com/2dust/v2rayNG) |
+| **V2rayU** | macOS | [GitHub 项目](https://github.com/yanue/V2rayU) |
+
+**怎么选：** Android 用户可优先尝试 v2rayNG；需要 Clash 配置的用户可选择 FlClash、Clash Meta for Android 或 Clash Verge Rev；跨平台用户可查看 sing-box 的官方客户端说明。不同客户端支持的协议和配置字段并不完全相同。
+
+## 📣 社区与每日更新
+
+- Telegram 频道：[v2ray 免费节点每日更新](https://t.me/lsmoo)
+- 自动更新记录：[GitHub Actions](https://github.com/yizhidahaozi/dingyue/actions)
+- 本项目只整理公开发布的节点链接并进行自动化检测；节点来源、运营者及安全性无法保证。请勿用于违法活动，也不要通过不可信节点传输敏感信息。
+
+## 🔎 项目检索关键词
+
+免费节点、免费代理节点、V2Ray 节点、VMess、VLESS、Shadowsocks、SS、Trojan、sing-box、Clash、Mihomo、v2rayNG、v2rayN、Android 代理客户端、每日节点更新。
+
+说明：关键词仅用于帮助用户检索项目与客户端资料，不代表本项目提供或背书任何第三方服务。
+
 ## 🔐 安全提醒
 
 这些节点来自互不相关的第三方，无法审计其运营者、日志策略或实际行为。HTTPS 能保护浏览器与目标网站之间的内容传输，但不能让不可信代理变得可信。
