@@ -1,14 +1,32 @@
 # 🌐 免费代理订阅 · 自动采集 / 实测筛选 / 按地区订阅
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/yizhidahaozi/dingyue/actions/workflows/update.yml"><img src="https://github.com/yizhidahaozi/dingyue/actions/workflows/update.yml/badge.svg?branch=main" alt="自动更新工作流"></a>
+  <img src="https://img.shields.io/badge/更新频率-每6小时-2563eb" alt="每6小时更新">
+  <img src="https://img.shields.io/badge/客户端-v2rayNG%20%7C%20Clash%20%7C%20sing--box-0f766e" alt="支持的订阅格式">
+</p>
 
-**自动更新 · 真实代理连通性测试 · v2rayNG / Clash / sing-box**
+<p align="center">
+  **公开来源采集 · 节点去重 · TCP 初筛 · 真实 HTTPS 代理请求检测**
+</p>
 
-[订阅发布仓库](https://github.com/yizhidahaozi/free-vpn-subscriptions) · [自动更新记录](https://github.com/yizhidahaozi/dingyue/actions) · [问题反馈](https://github.com/yizhidahaozi/free-vpn-subscriptions/issues)
+<p align="center">
+  [v2rayNG 快速订阅](#-v2rayng-快速开始) · [最近更新状态](#-最近一次更新状态) · [自动更新记录](https://github.com/yizhidahaozi/dingyue/actions) · [问题反馈](https://github.com/yizhidahaozi/free-vpn-subscriptions/issues)
+</p>
 
-</div>
+> 本项目只整理公开分享的第三方代理配置，不运营代理服务器。节点可能随时失效；检测通过只代表测试时刻的连通性，**不代表匿名、安全、隐私保护或长期稳定**。
 
-> 自动汇集公开分享的免费代理节点，去重后进行 TCP 检测，并抽样通过 sing-box 发起真实 HTTPS 代理请求。只有通过代理请求测试的节点才会进入本次订阅。**免费节点由第三方运营，随时可能失效；测试通过不代表匿名、安全或长期稳定。**
+## ⚡ v2rayNG 快速开始
+
+**Android 用户优先使用下面的 Base64 订阅地址：**
+
+```text
+https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/v2ray-base64.txt
+```
+
+复制地址，在 v2rayNG 的「订阅设置」中添加 URL，保存后返回主界面更新订阅。若该地址暂时无法访问，可尝试 [all.txt 兼容地址](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/all.txt)。
+
+> `v2ray-base64.txt` 与 `all.txt` 是相同内容的 Base64 节点 URI 订阅；不要把它们当作 Clash YAML 或 sing-box JSON 配置文件导入。
 
 ## 📊 最近一次更新状态
 
@@ -39,8 +57,8 @@
 
 | 客户端 / 格式 | 说明 | 直连订阅地址 |
 |---|---|---|
-| **v2rayNG / v2rayN** | Base64 节点 URI；优先推荐 Android v2rayNG 使用 | [all.txt](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/all.txt) |
-| v2rayNG / v2rayN（兼容别名） | 与 all.txt 内容完全一致 | [v2ray-base64.txt](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/v2ray-base64.txt) |
+| **v2rayNG / v2rayN** | Base64 节点 URI；Android v2rayNG 首选 | [v2ray-base64.txt](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/v2ray-base64.txt) |
+| v2rayNG / v2rayN（兼容文件名） | 与 v2ray-base64.txt 内容完全一致 | [all.txt](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/all.txt) |
 | **Clash / Mihomo / Clash Verge** | Clash YAML 配置 | [clash.yaml](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/clash.yaml) |
 | **sing-box** | sing-box JSON 配置 | [singbox.json](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/singbox.json) |
 
@@ -92,9 +110,9 @@
 
 ## 📱 客户端导入说明
 
-### Android：v2rayNG（推荐使用 all.txt）
+### Android：v2rayNG（推荐使用 v2ray-base64.txt）
 
-1. 复制上方 **all.txt 直连地址**；如果直连无法获取，再复制“国内网络加速”地址。
+1. 复制上方 **v2ray-base64.txt 直连地址**；如果直连无法获取，再尝试 all.txt 兼容地址或“国内网络加速”地址。
 2. 打开 v2rayNG，进入侧边栏的订阅分组 / 订阅设置（不同版本名称略有差异）。
 3. 添加订阅，备注可填写“免费节点合集”，将 URL 粘贴到地址栏并保存。
 4. 返回主界面，点击更新订阅；节点列表出现后选择节点并连接。
@@ -108,7 +126,23 @@
 
 将 `singbox.json` 下载为配置文件后导入 sing-box。注意：这是 sing-box 原生 JSON，不是 v2rayNG 的 Base64 订阅格式。
 
-**格式区别：** `all.txt` 和 `v2ray-base64.txt` 是 Base64 编码的 V2Ray URI 订阅；`clash.yaml` 是 Clash 配置；`singbox.json` 是 sing-box 配置。不要把不同格式当作同一种配置导入。
+**格式区别：** `all.txt` 和 `v2ray-base64.txt` 是内容一致的 Base64 编码 V2Ray URI 订阅；`clash.yaml` 是 Clash / Mihomo 配置；`singbox.json` 是 sing-box 原生配置。不要把不同格式当作同一种配置导入。
+
+## 🧭 常见问题
+
+**订阅更新失败或一直获取不到内容？**
+- 先检查设备能否访问 GitHub Raw；如果不行，尝试上方第三方加速地址。
+- 加速地址由第三方提供，可能限流、失效或改变规则；不要向加速服务提交私人订阅或敏感信息。
+- 也可以稍后重试，公开节点源和网络状况可能临时波动。
+
+**导入后没有节点或节点无法连接？**
+- 确认导入的是与客户端匹配的格式：v2rayNG 使用 Base64 URI 订阅，Clash 使用 YAML，sing-box 使用 JSON。
+- 更新订阅后重新选择节点；节点可能在发布后失效，换用地区订阅或稍后更新。
+- sing-box 测试通过不等于每个客户端、每种网络环境都能连接。
+
+**为什么候选数量远大于最终节点数量？**
+- 候选数量包含重复及未通过测试的 URI；TCP 可达也不等于代理可用。
+- 每轮只轮换抽样测试有限数量的节点，最终只发布真实 HTTPS 代理请求测试通过的节点。
 
 ## 🧪 节点如何筛选
 
@@ -151,12 +185,6 @@
 - Telegram 频道：[v2ray 免费节点每日更新](https://t.me/lsmoo)
 - 自动更新记录：[GitHub Actions](https://github.com/yizhidahaozi/dingyue/actions)
 - 本项目只整理公开发布的节点链接并进行自动化检测；节点来源、运营者及安全性无法保证。请勿用于违法活动，也不要通过不可信节点传输敏感信息。
-
-## 🔎 项目检索关键词
-
-免费节点、免费代理节点、V2Ray 节点、VMess、VLESS、Shadowsocks、SS、Trojan、sing-box、Clash、Mihomo、v2rayNG、v2rayN、Android 代理客户端、每日节点更新。
-
-说明：关键词仅用于帮助用户检索项目与客户端资料，不代表本项目提供或背书任何第三方服务。
 
 ## 🔐 安全提醒
 
