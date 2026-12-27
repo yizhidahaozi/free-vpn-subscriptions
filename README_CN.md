@@ -6,13 +6,9 @@
   <img src="https://img.shields.io/badge/客户端-v2rayNG%20%7C%20Clash%20%7C%20sing--box-0f766e" alt="支持的订阅格式">
 </p>
 
-<p align="center">
-  **公开来源采集 · 节点去重 · TCP 初筛 · 真实 HTTPS 代理请求检测**
-</p>
+**公开来源采集 · 节点去重 · TCP 初筛 · 真实 HTTPS 代理请求检测**
 
-<p align="center">
-  [v2rayNG 快速订阅](#-v2rayng-快速开始) · [最近更新状态](#-最近一次更新状态) · [自动更新记录](https://github.com/yizhidahaozi/dingyue/actions) · [问题反馈](https://github.com/yizhidahaozi/free-vpn-subscriptions/issues)
-</p>
+[v2rayNG 快速订阅](#-v2rayng-快速开始) · [最近更新状态](#-最近一次更新状态) · [自动更新记录](https://github.com/yizhidahaozi/dingyue/actions) · [问题反馈](https://github.com/yizhidahaozi/free-vpn-subscriptions/issues)
 
 > 本项目只整理公开分享的第三方代理配置，不运营代理服务器。节点可能随时失效；检测通过只代表测试时刻的连通性，**不代表匿名、安全、隐私保护或长期稳定**。
 
