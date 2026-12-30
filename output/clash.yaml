@@ -5,46 +5,39 @@ mode: rule
 log-level: warning
 proxies:
 - type: ss
-  server: 149.88.103.207
+  server: 82.47.148.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇯🇵JP-149.88.103.207-0208
-  udp: true
-- type: ss
-  server: 163.8.44.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇯🇵JP-163.8.44.18-0284
+  name: 🇯🇵JP-82.47.148.9-0348
   udp: true
 - type: ss
   server: 82.47.148.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇯🇵JP-82.47.148.27-5158
+  name: 🇯🇵JP-82.47.148.27-5156
   udp: true
-- type: ss
-  server: 82.47.148.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇯🇵JP-82.47.148.18-0244
+- type: vless
+  server: 132.145.119.56
+  port: 21467
+  tls: false
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+  network: ws
+  servername: 132.145.119.56
+  ws_path: /
+  ws_host: 132.145.119.56
+  name: 🇯🇵JP_107|644KB/s|M003-260806 [9d91b66d62c4]
   udp: true
-- type: ss
-  server: 163.8.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇯🇵JP-163.8.44.9-0218
-  udp: true
-- type: ss
-  server: 82.47.148.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇯🇵JP-82.47.148.9-0217
+- type: vless
+  server: 132.145.119.56
+  port: 21467
+  tls: false
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+  network: ws
+  ws_path: /
+  ws_host: ''
+  name: 🇯🇵JP_104|589KB/s|K001-260618 [9f5c8513653a]
   udp: true
 - type: vless
   server: 140.245.91.236
@@ -54,36 +47,7 @@ proxies:
   network: ws
   ws_path: /
   ws_host: ''
-  name: 🇯🇵JP_96|659KB/s|A004-260618 [dd88321d9927]
-  udp: true
-- type: vless
-  server: 158.101.151.157
-  port: 443
-  tls: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  flow: xtls-rprx-vision
-  network: raw
-  servername: www.microsoft.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short_id: 684c7531e599dec0
-  name: 🇯🇵JP_17|700KB/s|A004-260618 [d5503dac78e2]
-  udp: true
-- type: vless
-  server: 158.101.151.157
-  port: 443
-  tls: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  flow: xtls-rprx-vision
-  servername: www.microsoft.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short_id: 684c7531e599dec0
-  name: 🇯🇵JP_1|737KB/s|M003-260806 [4b92f5969834]
+  name: 🇯🇵JP_82|632KB/s|A004-260618 [dd88321d9927]
   udp: true
 - type: vmess
   server: 161.33.20.255
@@ -94,21 +58,22 @@ proxies:
   tls: false
   network: ws
   ws_path: /e0856508-d693-450a-a099-455091dc4f25-vm
-  ws_host: 161.33.20.255
-  name: 🇯🇵JP_3|693KB/s|A004-260618 [128ed358a9cb]
+  ws_host: ''
+  name: '@HamyarVpnProxy'
   udp: true
-- type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  servername: 161.33.20.255
-  ws_path: e0856508-d693-450a-a099-455091dc4f25-vm
-  ws_host: 161.33.20.255
-  name: 🇯🇵 @HamyarVpnProxy
+- type: vless
+  server: 158.101.151.157
+  port: 443
+  tls: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short_id: 684c7531e599dec0
+  name: 🇯🇵JP_6|695KB/s|M003-260806 [4b92f5969834]
   udp: true
 - type: vless
   server: 116.206.93.33
@@ -123,7 +88,35 @@ proxies:
     enabled: true
     public_key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
     short_id: 9b395e284c122848
-  name: 🇯🇵JP_55|658KB/s|A004-260618 [bc68a349e8ff]
+  name: 🇯🇵JP_12|590KB/s|A004-260618 [bc68a349e8ff]
+  udp: true
+- type: vless
+  server: 158.101.151.157
+  port: 443
+  tls: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  network: raw
+  servername: www.microsoft.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short_id: 684c7531e599dec0
+  name: 🇯🇵JP_8|627KB/s|A004-260618 [d5503dac78e2]
+  udp: true
+- type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  servername: 161.33.20.255
+  ws_path: e0856508-d693-450a-a099-455091dc4f25-vm
+  ws_host: 161.33.20.255
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 161.33.20.255
@@ -135,7 +128,19 @@ proxies:
   network: ws
   ws_path: e0856508-d693-450a-a099-455091dc4f25-vm
   ws_host: ''
-  name: 🇯🇵 @HamyarVpnProxy
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws_path: /e0856508-d693-450a-a099-455091dc4f25-vm
+  ws_host: 161.33.20.255
+  name: 🇯🇵JP_19|690KB/s|A004-260618 [128ed358a9cb]
   udp: true
 - type: vless
   server: 96.62.214.20
@@ -149,7 +154,21 @@ proxies:
     enabled: true
     public_key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
     short_id: 4c9c63a5f4c30175
-  name: 🇯🇵JP_100|598KB/s|M003-260806 [7040dc80573b]
+  name: 🇯🇵JP_86|593KB/s|M003-260806 [7040dc80573b]
+  udp: true
+- type: vless
+  server: 103.137.215.121
+  port: 443
+  tls: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short_id: 9de0781494911ff3
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 163.8.44.8
@@ -161,7 +180,21 @@ proxies:
   network: tcp
   servername: xmfhlpy.com
   fingerprint: chrome
-  name: 🇯🇵JP_36|682KB/s|C001-260618 [4e50ac7d9ef3]
+  name: 🇯🇵JP_39|613KB/s|C001-260618 [4e50ac7d9ef3]
+  udp: true
+- type: vless
+  server: 103.137.215.121
+  port: 443
+  tls: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short_id: 9de0781494911ff3
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 82.47.148.24
@@ -172,7 +205,7 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇯🇵 @HamyarVpnProxy
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 82.47.148.35
@@ -183,7 +216,7 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇯🇵 @HamyarVpnProxy
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 82.47.148.17
@@ -194,32 +227,7 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇯🇵 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇯🇵 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 103.137.215.121
-  port: 443
-  tls: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short_id: 9de0781494911ff3
-  name: 🇯🇵JP_67|596KB/s|A004-260618 [cb6b99a08dbe]
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 163.8.44.17
@@ -230,7 +238,7 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇯🇵 @HamyarVpnProxy
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 82.47.148.26
@@ -241,10 +249,10 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇯🇵 @HamyarVpnProxy
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
-  server: 163.8.44.8
+  server: 82.47.148.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -252,7 +260,7 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇯🇵JP_23|708KB/s|A001-260618 [53e3ea4391a0]
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 82.47.148.33
@@ -263,7 +271,18 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇯🇵JP_45|638KB/s|R001-260618 [522a202a9977]
+  name: 🇯🇵JP_46|683KB/s|R001-260618 [522a202a9977]
+  udp: true
+- type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇯🇵JP_27|719KB/s|A001-260618 [53e3ea4391a0]
   udp: true
 - type: vmess
   server: 126.25.69.241
@@ -275,7 +294,7 @@ proxies:
   network: ws
   ws_path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
   ws_host: www.bing.com
-  name: 🇯🇵JP_79|616KB/s|M003-260806 [5a96266689e5]
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 82.47.148.6
@@ -286,28 +305,7 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇯🇵JP_49|593KB/s|A004-260618 [0f003e4a1261]
-  udp: true
-- type: vless
-  server: 116.206.93.33
-  port: 443
-  tls: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-  fingerprint: safari
-  reality:
-    enabled: true
-    public_key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short_id: 9b395e284c122848
-  name: 🇯🇵JP_41|519KB/s|A004-260618 [cd167db5591c]
-  udp: true
-- type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  name: 🇯🇵JP_77|777KB/s|A004-260618 [d995dfcf19b7]
+  name: 🇯🇵JP_52|596KB/s|A004-260618 [0f003e4a1261]
   udp: true
 - type: vless
   server: 45.76.100.165
@@ -325,19 +323,17 @@ proxies:
   ws_host: itunes.apple.com
   name: 🇯🇵 日本 04 @
   udp: true
-- type: vless
-  server: 82.47.148.34
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇯🇵 @HamyarVpnProxy
+- type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws_path: /cctv13.m3u8
+  ws_host: 168.138.43.75
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vless
   server: 82.47.148.25
@@ -346,26 +342,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   servername: cloudflare.com
-  fingerprint: chrome
+  fingerprint: firefox
   reality:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇯🇵JP_39|627KB/s|A004-260618 [0c4ba70a745b]
-  udp: true
-- type: vless
-  server: 82.47.148.7
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇯🇵 @HamyarVpnProxy
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vless
   server: 82.47.148.16
@@ -379,7 +361,7 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇯🇵 @HamyarVpnProxy
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vmess
   server: 168.138.43.75
@@ -391,14 +373,7 @@ proxies:
   network: ws
   ws_path: /cctv13.m3u8
   ws_host: ''
-  name: 🇯🇵 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: 8.211.131.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  name: 🇯🇵JP_91|779KB/s|B004-260618 [76a2ce1cc83f]
+  name: '@HamyarVpnProxy'
   udp: true
 - type: ss
   server: 8.216.1.127
@@ -406,25 +381,6 @@ proxies:
   cipher: aes-256-gcm
   password: '123456'
   name: 🇯🇵JP_113|748KB/s|B006-260618 [d1ceb37d353f]
-  udp: true
-- type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws_path: /cctv13.m3u8
-  ws_host: jp01.a0a.xyz
-  name: 🇯🇵 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  name: 🇯🇵JP_102|766KB/s|B006-260618 [2be711853980]
   udp: true
 - type: ss
   server: 8.216.15.55
@@ -434,18 +390,11 @@ proxies:
   name: 🇯🇵JP_91|688KB/s|M003-260806 [aaadcd789c2d]
   udp: true
 - type: ss
-  server: 8.211.174.191
+  server: 8.216.17.52
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: 🇯🇵JP_85|723KB/s|M003-260806 [a4b76d426f89]
-  udp: true
-- type: ss
-  server: 8.216.9.42
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
   udp: true
 - type: ss
   server: 8.209.236.164
@@ -455,32 +404,32 @@ proxies:
   name: 🇯🇵JP_115|751KB/s|M003-260806 [c23ecac143a0]
   udp: true
 - type: ss
-  server: 47.91.15.175
+  server: 8.211.174.191
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: 🇯🇵JP日本丨yoyapai.com
+  name: 🇯🇵JP_85|723KB/s|M003-260806 [a4b76d426f89]
   udp: true
 - type: ss
-  server: 8.216.4.158
+  server: 8.216.15.30
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: 🇯🇵JP_106|754KB/s|M003-260806 [9680baece76a]
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
   udp: true
 - type: ss
-  server: 8.209.221.90
+  server: 8.216.14.14
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: 🇯🇵JP_86|777KB/s|A001-260618 [9da92fa39d0f]
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
   udp: true
 - type: ss
-  server: 8.216.18.167
+  server: 8.216.6.19
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
   udp: true
 - type: vmess
   server: 172.111.146.64
@@ -492,63 +441,42 @@ proxies:
   network: ws
   ws_path: /vmess/
   ws_host: ''
-  name: 🇯🇵JP-172.111.146.64-5414
+  name: '@HamyarVpnProxy'
   udp: true
 - type: ss
-  server: 8.216.6.223
+  server: 47.74.18.249
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
   udp: true
 - type: ss
-  server: 8.216.14.94
+  server: 8.216.9.217
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  name: '🏳[www.v2nodes.com] ss- #12'
   udp: true
 - type: ss
-  server: 47.74.17.125
+  server: 8.216.18.170
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  name: '🏳[www.v2nodes.com] ss- #11'
   udp: true
 - type: ss
-  server: 8.216.16.102
+  server: 8.216.18.189
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
   udp: true
 - type: ss
-  server: 8.211.174.60
+  server: 8.216.9.151
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
-  udp: true
-- type: vless
-  server: 132.145.119.56
-  port: 21467
-  tls: false
-  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-  network: ws
-  ws_path: /
-  ws_host: ''
-  name: 🇯🇵JP_104|589KB/s|K001-260618 [9f5c8513653a]
-  udp: true
-- type: vless
-  server: 132.145.119.56
-  port: 21467
-  tls: false
-  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-  network: ws
-  servername: 132.145.119.56
-  ws_path: /
-  ws_host: 132.145.119.56
-  name: 🇯🇵JP_107|644KB/s|M003-260806 [9d91b66d62c4]
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
   udp: true
 - type: vmess
   server: 172.111.146.64
@@ -560,32 +488,14 @@ proxies:
   network: ws
   ws_path: /vmess/
   ws_host: 172.111.146.64
-  name: 🇯🇵 @HamyarVpnProxy
+  name: '@HamyarVpnProxy'
   udp: true
 - type: ss
-  server: 47.91.31.150
+  server: 8.216.4.158
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: 🇯🇵JP_105|744KB/s|M003-260806 [9364c7d26694]
-  udp: true
-- type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇯🇵JP_53|681KB/s|A004-260618 [6c7f5430794f]
-  udp: true
-- type: ss
-  server: 8.211.130.59
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  name: 🇯🇵JP_106|754KB/s|M003-260806 [9680baece76a]
   udp: true
 - type: vless
   server: node2.565651.xyz
@@ -601,469 +511,60 @@ proxies:
     short_id: e295fe30ac8e9c41
   name: 🇯🇵JP_102|647KB/s|A004-260618 [b028633a5c0c]
   udp: true
-- type: vmess
-  server: 173.232.182.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇺🇸US_967|1.6MB/s|A004-260618 [c570e8d4a3c7]
-  udp: true
-- type: ss
-  server: 79.110.54.186
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_710|2.6MB/s|A004-260618 [dd5e7b7ea549]
-  udp: true
-- type: ss
-  server: 216.106.178.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1866|1.3MB/s|A004-260618 [c04eb4f7432c]
-  udp: true
-- type: ss
-  server: 162.251.60.31
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_500|1.1MB/s|A004-260618 [0a29266e9e16]
-  udp: true
-- type: ss
-  server: 67.220.95.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2264|1.1MB/s|M003-260806 [e88e06b1dde5]
-  udp: true
 - type: vless
-  server: 92.113.194.16
-  port: 52014
+  server: fuji.etherhub.cc
+  port: 443
   tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
   flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1715|1.6MB/s|A004-260618 [30716b266780]
-  udp: true
-- type: ss
-  server: 38.91.107.57
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_219|1.2MB/s|M003-260806 [bc5e4e312a5d]
-  udp: true
-- type: vmess
-  server: 45.43.192.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇺🇸US_1563|3.1MB/s|M003-260806 [eed85d587183]
-  udp: true
-- type: ss
-  server: 167.17.69.247
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_955|1.1MB/s|A004-260618 [755f7af9f408]
-  udp: true
-- type: ss
-  server: 167.88.61.44
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_1341|1.1MB/s|A004-260618 [4900d424aeb8]
-  udp: true
-- type: ss
-  server: 38.91.101.118
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US_2541|1.1MB/s|M003-260806 [d0a713863820]
-  udp: true
-- type: vless
-  server: 172.111.38.93
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_2072|615KB/s|A004-260618 [08c7e20ec56d]
-  udp: true
-- type: ss
-  server: 43.173.115.131
-  port: 36666
-  cipher: chacha20-ietf-poly1305
-  password: I1NdqCK5wP7UC4Md4aRp
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 45.86.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇺🇸US_1216|1.0MB/s|A001-260618 [785e5b1ad58f]
-  udp: true
-- type: vmess
-  server: 162.251.62.31
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇺🇸US_211|1.0MB/s|A004-260618 [168358d04c6e]
-  udp: true
-- type: vmess
-  server: 216.106.178.242
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  fingerprint: firefox
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 142.202.49.106
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  fingerprint: chrome
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 34.31.250.243
-  port: 49202
-  tls: true
-  uuid: 65cce62b-c419-4c6b-9471-7f909217ac49
-  flow: xtls-rprx-vision
-  servername: apple.com
+  network: raw
+  servername: fuji.etherhub.cc
   fingerprint: firefox
   reality:
     enabled: true
-    public_key: 2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI
-    short_id: 404101ae
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 162.211.120.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 185.242.5.218
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  fingerprint: chrome
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 139.64.165.128
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇺🇸US_1375|1.5MB/s|C001-260618 [4a05c50fd003]
-  udp: true
-- type: vmess
-  server: 178.93.212.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: raw
-  servername: xmfhlpy.com
-  name: 🇨🇦CA_54|1.0MB/s|A004-260618 [5e29352f3ec1]
-  udp: true
-- type: vmess
-  server: 23.175.144.181
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇺🇸US_2226|657KB/s|M003-260806 [900b279e4cbf]
+    public_key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short_id: bd6f67b6b2152b45
+  name: 🇯🇵JP_109|560KB/s|B006-260618 [f464dfd2cc8f]
   udp: true
 - type: vless
-  server: 38.125.120.177
+  server: 31.76.91.98
   port: 443
   tls: true
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
   flow: xtls-rprx-vision
-  network: raw
-  servername: www.apple.com
-  fingerprint: safari
+  servername: fuji.etherhub.cc
+  fingerprint: chrome
   reality:
     enabled: true
-    public_key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short_id: 472c65f5eb2cec18
-  name: 🇺🇸US_2567|869KB/s|M003-260806 [f3920bab8eaa]
-  udp: true
-- type: vmess
-  server: 40.27.216.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇺🇸US_1389|1.1MB/s|M003-260806 [fd437d132901]
+    public_key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short_id: bd6f67b6b2152b45
+  name: 🇯🇵JP_108|586KB/s|B006-260618 [2393e2e91776]
   udp: true
 - type: ss
-  server: 158.173.134.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_242|552KB/s|M003-260806 [8a8210016500]
-  udp: true
-- type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇩🇪DE_1|567KB/s|B007-260618 [de15cc98d4d2]
-  udp: true
-- type: vmess
-  server: ghus23.westmgreen.com
-  port: 443
-  uuid: d74230f2-d6d0-40d2-9dbc-347dea437f24
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  servername: ghus23.westmgreen.com
-  ws_path: /wes
-  ws_host: ghus23.westmgreen.com
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: 82.153.62.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB-82.153.62.117-5194
-  udp: true
-- type: ss
-  server: 38.114.120.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧GB_22|603KB/s|M003-260806 [5ee8a781af8d]
-  udp: true
-- type: ss
-  server: 3.250.213.168
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: MlE86OLP6FMhrrFirsQuUhDUc1Zyad21/GL4qEFOpg4=
-  name: 🇮🇪 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: leviko-nl6223.shopingggg.ir
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  name: 🇳🇱NL_139|549KB/s|B007-260618 [e65dd2bf81b7]
-  udp: true
-- type: ss
-  server: 23.162.152.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  udp: true
-- type: ss
-  server: 8.216.10.204
+  server: 8.216.16.102
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  name: 🇯🇵JP_97|667KB/s|M003-260806 [e8322aaaa532]
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
   udp: true
 - type: ss
-  server: 82.38.31.191
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  name: 🇬🇧GB-82.38.31.191-0265
-  udp: true
-- type: ss
-  server: 35.180.121.191
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  name: 🇫🇷 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: 93.177.115.72
-  port: 19999
+  server: 47.91.31.150
+  port: 5555
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1626...
-  udp: true
-- type: vless
-  server: 87.82.61.106
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇬🇧GB_68|528KB/s|A004-260618 [061d49074525]
-  udp: true
-- type: vless
-  server: 217.217.212.61
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇳🇱NL_121|534KB/s|B007-260618 [ee35c703f2d5]
-  udp: true
-- type: vless
-  server: 104.224.47.223
-  port: 443
-  tls: true
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
-  flow: xtls-rprx-vision
-  servername: mother-earth.fyi
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  name: 🇩🇪 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 64.204.147.43
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇩🇪DE_143|524KB/s|B006-260618 [db74d2167f26]
-  udp: true
-- type: vless
-  server: 46.105.222.157
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇫🇷FR_191|512KB/s|M003-260806 [0317ac933431]
-  udp: true
-- type: vless
-  server: 38.114.120.13
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇬🇧GB_104|548KB/s|M003-260806 [47e6811f6ac1]
-  udp: true
-- type: vless
-  server: 142.202.51.120
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇬🇧GB_188|541KB/s|M003-260806 [459e1bbfa35f]
+  password: '123456'
+  name: 🇯🇵JP_105|744KB/s|M003-260806 [9364c7d26694]
   udp: true
 - type: vmess
-  server: 151.242.31.179
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 172.111.146.64
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
   alterId: 0
   cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇩🇪DE_183|512KB/s|M003-260806 [a516a2da993f]
-  udp: true
-- type: vmess
-  server: 87.83.1.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇬🇧 @HamyarVpnProxy
+  tls: false
+  network: ws
+  ws_path: /vmess/
+  ws_host: zoom.us
+  name: '@HamyarVpnProxy'
   udp: true
 - type: vless
   server: 8.211.150.75
@@ -1080,99 +581,6 @@ proxies:
   name: 🇯🇵JP_116|584KB/s|M003-260806 [926cc68ee69e]
   udp: true
 - type: vless
-  server: 38.109.228.37
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇫🇷FR_190|513KB/s|M003-260806 [6ac117814cee]
-  udp: true
-- type: vmess
-  server: 64.204.147.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇩🇪DE_155|512KB/s|B004-260618 [aa61d5c1235f]
-  udp: true
-- type: vmess
-  server: 95.177.109.37
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇩🇪 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 185.121.179.122
-  port: 443
-  tls: true
-  uuid: 63c5f8b3-3d3d-46a9-ae1f-58635cdaf891
-  flow: xtls-rprx-vision
-  servername: de.stream-node6.com
-  fingerprint: safari
-  reality:
-    enabled: true
-    public_key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
-    short_id: 98753667b2406829
-  name: 🇳🇱 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 178.208.186.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇩🇪 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 82.153.62.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇬🇧 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 188.40.20.154
-  port: 443
-  uuid: e265efc4-9000-4167-9641-151bf3876f2d
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  name: 🇩🇪 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 172.99.189.21
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇫🇷 @HamyarVpnProxy
-  udp: true
-- type: vless
   server: 129.225.187.42
   port: 20000
   tls: true
@@ -1185,334 +593,31 @@ proxies:
     short_id: 37a9409c
   name: 🇯🇵JP_98|725KB/s|M003-260806 [762567b6ddfc]
   udp: true
-- type: vless
-  server: 91.98.98.152
-  port: 443
-  tls: true
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  flow: xtls-rprx-vision
-  servername: www.asus.com
-  fingerprint: firefox
-  reality:
-    enabled: true
-    public_key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short_id: 158e0d07275f5969
-  name: 🇩🇪 @HamyarVpnProxy
-  udp: true
 - type: ss
-  server: 89.40.166.9
-  port: 19999
+  server: 8.216.7.10
+  port: 6666
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇷 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: leviko-de2826.shopingggg.ir
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇩🇪 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 167.17.64.104
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇫🇷FR_188|529KB/s|M003-260806 [9bbf1f115f01]
-  udp: true
-- type: vless
-  server: 81.90.17.116
-  port: 777
-  tls: true
-  uuid: 3716f057-f2d3-4924-8998-7a5729af7304
-  network: grpc
-  servername: it.nvidia.com
-  fingerprint: firefox
-  reality:
-    enabled: true
-    public_key: gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU
-    short_id: 8a0cce76
-  grpc_service_name: ''
-  name: 🇵🇱 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 38.109.228.67
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇫🇷FR_181|520KB/s|M003-260806 [18903f38f320]
-  udp: true
-- type: vmess
-  server: 167.17.64.32
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇫🇷FR_176|524KB/s|B006-260618 [ecf172e8e83c]
-  udp: true
-- type: vmess
-  server: 202.50.253.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇮🇹IT意大利
+  password: '123456'
+  name: '🏳[www.v2nodes.com] ss- #13'
   udp: true
 - type: ss
-  server: 158.173.142.209
-  port: 19999
+  server: 8.209.221.183
+  port: 5555
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬SG-158.173.142.209-0300
-  udp: true
-- type: ss
-  server: 34.245.63.105
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: pdcY5xUeRbF7hKHtjqZFLrSrT6gNauY3th5y2xL2jIo=
-  name: 🇩🇪DE_165|527KB/s|B007-260618 [2766bebda205]
-  udp: true
-- type: vless
-  server: 15.224.250.59
-  port: 443
-  tls: true
-  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
-  network: ws
-  servername: aws96-2b5b.ir-learn.com
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
-  ws_host: ''
-  name: 🇫🇷 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 178.208.179.7
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇩🇪DE_181|521KB/s|M003-260806 [4cef5f934984]
-  udp: true
-- type: vless
-  server: 154.47.19.26
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇦🇹 奥地利 | AUT
-  udp: true
-- type: vless
-  server: 151.243.137.69
-  port: 443
-  tls: true
-  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
-  flow: xtls-rprx-vision
-  servername: www.ubuntu.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
-    short_id: 6e2db02bd362b772
-  name: BR - zhuhai.uk 01
+  password: '123456'
+  name: 🇯🇵JP_114|620KB/s|M003-260806 [32b051544d3c]
   udp: true
 - type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 8.211.163.140
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
   alterId: 0
   cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇹🇷 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 81.163.22.114
-  port: 443
-  tls: true
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-  fingerprint: chrome
-  name: 🇷🇺 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: 18.202.223.48
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: P+NsViMCPtvXlZgXI5SSlGpre7K7BucY8+/ux0+Jebc=
-  name: 🇩🇪DE_156|519KB/s|M003-260806 [1a8f71f2b8d4]
-  udp: true
-- type: vless
-  server: 31.76.104.19
-  port: 2083
-  tls: true
-  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  tls: false
   network: ws
-  servername: onecloudstream.com
-  fingerprint: firefox
-  ws_path: /vless-ws
-  ws_host: ''
-  name: LV - zhuhai.uk 01
-  udp: true
-- type: vless
-  server: 13.33.53.42
-  port: 443
-  tls: true
-  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
-  network: ws
-  servername: wet.edgesim.site
-  alpn:
-  - http/1.1
-  fingerprint: android
-  ws_path: /
-  ws_host: wet.edgesim.site
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 147.136.86.16
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇳🇵 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 109.66.98.207
-  port: 443
-  tls: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  network: grpc
-  servername: dc56f0g.pl6.hopnode.icu
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short_id: 943707aa6d8f9300
-  grpc_service_name: f285e2f0f29d
-  name: 🇵🇱 Poland, Warsaw (Śródmieście) | [BL]
-  udp: true
-- type: ss
-  server: 91.201.65.122
-  port: 9074
-  cipher: aes-256-cfb
-  password: p5wSkb2uM3pKSS3j
-  name: 🇮🇹IT-91.201.65.122-5270
-  udp: true
-- type: vless
-  server: 172.99.190.221
-  port: 52014
-  tls: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  fingerprint: random
-  reality:
-    enabled: true
-    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short_id: d4b7e8c1a9f2b3e5
-  name: 🇬🇧GB_141|546KB/s|M003-260806 [2ee6e81c26a3]
-  udp: true
-- type: vless
-  server: 45.90.59.15
-  port: 443
-  tls: true
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  fingerprint: firefox
-  reality:
-    enabled: true
-    public_key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short_id: 19253fae84102271
-  name: 🇨🇭 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: pnldir.connectads.ir
-  port: 2054
-  tls: true
-  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
-  servername: www.microsoft.com
-  fingerprint: chrome
-  reality:
-    enabled: true
-    public_key: urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE
-    short_id: c3d4e5f6
-  name: 🇩🇪 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: 167.17.64.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷FR_104|573KB/s|M003-260806 [f03c20b1d1a2]
-  udp: true
-- type: vless
-  server: 13.33.53.42
-  port: 443
-  tls: true
-  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
-  network: ws
-  servername: wet.edgesim.site
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /
-  ws_host: wet.edgesim.site
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 63.33.112.153
-  port: 443
-  tls: true
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
-  network: ws
-  servername: aws95-03d6.ir-learn.com
-  ws_path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-  ws_host: ''
-  name: 🇮🇪 @HamyarVpnProxy
+  ws_path: /spn.html
+  ws_host: realname.chinatelecomhk.com
+  name: 🇯🇵JP-8.211.163.140-0852
   udp: true
 - type: vless
   server: japan.447503467.xyz
@@ -1527,169 +632,19 @@ proxies:
     short_id: 37a9409c
   name: 🇯🇵JP_99|736KB/s|M003-260806 [0c2c8a9ce357]
   udp: true
-- type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws_path: /
-  ws_host: ''
-  name: 🇨🇳 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: 98.98.207.163
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  name: 🇬🇧GB_5|534KB/s|A004-260618 [c830df5d1fc6]
-  udp: true
-- type: ss
-  server: news.bushyjenz.cyou
-  port: 42878
-  cipher: chacha20-ietf-poly1305
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
 - type: vless
-  server: 31.56.214.236
+  server: fuji.etherhub.cc
   port: 443
   tls: true
-  uuid: 0139a115-6885-4a78-85f4-cca41306b416
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
   flow: xtls-rprx-vision
-  servername: de.autoparts244.net
+  servername: fuji.etherhub.cc
   fingerprint: firefox
   reality:
     enabled: true
-    public_key: TDYUzMjtAUkbHkTYQr2hBZ9CBrf2hRhRmkC1mDNlWQg
-    short_id: e6ca1c6d68a99ce6
-  name: 🇩🇪 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws_path: /
-  ws_host: ''
-  name: 🇨🇳 @HamyarVpnProxy
-  udp: true
-- type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws_path: /
-  ws_host: ''
-  name: 🇨🇳 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 13.33.53.41
-  port: 443
-  tls: true
-  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
-  network: ws
-  servername: wet.edgesim.site
-  fingerprint: chrome
-  ws_path: ''
-  ws_host: wet.edgesim.site
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 172.67.156.147
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  fingerprint: firefox
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws_path: /
-  ws_host: 156.245.232.239
-  name: 🇭🇰 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 13.33.53.41
-  port: 443
-  tls: true
-  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
-  network: ws
-  servername: wet.edgesim.site
-  fingerprint: ios
-  ws_path: ''
-  ws_host: wet.edgesim.site
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 198.35.47.129
-  port: 443
-  tls: true
-  uuid: f65b5a08-089d-4b82-b8c1-bb7e613d13ee
-  network: ws
-  servername: us.koude.win
-  fingerprint: chrome
-  ws_path: /warp
-  ws_host: us.koude.win
-  name: 🇺🇸US_3266|518KB/s|M003-260806 [bed3818a7ed6]
-  udp: true
-- type: vless
-  server: 188.114.98.0
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇨🇦 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 13.33.53.41
-  port: 443
-  tls: true
-  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
-  network: ws
-  servername: wet.edgesim.site
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /
-  ws_host: wet.edgesim.site
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 188.114.98.0
-  port: 443
-  tls: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  network: ws
-  servername: abibas.nl.eu.org
-  fingerprint: chrome
-  ws_path: /l33tLhx0SFASG4l9FERJ1g
-  ws_host: abibas.nl.eu.org
-  name: 🇱🇺 Luxembourg, Bissen | [BL]
+    public_key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short_id: bd6f67b6b2152b45
+  name: 🇯🇵JP_110|562KB/s|B006-260618 [cddfdf4e1444]
   udp: true
 - type: vless
   server: node2.565651.xyz
@@ -1703,144 +658,24 @@ proxies:
     enabled: true
     public_key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
     short_id: 814461672b42cf54
-  name: 🇯🇵JP_118|585KB/s|M003-260806 [714f41783dc5]
-  udp: true
-- type: vless
-  server: 188.114.98.0
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  alpn:
-  - http/1.1
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  name: '@HamyarVpnProxy'
   udp: true
 - type: ss
-  server: 8.211.23.169
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  name: 🇩🇪 @HamyarVpnProxy
+  server: 8.211.154.126
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  name: 🇯🇵JP_96|712KB/s|M003-260806 [0948196da2d1]
+  udp: true
+- type: ss
+  server: 50.3.39.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2371|2.2MB/s|M003-260806 [8a673fcc7851]
   udp: true
 - type: vless
-  server: 104.21.6.186
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  fingerprint: firefox
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vmess
-  server: 104.24.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /ws
-  ws_host: ''
-  name: 🇺🇸 @HamyarVpnProxy
-  udp: true
-- type: vless
-  server: 104.21.6.186
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  fingerprint: edge
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 172.67.217.240
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  ws_path: tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 188.114.97.6
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 104.21.33.59
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  fingerprint: android
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 188.114.97.3
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  alpn:
-  - http/1.1
-  fingerprint: chrome
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 195.200.28.174
-  port: 443
-  tls: true
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  network: ws
-  servername: shazam.wbciran.com
-  fingerprint: chrome
-  ws_path: /u7HtaBd
-  ws_host: shazam.wbciran.com
-  name: 🇺🇸 United States, Kingsgate | [BL]
-  udp: true
-- type: vless
-  server: 104.21.6.186
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  ws_path: tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 173.232.182.25
+  server: 176.126.194.7
   port: 52014
   tls: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -1851,7 +686,1113 @@ proxies:
     enabled: true
     public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short_id: d4b7e8c1a9f2b3e5
-  name: 🇺🇸US_1587|585KB/s|M003-260806 [29365dfac416]
+  name: 🇺🇸US_1721|4.2MB/s|A001-260618 [ad80c71f5975]
+  udp: true
+- type: vless
+  server: 45.43.206.88
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1613|9.9MB/s|A004-260618 [c8b2c06e8bc1]
+  udp: true
+- type: vless
+  server: 45.43.206.133
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1693|5.7MB/s|F003-260618 [cc083c81ad03]
+  udp: true
+- type: vmess
+  server: 45.43.206.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: raw
+  servername: xmfhlpy.com
+  name: 🇺🇸US_1278|5.3MB/s|A004-260618 [fda8a95b1ff5]
+  udp: true
+- type: vmess
+  server: 45.43.206.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_2216|4.7MB/s|A004-260618 [c70605c1f24f]
+  udp: true
+- type: ss
+  server: 169.197.142.136
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1933|1.5MB/s|M003-260806 [96ed5e8af48f]
+  udp: true
+- type: ss
+  server: 173.232.182.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1750|1.8MB/s|M003-260806 [1b5e382ae7c1]
+  udp: true
+- type: vless
+  server: 176.126.194.25
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_519|3.7MB/s|A004-260618 [a3a967b2f7dc]
+  udp: true
+- type: ss
+  server: 173.232.182.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1626|2.0MB/s|A004-260618 [568c11cf5995]
+  udp: true
+- type: ss
+  server: 38.68.134.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_329|1.4MB/s|A004-260618 [b6c7b8572fbe]
+  udp: true
+- type: ss
+  server: 38.68.134.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_422|1.5MB/s|F003-260618 [ce642d8a8740]
+  udp: true
+- type: vless
+  server: 185.116.173.7
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  network: raw
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_2491|3.1MB/s|A004-260618 [9e4ff5646c2d]
+  udp: true
+- type: vmess
+  server: 23.157.40.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_2188|2.4MB/s|A004-260618 [2b7ba73ab318]
+  udp: true
+- type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: raw
+  name: 🇺🇸US_6|2.5MB/s|A004-260618 [2e9c84346ca1]
+  udp: true
+- type: vless
+  server: 176.116.34.7
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  network: raw
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1972|3.5MB/s|A004-260618 [140eb5da59ea]
+  udp: true
+- type: ss
+  server: 95.173.217.113
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2000|554KB/s|A004-260618 [8d85d61a1769]
+  udp: true
+- type: vless
+  server: 169.197.142.218
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_2549|2.4MB/s|A004-260618 [d4125b63dbf2]
+  udp: true
+- type: vmess
+  server: 173.232.182.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: raw
+  servername: xmfhlpy.com
+  name: 🇺🇸US_371|1.8MB/s|A004-260618 [f849130dd471]
+  udp: true
+- type: vmess
+  server: 173.232.182.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_291|1.7MB/s|A004-260618 [194854ea10be]
+  udp: true
+- type: ss
+  server: 172.111.36.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1934|1.4MB/s|M003-260806 [9d5de5003d88]
+  udp: true
+- type: vmess
+  server: 45.86.50.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_970|1.8MB/s|A004-260618 [c08615800e4d]
+  udp: true
+- type: ss
+  server: 38.128.66.160
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1376|1.4MB/s|A001-260618 [8be293c66fbd]
+  udp: true
+- type: ss
+  server: 67.220.95.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1886|1022KB/s|A004-260618 [8aa70b02a772]
+  udp: true
+- type: ss
+  server: 38.107.226.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1403|883KB/s|A004-260618 [77790fb4ec38]
+  udp: true
+- type: vmess
+  server: 173.249.164.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_1291|1.4MB/s|C001-260618 [87bc6cce25a6]
+  udp: true
+- type: vmess
+  server: 15.204.106.176
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_2218|1.3MB/s|A004-260618 [b60c05567fa4]
+  udp: true
+- type: ss
+  server: 139.64.165.116
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_748|1.6MB/s|F003-260618 [b3cf0bc40edf]
+  udp: true
+- type: ss
+  server: 38.86.135.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2362|1.1MB/s|M003-260806 [d05c0404e16e]
+  udp: true
+- type: ss
+  server: 169.197.140.156
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_795|1.1MB/s|A004-260618 [8f7fa25daf2a]
+  udp: true
+- type: ss
+  server: 139.64.164.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_746|1.6MB/s|F003-260618 [78827df4c59b]
+  udp: true
+- type: ss
+  server: 142.202.48.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1966|1.1MB/s|F003-260618 [115ad4f957aa]
+  udp: true
+- type: ss
+  server: 216.106.183.40
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2416|805KB/s|M003-260806 [f3732a82b210]
+  udp: true
+- type: ss
+  server: 169.197.141.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_594|1.2MB/s|A004-260618 [26bb9d069e16]
+  udp: true
+- type: ss
+  server: 38.91.101.50
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1704|1.1MB/s|F003-260618 [5d8aa4ae34b7]
+  udp: true
+- type: vmess
+  server: 68.67.199.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_225|1.4MB/s|A004-260618 [4bf2e4f73303]
+  udp: true
+- type: ss
+  server: 142.202.48.52
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1134|1.2MB/s|M003-260806 [889cd88ed4f6]
+  udp: true
+- type: vmess
+  server: 68.67.199.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_317|1.3MB/s|A004-260618 [cb48726409c4]
+  udp: true
+- type: vless
+  server: 68.67.199.196
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_729|953KB/s|F003-260618 [2eba4e5f1e16]
+  udp: true
+- type: ss
+  server: 40.27.216.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US-40.27.216.81-0205
+  udp: true
+- type: vless
+  server: 67.220.95.152
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1881|846KB/s|M003-260806 [d870df48b6f3]
+  udp: true
+- type: vmess
+  server: 67.220.73.222
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_1115|1.3MB/s|A004-260618 [d0ffd1c31bbf]
+  udp: true
+- type: ss
+  server: 109.104.152.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1801|1.3MB/s|A004-260618 [f6e6f3868a23]
+  udp: true
+- type: vmess
+  server: 38.64.138.173
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_1402|1002KB/s|A004-260618 [84cbbfbf245a]
+  udp: true
+- type: vmess
+  server: 68.67.199.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_1103|1.3MB/s|M003-260806 [8d33f32a8f9e]
+  udp: true
+- type: vmess
+  server: 38.91.107.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_130|987KB/s|A004-260618 [2aaffd4ca0f4]
+  udp: true
+- type: vmess
+  server: 38.86.135.127
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: ss
+  server: 138.199.43.159
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  name: 🇺🇸US_48|1.5MB/s|M003-260806 [a0f94e3492da]
+  udp: true
+- type: ss
+  server: 51.222.200.165
+  port: 5000
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vless
+  server: 173.232.186.16
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_714|1001KB/s|F003-260618 [7db55f3fdb4d]
+  udp: true
+- type: vmess
+  server: 40.27.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_524|1.2MB/s|A004-260618 [066345b27643]
+  udp: true
+- type: vmess
+  server: 38.91.106.159
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: raw
+  servername: xmfhlpy.com
+  name: 🇺🇸US_139|1.0MB/s|A004-260618 [5448a54b2443]
+  udp: true
+- type: vless
+  server: 15.204.73.189
+  port: 45515
+  tls: true
+  uuid: b324698f-66e4-42c3-b12a-75a99b2f6bf8
+  servername: google.com
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: A60WwZs4kcJZyW97qN8XzIumxIqKo18yR33X8DBT_UU
+    short_id: b8
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vless
+  server: 178.93.212.124
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇨🇦CA_229|1.1MB/s|A004-260618 [2140672048ec]
+  udp: true
+- type: vmess
+  server: 176.116.32.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vmess
+  server: 169.197.141.137
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_772|966KB/s|P002-260618 [8d096cf15424]
+  udp: true
+- type: vmess
+  server: 87.249.134.168
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_2023|984KB/s|A001-260618 [870dbde448e3]
+  udp: true
+- type: vmess
+  server: 178.93.212.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇨🇦CA_197|1.0MB/s|B007-260618 [92017a90aad1]
+  udp: true
+- type: vmess
+  server: 40.27.216.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇺🇸US_1467|831KB/s|M003-260806 [0ab54eb2f07d]
+  udp: true
+- type: vless
+  server: 207.210.125.16
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_572|903KB/s|A004-260618 [e620219341c4]
+  udp: true
+- type: vless
+  server: aws25-1c33.ir-learn.com
+  port: 443
+  tls: true
+  uuid: a3a26b69-84b3-4355-af99-64962794f5e3
+  network: ws
+  servername: aws25-1c33.ir-learn.com
+  alpn:
+  - http/1.1
+  fingerprint: chrome
+  ws_path: /Cpanel/Api/Logs/key=k8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s
+  ws_host: ''
+  name: 🇺🇸US_1884|828KB/s|M003-260806 [bac401cf7453]
+  udp: true
+- type: ss
+  server: 64.176.58.253
+  port: 8444
+  cipher: 2022-blake3-aes-128-gcm
+  password: VIJ+wuvgdM65pBsmgo4DzA==
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: ss
+  server: 38.91.101.217
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_2369|1.1MB/s|M003-260806 [9d0f576c6c36]
+  udp: true
+- type: ss
+  server: 95.155.131.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇳🇱NL_46|577KB/s|M003-260806 [bdeca705c422]
+  udp: true
+- type: ss
+  server: 89.222.112.196
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇳🇱NL_48|577KB/s|M003-260806 [ba55d051932a]
+  udp: true
+- type: ss
+  server: 95.155.131.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇳🇱NL_32|588KB/s|B007-260618 [4a921f32b3b9]
+  udp: true
+- type: ss
+  server: 57.129.130.176
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB_142|581KB/s|M003-260806 [95a7f2d54c28]
+  udp: true
+- type: ss
+  server: 38.114.120.35
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB_167|611KB/s|M003-260806 [eb0ccae3b1e0]
+  udp: true
+- type: ss
+  server: 38.114.120.8
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB_168|609KB/s|M003-260806 [8f17cc2c6fc4]
+  udp: true
+- type: ss
+  server: 178.92.58.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷FR_21|598KB/s|M003-260806 [5cacb73ff939]
+  udp: true
+- type: ss
+  server: 172.99.190.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB_99|599KB/s|M003-260806 [fff3a26fb1e5]
+  udp: true
+- type: ss
+  server: 38.114.120.191
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  udp: true
+- type: ss
+  server: 82.23.165.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇳🇱NL_47|569KB/s|M003-260806 [372bd5f94099]
+  udp: true
+- type: ss
+  server: 108.129.248.177
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk=
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: ss
+  server: 64.204.147.234
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇩🇪DE-64.204.147.234-0240
+  udp: true
+- type: ss
+  server: 95.155.131.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇳🇱NL_105|568KB/s|A004-260618 [17b5cc39dac2]
+  udp: true
+- type: ss
+  server: 151.242.31.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇩🇪DE-151.242.31.81-5257
+  udp: true
+- type: ss
+  server: 95.177.109.34
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇩🇪DE_18|554KB/s|M003-260806 [e4fef842b84d]
+  udp: true
+- type: ss
+  server: 82.152.192.111
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇧🇪BE_11|584KB/s|F003-260618 [b79ed80bd951]
+  udp: true
+- type: ss
+  server: leviko-gb2214.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB_228|643KB/s|B007-260618 [be72c9e93b97]
+  udp: true
+- type: ss
+  server: 82.153.62.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧GB-82.153.62.9-5182
+  udp: true
+- type: ss
+  server: 38.109.228.37
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷FR_111|589KB/s|M003-260806 [35e88c53432f]
+  udp: true
+- type: ss
+  server: 158.173.140.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇩🇪DE_106|530KB/s|A001-260618 [5e5a5d056bdf]
+  udp: true
+- type: ss
+  server: 167.17.64.14
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷FR_72|576KB/s|M003-260806 [8d442c4cfdaa]
+  udp: true
+- type: ss
+  server: 172.99.189.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷FR_97|584KB/s|M003-260806 [b9010af4742a]
+  udp: true
+- type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🏳[www.v2nodes.com] ss- #7'
+  udp: true
+- type: ss
+  server: 172.99.189.26
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷FR_95|572KB/s|M003-260806 [f1970a77a64e]
+  udp: true
+- type: ss
+  server: 46.105.222.154
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷FR_37|596KB/s|M003-260806 [8af3b70a03e6]
+  udp: true
+- type: ss
+  server: 213.176.16.147
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: z1xieAHb0HjY7uTHo56Kia-QIFHHgsZy
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: ss
+  server: 38.109.228.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  udp: true
+- type: ss
+  server: 82.38.31.217
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: 🇬🇧GB-82.38.31.217-0267
+  udp: true
+- type: ss
+  server: 167.17.64.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷FR_6|571KB/s|A004-260618 [025da4eb8b6c]
+  udp: true
+- type: ss
+  server: 178.83.209.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇭CH_27|521KB/s|M003-260806 [a2003d1e92b5]
+  udp: true
+- type: ss
+  server: 178.83.209.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇭CH_19|524KB/s|B007-260618 [be9c67ab0cd8]
+  udp: true
+- type: ss
+  server: 202.50.253.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇹IT-202.50.253.74-0357
+  udp: true
+- type: ss
+  server: 45.159.13.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪SE_6|523KB/s|F003-260618 [ce6b0b3e680f]
+  udp: true
+- type: vless
+  server: node1.565651.xyz
+  port: 2053
+  tls: true
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short_id: 4cec9735d61bb53e
+  name: US美国(mibei77.com 米贝节点分享)
+  udp: true
+- type: vless
+  server: 163.172.214.188
+  port: 80
+  tls: false
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  network: ws
+  ws_path: /vless/
+  ws_host: sc-thenetherlands1.09vpn.com
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vless
+  server: 142.214.215.218
+  port: 8443
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: adfstat.yandex.ru
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇺🇸US_1378|598KB/s|M003-260806 [f8197646da6e]
+  udp: true
+- type: ss
+  server: 149.88.107.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  udp: true
+- type: ss
+  server: 38.128.66.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_654|862KB/s|A004-260618 [bc5ec86318ec]
+  udp: true
+- type: vmess
+  server: 172.99.190.201
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇬🇧GB_197|562KB/s|M003-260806 [5f7ef214a1c9]
+  udp: true
+- type: vmess
+  server: 172.99.190.252
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇬🇧GB_171|522KB/s|M003-260806 [d12889e45a06]
+  udp: true
+- type: vmess
+  server: 149.7.16.121
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇬🇧GB_100|529KB/s|M003-260806 [2d43294794e1]
+  udp: true
+- type: vless
+  server: 87.82.61.25
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇬🇧GB_148|529KB/s|M003-260806 [8a31eda1b95c]
+  udp: true
+- type: vmess
+  server: 82.23.165.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇳🇱NL_36|533KB/s|M003-260806 [a9eec3b97f24]
+  udp: true
+- type: vmess
+  server: 87.83.1.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇬🇧GB_13|522KB/s|K001-260618 [9cffcccf1220]
+  udp: true
+- type: vmess
+  server: leviko-gb3457.shopingggg.ir
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇬🇧GB_237|532KB/s|M003-260806 [97c4599a1c2d]
+  udp: true
+- type: vmess
+  server: 64.204.147.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: trojan
+  server: proxy.csctvawtfagent.com
+  port: 443
+  tls: true
+  password: SvCfTrojanbcdd0a945ddc
+  network: ws
+  servername: proxy.csctvawtfagent.com
+  fingerprint: android
+  ws_path: /trojan-cf
+  ws_host: proxy.csctvawtfagent.com
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vmess
+  server: 151.242.31.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: 🇩🇪DE_142|514KB/s|B006-260618 [b8ba2a8bedef]
+  udp: true
+- type: vless
+  server: 38.109.228.16
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇫🇷FR_119|518KB/s|M003-260806 [4faca75226a7]
+  udp: true
+- type: vless
+  server: 64.176.226.66
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: ss
+  server: 82.38.31.192
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: 🇬🇧GB-82.38.31.192-0261
+  udp: true
+- type: trojan
+  server: 45.135.228.80
+  port: 443
+  tls: true
+  password: UX82473651
+  servername: faithful-lemming.otter826.click
+  fingerprint: chrome
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vless
+  server: 217.12.194.217
+  port: 443
+  tls: true
+  uuid: b15a7cb2-c3eb-4334-8050-f08e7c5dc4a5
+  flow: xtls-rprx-vision
+  servername: www.ubuntu.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: vZO734nnntJznVMUaKMXOVWp5g7MMb2qAX0HSSYlZxg
+    short_id: f4f407b71158930d
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: trojan
+  server: proxy.csctvawtfagent.com
+  port: 443
+  tls: true
+  password: SvCfTrojanbcdd0a945ddc
+  network: ws
+  servername: proxy.csctvawtfagent.com
+  ws_path: /trojan-cf
+  ws_host: ''
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: ss
+  server: 98.98.142.161
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  name: 🇬🇧GB_78|545KB/s|A004-260618 [6c2ba1393aa7]
+  udp: true
+- type: trojan
+  server: 104.21.13.111
+  port: 443
+  tls: true
+  password: SvCfTrojanbcdd0a945ddc
+  network: ws
+  servername: proxy.csctvawtfagent.com
+  fingerprint: chrome
+  ws_path: /trojan-cf
+  ws_host: proxy.csctvawtfagent.com
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vless
+  server: 104.21.46.87
+  port: 443
+  tls: true
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  network: ws
+  servername: lunex.zonexbest.xyz
+  ws_path: /Lunex
+  ws_host: lunex.zonexbest.xyz
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL]
   udp: true
 - type: vless
   server: 188.114.97.6
@@ -1860,95 +1801,82 @@ proxies:
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   network: ws
   servername: site.check-looks.space
-  fingerprint: firefox
-  ws_path: ''
-  ws_host: site.check-looks.space
-  name: 🇨🇦 @HamyarVpnProxy
-  udp: true
-- type: ss
-  server: 8.211.154.126
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  name: 🇯🇵JP_96|712KB/s|M003-260806 [0948196da2d1]
-  udp: true
-- type: vless
-  server: 188.114.98.0
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  ws_path: tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 188.114.97.6
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  alpn:
-  - http/1.1
-  fingerprint: qq
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 188.114.98.0
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  fingerprint: chrome
-  ws_path: tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 172.67.217.240
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  fingerprint: ios
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 104.21.70.21
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  fingerprint: edge
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 13.33.53.47
-  port: 443
-  tls: true
-  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
-  network: ws
-  servername: wet.edgesim.site
-  alpn:
-  - http/1.1
-  fingerprint: firefox
   ws_path: /
-  ws_host: wet.edgesim.site
+  ws_host: site.check-looks.space
+  name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  udp: true
+- type: vless
+  server: 192.144.19.236
+  port: 2083
+  tls: true
+  uuid: telegram-chaNNEL-probabblynot
+  network: ws
+  servername: Ovhgermany.faZeleXtremEisreaL.coM
+  alpn:
+  - http/1.1
+  fingerprint: chrome
+  ws_path: /@probabblynot
+  ws_host: ovhgermany.fazelextremeisreal.com
   name: 🇩🇪 Germany | 🌐 | [BL]
   udp: true
 - type: vless
-  server: 104.21.34.106
+  server: 192.144.19.35
+  port: 2083
+  tls: true
+  uuid: telegram-chaNNEL-probabblynot
+  network: ws
+  servername: Ovhgermany.faZeleXtremEisreaL.coM
+  alpn:
+  - http/1.1
+  fingerprint: chrome
+  ws_path: /@probabblynot
+  ws_host: ovhgermany.fazelextremeisreal.com
+  name: 🇩🇪 Germany | 🌐 | [BL]
+  udp: true
+- type: vless
+  server: 8b2461t.ch2.brisbyne.shop
+  port: 443
+  tls: true
+  uuid: 90c77542-f346-49d9-b7f7-ed1d2e4627d1
+  flow: xtls-rprx-vision
+  servername: 8b2461t.ch2.brisbyne.shop
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: vmZdYmLMUo05OXFRhHDEnTrby51Or55BZM9ehYdV1ko
+    short_id: 394fd74d95b98c18
+  name: 🇨🇭 Switzerland, Zurich | [BL]
+  udp: true
+- type: vless
+  server: 45.141.119.66
+  port: 443
+  tls: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  servername: swi-mws.msemse.ru
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
+    short_id: eb13cdb2a5bce514
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vless
+  server: plcdn-a1.msemse.ru
+  port: 443
+  tls: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  servername: plcdn-a1.msemse.ru
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short_id: 58b281371fb21d07
+  name: 🇵🇱 Poland, Warsaw | [BL]
+  udp: true
+- type: vless
+  server: 172.67.156.147
   port: 443
   tls: true
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -1957,32 +1885,135 @@ proxies:
   fingerprint: safari
   ws_path: /tyxyws
   ws_host: jp3.yohototo.top
-  name: 🇺🇸 @HamyarVpnProxy
+  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  udp: true
+- type: vless
+  server: 188.114.98.0
+  port: 443
+  tls: true
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  network: ws
+  servername: orc.a56.me
+  alpn:
+  - http/1.1
+  fingerprint: edge
+  ws_path: /cdnws
+  ws_host: orc.a56.me
+  name: 🇸🇬 Singapore, Singapore (Jurong East) | 🌐 | [BL]
+  udp: true
+- type: vless
+  server: 142.202.51.12
+  port: 52014
+  tls: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: chrome
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇬🇧GB_117|537KB/s|M003-260806 [0a3bca5f0bbd]
+  udp: true
+- type: vless
+  server: 194.26.229.207
+  port: 2200
+  tls: false
+  uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
+  network: ws
+  ws_path: /v1
+  ws_host: ''
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: trojan
+  server: 172.67.155.224
+  port: 443
+  tls: true
+  password: SvCfTrojanbcdd0a945ddc
+  network: ws
+  servername: proxy.csctvawtfagent.com
+  fingerprint: chrome
+  ws_path: /trojan-cf
+  ws_host: proxy.csctvawtfagent.com
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vless
+  server: 141.193.213.20
+  port: 2096
+  tls: true
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  network: ws
+  servername: specialforces.asia
+  fingerprint: firefox
+  ws_path: /
+  ws_host: specialforces.asia
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
+  udp: true
+- type: vless
+  server: 3642abt.pl4.fernpath.top
+  port: 443
+  tls: true
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  servername: 3642abt.pl4.fernpath.top
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short_id: 1fd40b10222db7e5
+  name: '@HamyarVpnProxy'
+  udp: true
+- type: vless
+  server: 172.67.159.162
+  port: 443
+  tls: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  network: ws
+  servername: abibas.nl.eu.org
+  alpn:
+  - http/1.1
+  fingerprint: chrome
+  ws_path: /l33tLhx0SFASG4l9FERJ1g
+  ws_host: abibas.nl.eu.org
+  name: 🇱🇺 Luxembourg, Bissen | [BL]
+  udp: true
+- type: vless
+  server: 104.18.2.92
+  port: 443
+  tls: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  network: ws
+  servername: abibas.nl.eu.org
+  fingerprint: firefox
+  ws_path: /l33tLhx0SFASG4l9FERJ1g
+  ws_host: abibas.nl.eu.org
+  name: 🇱🇺 Luxembourg, Bissen | [BL]
   udp: true
 - type: vless
   server: 188.114.99.137
   port: 443
   tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   network: ws
-  servername: jp3.yohototo.top
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  servername: abibas.nl.eu.org
+  fingerprint: chrome
+  ws_path: /l33tLhx0SFASG4l9FERJ1g
+  ws_host: abibas.nl.eu.org
+  name: 🇱🇺 Luxembourg, Bissen | [BL]
   udp: true
 - type: vless
-  server: 188.114.96.3
+  server: 49bc4fg.ch2.brisbyne.shop
   port: 443
   tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  alpn:
-  - http/1.1
-  fingerprint: edge
-  ws_path: /tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  uuid: 90c77542-f346-49d9-b7f7-ed1d2e4627d1
+  network: grpc
+  servername: 49bc4fg.ch2.brisbyne.shop
+  fingerprint: firefox
+  reality:
+    enabled: true
+    public_key: ivL24M_jfAQhaxHsOVUzTAR04tfkgn641bXSb87m0H0
+    short_id: a5592eb7fc2d1f2f
+  grpc_service_name: f63379116781
+  name: 🇨🇭 Switzerland, Zurich | [BL]
   udp: true
 - type: vless
   server: 104.21.70.21
@@ -1991,239 +2022,266 @@ proxies:
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   servername: jp3.yohototo.top
-  fingerprint: edge
-  ws_path: tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  udp: true
-- type: vless
-  server: 188.114.97.3
-  port: 443
-  tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  alpn:
-  - http/1.1
   fingerprint: firefox
   ws_path: /tyxyws
   ws_host: jp3.yohototo.top
   name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
   udp: true
 - type: vless
-  server: 104.21.34.106
-  port: 443
+  server: 149.7.16.122
+  port: 52014
   tls: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  servername: jp3.yohototo.top
-  ws_path: tyxyws
-  ws_host: jp3.yohototo.top
-  name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  fingerprint: random
+  reality:
+    enabled: true
+    public_key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short_id: d4b7e8c1a9f2b3e5
+  name: 🇬🇧GB_239|523KB/s|B006-260618 [0e1c706f16f4]
   udp: true
 - type: vless
-  server: 1565446e5c.xorvia.ir
+  server: 188.114.98.0
   port: 443
   tls: true
-  uuid: 1e475b26-16d7-4436-85b2-de3c2da4f35e
-  flow: xtls-rprx-vision
-  servername: static.65.198.233.167.clients.your-server.de
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  network: ws
+  servername: abibas.nl.eu.org
+  fingerprint: edge
+  ws_path: /l33tLhx0SFASG4l9FERJ1g
+  ws_host: abibas.nl.eu.org
+  name: 🇱🇺 Luxembourg, Bissen | [BL]
+  udp: true
+- type: ss
+  server: 38.64.138.197
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US_1688|949KB/s|A004-260618 [36de7b9979ff]
+  udp: true
+- type: vless
+  server: 188.114.98.0
+  port: 443
+  tls: true
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  network: ws
+  servername: orc.a56.me
   alpn:
-  - h2
   - http/1.1
-  fingerprint: chrome
-  name: 🇩🇪 @HamyarVpnProxy
+  fingerprint: safari
+  ws_path: /cdnws
+  ws_host: orc.a56.me
+  name: 🇸🇬 Singapore, Singapore (Jurong East) | 🌐 | [BL]
   udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
-  - 🇯🇵JP-149.88.103.207-0208
-  - 🇯🇵JP-163.8.44.18-0284
-  - 🇯🇵JP-82.47.148.27-5158
-  - 🇯🇵JP-82.47.148.18-0244
-  - 🇯🇵JP-163.8.44.9-0218
-  - 🇯🇵JP-82.47.148.9-0217
-  - 🇯🇵JP_96|659KB/s|A004-260618 [dd88321d9927]
-  - 🇯🇵JP_17|700KB/s|A004-260618 [d5503dac78e2]
-  - 🇯🇵JP_1|737KB/s|M003-260806 [4b92f5969834]
-  - 🇯🇵JP_3|693KB/s|A004-260618 [128ed358a9cb]
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵JP_55|658KB/s|A004-260618 [bc68a349e8ff]
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵JP_100|598KB/s|M003-260806 [7040dc80573b]
-  - 🇯🇵JP_36|682KB/s|C001-260618 [4e50ac7d9ef3]
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵JP_67|596KB/s|A004-260618 [cb6b99a08dbe]
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵JP_23|708KB/s|A001-260618 [53e3ea4391a0]
-  - 🇯🇵JP_45|638KB/s|R001-260618 [522a202a9977]
-  - 🇯🇵JP_79|616KB/s|M003-260806 [5a96266689e5]
-  - 🇯🇵JP_49|593KB/s|A004-260618 [0f003e4a1261]
-  - 🇯🇵JP_41|519KB/s|A004-260618 [cd167db5591c]
-  - 🇯🇵JP_77|777KB/s|A004-260618 [d995dfcf19b7]
-  - 🇯🇵 日本 04 @
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵JP_39|627KB/s|A004-260618 [0c4ba70a745b]
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵JP_91|779KB/s|B004-260618 [76a2ce1cc83f]
-  - 🇯🇵JP_113|748KB/s|B006-260618 [d1ceb37d353f]
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵JP_102|766KB/s|B006-260618 [2be711853980]
-  - 🇯🇵JP_91|688KB/s|M003-260806 [aaadcd789c2d]
-  - 🇯🇵JP_85|723KB/s|M003-260806 [a4b76d426f89]
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  - 🇯🇵JP_115|751KB/s|M003-260806 [c23ecac143a0]
-  - 🇯🇵JP日本丨yoyapai.com
-  - 🇯🇵JP_106|754KB/s|M003-260806 [9680baece76a]
-  - 🇯🇵JP_86|777KB/s|A001-260618 [9da92fa39d0f]
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  - 🇯🇵JP-172.111.146.64-5414
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - 🇯🇵[www.v2nodes.com] ss-JP-1625...
-  - 🇯🇵JP_104|589KB/s|K001-260618 [9f5c8513653a]
+  - 🇯🇵JP-82.47.148.9-0348
+  - 🇯🇵JP-82.47.148.27-5156
   - 🇯🇵JP_107|644KB/s|M003-260806 [9d91b66d62c4]
-  - 🇯🇵 @HamyarVpnProxy
-  - 🇯🇵JP_105|744KB/s|M003-260806 [9364c7d26694]
-  - 🇯🇵JP_53|681KB/s|A004-260618 [6c7f5430794f]
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  - 🇯🇵JP_104|589KB/s|K001-260618 [9f5c8513653a]
+  - 🇯🇵JP_82|632KB/s|A004-260618 [dd88321d9927]
+  - '@HamyarVpnProxy'
+  - 🇯🇵JP_6|695KB/s|M003-260806 [4b92f5969834]
+  - 🇯🇵JP_12|590KB/s|A004-260618 [bc68a349e8ff]
+  - 🇯🇵JP_8|627KB/s|A004-260618 [d5503dac78e2]
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - 🇯🇵JP_19|690KB/s|A004-260618 [128ed358a9cb]
+  - 🇯🇵JP_86|593KB/s|M003-260806 [7040dc80573b]
+  - '@HamyarVpnProxy'
+  - 🇯🇵JP_39|613KB/s|C001-260618 [4e50ac7d9ef3]
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - 🇯🇵JP_46|683KB/s|R001-260618 [522a202a9977]
+  - 🇯🇵JP_27|719KB/s|A001-260618 [53e3ea4391a0]
+  - '@HamyarVpnProxy'
+  - 🇯🇵JP_52|596KB/s|A004-260618 [0f003e4a1261]
+  - 🇯🇵 日本 04 @
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - 🇯🇵JP_113|748KB/s|B006-260618 [d1ceb37d353f]
+  - 🇯🇵JP_91|688KB/s|M003-260806 [aaadcd789c2d]
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  - 🇯🇵JP_115|751KB/s|M003-260806 [c23ecac143a0]
+  - 🇯🇵JP_85|723KB/s|M003-260806 [a4b76d426f89]
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  - '@HamyarVpnProxy'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - '🏳[www.v2nodes.com] ss- #12'
+  - '🏳[www.v2nodes.com] ss- #11'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  - '@HamyarVpnProxy'
+  - 🇯🇵JP_106|754KB/s|M003-260806 [9680baece76a]
   - 🇯🇵JP_102|647KB/s|A004-260618 [b028633a5c0c]
-  - 🇺🇸US_967|1.6MB/s|A004-260618 [c570e8d4a3c7]
-  - 🇺🇸US_710|2.6MB/s|A004-260618 [dd5e7b7ea549]
-  - 🇺🇸US_1866|1.3MB/s|A004-260618 [c04eb4f7432c]
-  - 🇺🇸US_500|1.1MB/s|A004-260618 [0a29266e9e16]
-  - 🇺🇸US_2264|1.1MB/s|M003-260806 [e88e06b1dde5]
-  - 🇺🇸US_1715|1.6MB/s|A004-260618 [30716b266780]
-  - 🇺🇸US_219|1.2MB/s|M003-260806 [bc5e4e312a5d]
-  - 🇺🇸US_1563|3.1MB/s|M003-260806 [eed85d587183]
-  - 🇺🇸US_955|1.1MB/s|A004-260618 [755f7af9f408]
-  - 🇺🇸US_1341|1.1MB/s|A004-260618 [4900d424aeb8]
-  - 🇺🇸US_2541|1.1MB/s|M003-260806 [d0a713863820]
-  - 🇺🇸US_2072|615KB/s|A004-260618 [08c7e20ec56d]
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇺🇸US_1216|1.0MB/s|A001-260618 [785e5b1ad58f]
-  - 🇺🇸US_211|1.0MB/s|A004-260618 [168358d04c6e]
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇺🇸US_1375|1.5MB/s|C001-260618 [4a05c50fd003]
-  - 🇨🇦CA_54|1.0MB/s|A004-260618 [5e29352f3ec1]
-  - 🇺🇸US_2226|657KB/s|M003-260806 [900b279e4cbf]
-  - 🇺🇸US_2567|869KB/s|M003-260806 [f3920bab8eaa]
-  - 🇺🇸US_1389|1.1MB/s|M003-260806 [fd437d132901]
-  - 🇬🇧GB_242|552KB/s|M003-260806 [8a8210016500]
-  - 🇩🇪DE_1|567KB/s|B007-260618 [de15cc98d4d2]
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇬🇧GB-82.153.62.117-5194
-  - 🇬🇧GB_22|603KB/s|M003-260806 [5ee8a781af8d]
-  - 🇮🇪 @HamyarVpnProxy
-  - 🇳🇱NL_139|549KB/s|B007-260618 [e65dd2bf81b7]
-  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - 🇯🇵JP_97|667KB/s|M003-260806 [e8322aaaa532]
-  - 🇬🇧GB-82.38.31.191-0265
-  - 🇫🇷 @HamyarVpnProxy
-  - 🇪🇸[www.v2nodes.com] ss-ES-1626...
-  - 🇬🇧GB_68|528KB/s|A004-260618 [061d49074525]
-  - 🇳🇱NL_121|534KB/s|B007-260618 [ee35c703f2d5]
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇩🇪DE_143|524KB/s|B006-260618 [db74d2167f26]
-  - 🇫🇷FR_191|512KB/s|M003-260806 [0317ac933431]
-  - 🇬🇧GB_104|548KB/s|M003-260806 [47e6811f6ac1]
-  - 🇬🇧GB_188|541KB/s|M003-260806 [459e1bbfa35f]
-  - 🇩🇪DE_183|512KB/s|M003-260806 [a516a2da993f]
-  - 🇬🇧 @HamyarVpnProxy
+  - 🇯🇵JP_109|560KB/s|B006-260618 [f464dfd2cc8f]
+  - 🇯🇵JP_108|586KB/s|B006-260618 [2393e2e91776]
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  - 🇯🇵JP_105|744KB/s|M003-260806 [9364c7d26694]
+  - '@HamyarVpnProxy'
   - 🇯🇵JP_116|584KB/s|M003-260806 [926cc68ee69e]
-  - 🇫🇷FR_190|513KB/s|M003-260806 [6ac117814cee]
-  - 🇩🇪DE_155|512KB/s|B004-260618 [aa61d5c1235f]
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇳🇱 @HamyarVpnProxy
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇬🇧 @HamyarVpnProxy
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇫🇷 @HamyarVpnProxy
   - 🇯🇵JP_98|725KB/s|M003-260806 [762567b6ddfc]
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇦🇷 @HamyarVpnProxy
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇫🇷FR_188|529KB/s|M003-260806 [9bbf1f115f01]
-  - 🇵🇱 @HamyarVpnProxy
-  - 🇫🇷FR_181|520KB/s|M003-260806 [18903f38f320]
-  - 🇫🇷FR_176|524KB/s|B006-260618 [ecf172e8e83c]
-  - 🇮🇹IT意大利
-  - 🇸🇬SG-158.173.142.209-0300
-  - 🇩🇪DE_165|527KB/s|B007-260618 [2766bebda205]
-  - 🇫🇷 @HamyarVpnProxy
-  - 🇩🇪DE_181|521KB/s|M003-260806 [4cef5f934984]
-  - 🇦🇹 奥地利 | AUT
-  - BR - zhuhai.uk 01
-  - 🇹🇷 @HamyarVpnProxy
-  - 🇷🇺 @HamyarVpnProxy
-  - 🇩🇪DE_156|519KB/s|M003-260806 [1a8f71f2b8d4]
-  - LV - zhuhai.uk 01
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇳🇵 @HamyarVpnProxy
-  - 🇵🇱 Poland, Warsaw (Śródmieście) | [BL]
-  - 🇮🇹IT-91.201.65.122-5270
-  - 🇬🇧GB_141|546KB/s|M003-260806 [2ee6e81c26a3]
-  - 🇨🇭 @HamyarVpnProxy
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇫🇷FR_104|573KB/s|M003-260806 [f03c20b1d1a2]
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇮🇪 @HamyarVpnProxy
+  - '🏳[www.v2nodes.com] ss- #13'
+  - 🇯🇵JP_114|620KB/s|M003-260806 [32b051544d3c]
+  - 🇯🇵JP-8.211.163.140-0852
   - 🇯🇵JP_99|736KB/s|M003-260806 [0c2c8a9ce357]
-  - 🇨🇳 @HamyarVpnProxy
-  - 🇬🇧GB_5|534KB/s|A004-260618 [c830df5d1fc6]
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇨🇳 @HamyarVpnProxy
-  - 🇨🇳 @HamyarVpnProxy
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇭🇰 @HamyarVpnProxy
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇺🇸US_3266|518KB/s|M003-260806 [bed3818a7ed6]
-  - 🇨🇦 @HamyarVpnProxy
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇱🇺 Luxembourg, Bissen | [BL]
-  - 🇯🇵JP_118|585KB/s|M003-260806 [714f41783dc5]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇩🇪 @HamyarVpnProxy
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇺🇸 @HamyarVpnProxy
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇺🇸 United States, Kingsgate | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇺🇸US_1587|585KB/s|M003-260806 [29365dfac416]
-  - 🇨🇦 @HamyarVpnProxy
+  - 🇯🇵JP_110|562KB/s|B006-260618 [cddfdf4e1444]
+  - '@HamyarVpnProxy'
   - 🇯🇵JP_96|712KB/s|M003-260806 [0948196da2d1]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  - 🇺🇸US_2371|2.2MB/s|M003-260806 [8a673fcc7851]
+  - 🇺🇸US_1721|4.2MB/s|A001-260618 [ad80c71f5975]
+  - 🇺🇸US_1613|9.9MB/s|A004-260618 [c8b2c06e8bc1]
+  - 🇺🇸US_1693|5.7MB/s|F003-260618 [cc083c81ad03]
+  - 🇺🇸US_1278|5.3MB/s|A004-260618 [fda8a95b1ff5]
+  - 🇺🇸US_2216|4.7MB/s|A004-260618 [c70605c1f24f]
+  - 🇺🇸US_1933|1.5MB/s|M003-260806 [96ed5e8af48f]
+  - 🇺🇸US_1750|1.8MB/s|M003-260806 [1b5e382ae7c1]
+  - 🇺🇸US_519|3.7MB/s|A004-260618 [a3a967b2f7dc]
+  - 🇺🇸US_1626|2.0MB/s|A004-260618 [568c11cf5995]
+  - 🇺🇸US_329|1.4MB/s|A004-260618 [b6c7b8572fbe]
+  - 🇺🇸US_422|1.5MB/s|F003-260618 [ce642d8a8740]
+  - 🇺🇸US_2491|3.1MB/s|A004-260618 [9e4ff5646c2d]
+  - 🇺🇸US_2188|2.4MB/s|A004-260618 [2b7ba73ab318]
+  - 🇺🇸US_6|2.5MB/s|A004-260618 [2e9c84346ca1]
+  - 🇺🇸US_1972|3.5MB/s|A004-260618 [140eb5da59ea]
+  - 🇺🇸US_2000|554KB/s|A004-260618 [8d85d61a1769]
+  - 🇺🇸US_2549|2.4MB/s|A004-260618 [d4125b63dbf2]
+  - 🇺🇸US_371|1.8MB/s|A004-260618 [f849130dd471]
+  - 🇺🇸US_291|1.7MB/s|A004-260618 [194854ea10be]
+  - 🇺🇸US_1934|1.4MB/s|M003-260806 [9d5de5003d88]
+  - 🇺🇸US_970|1.8MB/s|A004-260618 [c08615800e4d]
+  - 🇺🇸US_1376|1.4MB/s|A001-260618 [8be293c66fbd]
+  - 🇺🇸US_1886|1022KB/s|A004-260618 [8aa70b02a772]
+  - 🇺🇸US_1403|883KB/s|A004-260618 [77790fb4ec38]
+  - 🇺🇸US_1291|1.4MB/s|C001-260618 [87bc6cce25a6]
+  - 🇺🇸US_2218|1.3MB/s|A004-260618 [b60c05567fa4]
+  - 🇺🇸US_748|1.6MB/s|F003-260618 [b3cf0bc40edf]
+  - 🇺🇸US_2362|1.1MB/s|M003-260806 [d05c0404e16e]
+  - 🇺🇸US_795|1.1MB/s|A004-260618 [8f7fa25daf2a]
+  - 🇺🇸US_746|1.6MB/s|F003-260618 [78827df4c59b]
+  - 🇺🇸US_1966|1.1MB/s|F003-260618 [115ad4f957aa]
+  - 🇺🇸US_2416|805KB/s|M003-260806 [f3732a82b210]
+  - 🇺🇸US_594|1.2MB/s|A004-260618 [26bb9d069e16]
+  - 🇺🇸US_1704|1.1MB/s|F003-260618 [5d8aa4ae34b7]
+  - 🇺🇸US_225|1.4MB/s|A004-260618 [4bf2e4f73303]
+  - 🇺🇸US_1134|1.2MB/s|M003-260806 [889cd88ed4f6]
+  - 🇺🇸US_317|1.3MB/s|A004-260618 [cb48726409c4]
+  - 🇺🇸US_729|953KB/s|F003-260618 [2eba4e5f1e16]
+  - 🇺🇸US-40.27.216.81-0205
+  - 🇺🇸US_1881|846KB/s|M003-260806 [d870df48b6f3]
+  - 🇺🇸US_1115|1.3MB/s|A004-260618 [d0ffd1c31bbf]
+  - 🇺🇸US_1801|1.3MB/s|A004-260618 [f6e6f3868a23]
+  - 🇺🇸US_1402|1002KB/s|A004-260618 [84cbbfbf245a]
+  - 🇺🇸US_1103|1.3MB/s|M003-260806 [8d33f32a8f9e]
+  - 🇺🇸US_130|987KB/s|A004-260618 [2aaffd4ca0f4]
+  - '@HamyarVpnProxy'
+  - 🇺🇸US_48|1.5MB/s|M003-260806 [a0f94e3492da]
+  - '@HamyarVpnProxy'
+  - 🇺🇸US_714|1001KB/s|F003-260618 [7db55f3fdb4d]
+  - 🇺🇸US_524|1.2MB/s|A004-260618 [066345b27643]
+  - 🇺🇸US_139|1.0MB/s|A004-260618 [5448a54b2443]
+  - '@HamyarVpnProxy'
+  - 🇨🇦CA_229|1.1MB/s|A004-260618 [2140672048ec]
+  - '@HamyarVpnProxy'
+  - 🇺🇸US_772|966KB/s|P002-260618 [8d096cf15424]
+  - 🇺🇸US_2023|984KB/s|A001-260618 [870dbde448e3]
+  - 🇨🇦CA_197|1.0MB/s|B007-260618 [92017a90aad1]
+  - 🇺🇸US_1467|831KB/s|M003-260806 [0ab54eb2f07d]
+  - 🇺🇸US_572|903KB/s|A004-260618 [e620219341c4]
+  - 🇺🇸US_1884|828KB/s|M003-260806 [bac401cf7453]
+  - '@HamyarVpnProxy'
+  - 🇺🇸US_2369|1.1MB/s|M003-260806 [9d0f576c6c36]
+  - 🇳🇱NL_46|577KB/s|M003-260806 [bdeca705c422]
+  - 🇳🇱NL_48|577KB/s|M003-260806 [ba55d051932a]
+  - 🇳🇱NL_32|588KB/s|B007-260618 [4a921f32b3b9]
+  - 🇬🇧GB_142|581KB/s|M003-260806 [95a7f2d54c28]
+  - 🇬🇧GB_167|611KB/s|M003-260806 [eb0ccae3b1e0]
+  - 🇬🇧GB_168|609KB/s|M003-260806 [8f17cc2c6fc4]
+  - 🇫🇷FR_21|598KB/s|M003-260806 [5cacb73ff939]
+  - 🇬🇧GB_99|599KB/s|M003-260806 [fff3a26fb1e5]
+  - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  - 🇳🇱NL_47|569KB/s|M003-260806 [372bd5f94099]
+  - '@HamyarVpnProxy'
+  - 🇩🇪DE-64.204.147.234-0240
+  - 🇳🇱NL_105|568KB/s|A004-260618 [17b5cc39dac2]
+  - 🇩🇪DE-151.242.31.81-5257
+  - 🇩🇪DE_18|554KB/s|M003-260806 [e4fef842b84d]
+  - 🇧🇪BE_11|584KB/s|F003-260618 [b79ed80bd951]
+  - 🇬🇧GB_228|643KB/s|B007-260618 [be72c9e93b97]
+  - 🇬🇧GB-82.153.62.9-5182
+  - 🇫🇷FR_111|589KB/s|M003-260806 [35e88c53432f]
+  - 🇩🇪DE_106|530KB/s|A001-260618 [5e5a5d056bdf]
+  - 🇫🇷FR_72|576KB/s|M003-260806 [8d442c4cfdaa]
+  - 🇫🇷FR_97|584KB/s|M003-260806 [b9010af4742a]
+  - '🏳[www.v2nodes.com] ss- #7'
+  - 🇫🇷FR_95|572KB/s|M003-260806 [f1970a77a64e]
+  - 🇫🇷FR_37|596KB/s|M003-260806 [8af3b70a03e6]
+  - '@HamyarVpnProxy'
+  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  - 🇬🇧GB-82.38.31.217-0267
+  - 🇫🇷FR_6|571KB/s|A004-260618 [025da4eb8b6c]
+  - 🇨🇭CH_27|521KB/s|M003-260806 [a2003d1e92b5]
+  - 🇨🇭CH_19|524KB/s|B007-260618 [be9c67ab0cd8]
+  - 🇮🇹IT-202.50.253.74-0357
+  - 🇸🇪SE_6|523KB/s|F003-260618 [ce6b0b3e680f]
+  - US美国(mibei77.com 米贝节点分享)
+  - '@HamyarVpnProxy'
+  - 🇺🇸US_1378|598KB/s|M003-260806 [f8197646da6e]
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇺🇸US_654|862KB/s|A004-260618 [bc5ec86318ec]
+  - 🇬🇧GB_197|562KB/s|M003-260806 [5f7ef214a1c9]
+  - 🇬🇧GB_171|522KB/s|M003-260806 [d12889e45a06]
+  - 🇬🇧GB_100|529KB/s|M003-260806 [2d43294794e1]
+  - 🇬🇧GB_148|529KB/s|M003-260806 [8a31eda1b95c]
+  - 🇳🇱NL_36|533KB/s|M003-260806 [a9eec3b97f24]
+  - 🇬🇧GB_13|522KB/s|K001-260618 [9cffcccf1220]
+  - 🇬🇧GB_237|532KB/s|M003-260806 [97c4599a1c2d]
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - 🇩🇪DE_142|514KB/s|B006-260618 [b8ba2a8bedef]
+  - 🇫🇷FR_119|518KB/s|M003-260806 [4faca75226a7]
+  - '@HamyarVpnProxy'
+  - 🇬🇧GB-82.38.31.192-0261
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - 🇬🇧GB_78|545KB/s|A004-260618 [6c2ba1393aa7]
+  - '@HamyarVpnProxy'
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
   - 🇩🇪 Germany | 🌐 | [BL]
-  - 🇺🇸 @HamyarVpnProxy
+  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇨🇭 Switzerland, Zurich | [BL]
+  - '@HamyarVpnProxy'
+  - 🇵🇱 Poland, Warsaw | [BL]
   - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  - 🇸🇬 Singapore, Singapore (Jurong East) | 🌐 | [BL]
+  - 🇬🇧GB_117|537KB/s|M003-260806 [0a3bca5f0bbd]
+  - '@HamyarVpnProxy'
+  - '@HamyarVpnProxy'
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
+  - '@HamyarVpnProxy'
+  - 🇱🇺 Luxembourg, Bissen | [BL]
+  - 🇱🇺 Luxembourg, Bissen | [BL]
+  - 🇱🇺 Luxembourg, Bissen | [BL]
+  - 🇨🇭 Switzerland, Zurich | [BL]
   - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇩🇪 @HamyarVpnProxy
+  - 🇬🇧GB_239|523KB/s|B006-260618 [0e1c706f16f4]
+  - 🇱🇺 Luxembourg, Bissen | [BL]
+  - 🇺🇸US_1688|949KB/s|A004-260618 [36de7b9979ff]
+  - 🇸🇬 Singapore, Singapore (Jurong East) | 🌐 | [BL]
   - DIRECT
 rules:
 - MATCH,🚀 节点选择
