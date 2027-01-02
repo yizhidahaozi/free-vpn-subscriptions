@@ -27,13 +27,13 @@ https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/outpu
 ## 📊 最近一次更新状态
 
 <!-- AUTO-STATS-START -->
-> **最近成功更新：** 2027-01-02 19:00:06（北京时间，UTC+8）
-> **本轮采集：** 40,343 条受支持 URI · **TCP 可达：** 7,743 个
-> **实际代理测试：** 400 个 · **实测可用并已发布：** 129 个
-> **历史稳定订阅：** [43 个节点](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/stable.txt)
-> **延迟分级订阅：** [低延迟 20](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-latency/v2ray/low.txt) · [中延迟 62](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-latency/v2ray/medium.txt) · [高延迟 47](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-latency/v2ray/high.txt)
-> **地区覆盖：** 16 个国家 / 地区 · **成功获取来源端点：** 54 个
-> **协议分布：** SS 68 · TROJAN 1 · VLESS 44 · VMESS 16
+> **最近成功更新：** 2027-01-02 21:16:13（北京时间，UTC+8）
+> **本轮采集：** 40,297 条受支持 URI · **TCP 可达：** 7,748 个
+> **实际代理测试：** 400 个 · **实测可用并已发布：** 165 个
+> **历史稳定订阅：** [52 个节点](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/stable.txt)
+> **延迟分级订阅：** [低延迟 46](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-latency/v2ray/low.txt) · [中延迟 86](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-latency/v2ray/medium.txt) · [高延迟 33](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-latency/v2ray/high.txt)
+> **地区覆盖：** 25 个国家 / 地区 · **成功获取来源端点：** 54 个
+> **协议分布：** SS 64 · TROJAN 0 · VLESS 67 · VMESS 34
 <!-- AUTO-STATS-END -->
 
 统计口径说明：
@@ -87,22 +87,31 @@ https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/outpu
 <!-- AUTO-COUNTRIES-START -->
 | 国家 / 地区 | 可用节点 | 直连订阅 | 国内加速订阅 |
 |---|---:|---|---|
-| 日本 (JP) | 76 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/JP.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/JP.txt) |
-| 美国 (US) | 21 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/US.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/US.txt) |
-| 法国 (FR) | 8 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/FR.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/FR.txt) |
-| 中国香港 (HK) | 5 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/HK.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/HK.txt) |
+| 日本 (JP) | 66 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/JP.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/JP.txt) |
+| 美国 (US) | 48 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/US.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/US.txt) |
+| 英国 (GB) | 10 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/GB.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/GB.txt) |
+| 法国 (FR) | 7 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/FR.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/FR.txt) |
+| 荷兰 (NL) | 6 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/NL.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/NL.txt) |
 | 德国 (DE) | 4 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/DE.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/DE.txt) |
-| 荷兰 (NL) | 3 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/NL.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/NL.txt) |
-| 加拿大 (CA) | 2 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/CA.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/CA.txt) |
+| 加拿大 (CA) | 3 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/CA.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/CA.txt) |
+| 瑞士 (CH) | 3 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/CH.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/CH.txt) |
 | 俄罗斯 (RU) | 2 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/RU.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/RU.txt) |
-| 芬兰 (FI) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/FI.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/FI.txt) |
+| 奥地利 (AT) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/AT.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/AT.txt) |
+| 澳大利亚 (AU) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/AU.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/AU.txt) |
+| 比利时 (BE) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/BE.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/BE.txt) |
+| CL (CL) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/CL.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/CL.txt) |
+| 西班牙 (ES) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/ES.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/ES.txt) |
+| 中国香港 (HK) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/HK.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/HK.txt) |
+| 爱尔兰 (IE) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/IE.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/IE.txt) |
 | 意大利 (IT) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/IT.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/IT.txt) |
 | 韩国 (KR) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/KR.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/KR.txt) |
+| 哈萨克斯坦 (KZ) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/KZ.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/KZ.txt) |
 | 墨西哥 (MX) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/MX.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/MX.txt) |
-| OM (OM) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/OM.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/OM.txt) |
-| 沙特阿拉伯 (SA) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/SA.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/SA.txt) |
+| 波兰 (PL) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/PL.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/PL.txt) |
+| 罗马尼亚 (RO) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/RO.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/RO.txt) |
 | 瑞典 (SE) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/SE.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/SE.txt) |
 | 新加坡 (SG) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/SG.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/SG.txt) |
+| 南非 (ZA) | 1 | [直连](https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/ZA.txt) | [加速](https://gh-proxy.com/https://raw.githubusercontent.com/yizhidahaozi/free-vpn-subscriptions/main/output/by-country/v2ray/ZA.txt) |
 
 国内加速链接由第三方 GitHub 代理转发；如不可用，请切换直连或稍后重试。
 <!-- AUTO-COUNTRIES-END -->
